@@ -26,10 +26,12 @@ import type {
 import brandCards from '@/content/brand/cards.json';
 import brandQuizzes from '@/content/brand/quizzes.json';
 import brandCases from '@/content/brand/cases.json';
+import brandCurriculum from '@/content/brand/curriculum.json';
 
 import productCards from '@/content/product/cards.json';
 import productQuizzes from '@/content/product/quizzes.json';
 import productCases from '@/content/product/cases.json';
+import productCurriculum from '@/content/product/curriculum.json';
 
 import aiCurriculum from '@/content/ai/curriculum.json';
 import aiCards from '@/content/ai/cards.json';
@@ -40,6 +42,7 @@ import aiFlows from '@/content/ai/flows.json';
 import rbiCards from '@/content/rbi/cards.json';
 import rbiQuizzes from '@/content/rbi/quizzes.json';
 import rbiMindmaps from '@/content/rbi/mindmaps.json';
+import rbiCurriculum from '@/content/rbi/curriculum.json';
 
 export interface ModuleMeta {
   id: ModuleId;
@@ -74,11 +77,13 @@ const REGISTRY: Record<ModuleId, ContentBundle> = {
     cards: cast<FactCard[]>(brandCards),
     quizzes: cast<QuizQuestion[]>(brandQuizzes),
     cases: cast<CaseStudy[]>(brandCases),
+    curriculum: cast<Curriculum>(brandCurriculum),
   },
   product: {
     cards: cast<FactCard[]>(productCards),
     quizzes: cast<QuizQuestion[]>(productQuizzes),
     cases: cast<CaseStudy[]>(productCases),
+    curriculum: cast<Curriculum>(productCurriculum),
   },
   ai: {
     cards: cast<FactCard[]>(aiCards),
@@ -91,6 +96,7 @@ const REGISTRY: Record<ModuleId, ContentBundle> = {
     cards: cast<FactCard[]>(rbiCards),
     quizzes: cast<QuizQuestion[]>(rbiQuizzes),
     mindmaps: cast<MindMap[]>(rbiMindmaps),
+    curriculum: cast<Curriculum>(rbiCurriculum),
   },
 };
 
