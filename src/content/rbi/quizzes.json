@@ -1,0 +1,171 @@
+[
+  {
+    "id": "qrbi-001",
+    "q": "Who is the current Governor of the Reserve Bank of India (as of 2026)?",
+    "options": ["Shaktikanta Das", "Sanjay Malhotra", "Urjit Patel", "Raghuram Rajan"],
+    "correct": 1,
+    "explain": "Sanjay Malhotra (1990-batch IAS, Rajasthan cadre) took charge as the 26th RBI Governor on Dec 11, 2024, succeeding Shaktikanta Das. He was Revenue Secretary at MoF before this.",
+    "tag": "ga",
+    "difficulty": 1
+  },
+  {
+    "id": "qrbi-002",
+    "q": "What is the current repo rate (April 2026)?",
+    "options": ["6.50%", "5.25%", "4.40%", "5.50%"],
+    "correct": 1,
+    "explain": "RBI cut repo by 125 bps starting Feb 2025. Held at 5.25% in Feb and April 2026 MPC meetings, stance neutral. SDF: 5.00%, MSF: 5.50%.",
+    "tag": "banking",
+    "difficulty": 1
+  },
+  {
+    "id": "qrbi-003",
+    "q": "How many members does India's Monetary Policy Committee (MPC) have?",
+    "options": ["4", "5", "6 (3 RBI + 3 external)", "8"],
+    "correct": 2,
+    "explain": "MPC has 6 members: 3 from RBI (Governor as Chair, Deputy Governor for Monetary Policy, RBI-nominated officer) + 3 external members appointed by central government for 4-year terms. Decisions by majority. Governor casts tie-breaker.",
+    "tag": "banking",
+    "difficulty": 1
+  },
+  {
+    "id": "qrbi-004",
+    "q": "Which of these does NOT earn interest?",
+    "options": [
+      "Statutory Liquidity Ratio (SLR)",
+      "Cash Reserve Ratio (CRR)",
+      "Marginal Standing Facility (MSF)",
+      "Standing Deposit Facility (SDF)"
+    ],
+    "correct": 1,
+    "explain": "CRR is parked with RBI as cash, no interest. SLR is held in govt securities/gold which earn interest. MSF and SDF are also rate-bearing. Mnemonic: CRR = Cash, no Returns.",
+    "tag": "banking",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-005",
+    "q": "What is the total expenditure in Union Budget 2026-27?",
+    "options": ["₹47.5 lakh crore", "₹50.7 lakh crore", "₹53.5 lakh crore", "₹56.2 lakh crore"],
+    "correct": 2,
+    "explain": "Budget 2026-27 (presented Feb 1, 2026 by FM Nirmala Sitharaman): total expenditure ₹53.5 lakh cr, non-debt receipts ₹36.5 lakh cr, fiscal deficit 4.3% of GDP, debt-to-GDP 55.6%.",
+    "tag": "budget",
+    "difficulty": 1
+  },
+  {
+    "id": "qrbi-006",
+    "q": "What is the fiscal deficit target in Budget 2026-27?",
+    "options": ["5.1% of GDP", "4.5% of GDP", "4.3% of GDP", "3.9% of GDP"],
+    "correct": 2,
+    "explain": "Fiscal deficit estimated at 4.3% of GDP in BE 2026-27, brought below the 4.5% glide-path threshold committed earlier. Government targets debt-to-GDP of ~50% by March 2031.",
+    "tag": "budget",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-007",
+    "q": "What are the '3 Kartavyas' guiding Budget 2026-27?",
+    "options": [
+      "Growth, Welfare, Sustainability",
+      "Accelerate growth, Fulfil aspirations + capacity, Sabka Sath Sabka Vikas",
+      "Defence, Health, Education",
+      "Manufacturing, Services, Agriculture"
+    ],
+    "correct": 1,
+    "explain": "Budget 2026-27 (first Budget prepared in Kartavya Bhawan) is framed around 3 'duties': accelerate growth, fulfil aspirations + build capacity, ensure inclusive Sabka Sath Sabka Vikas. Tagline: Yuva Shakti-driven.",
+    "tag": "budget",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-008",
+    "q": "'Biopharma SHAKTI' was announced with what outlay?",
+    "options": [
+      "₹5,000 cr over 3 years",
+      "₹10,000 cr over 5 years",
+      "₹15,000 cr over 5 years",
+      "₹25,000 cr over 7 years"
+    ],
+    "correct": 1,
+    "explain": "Biopharma SHAKTI (Strategy for Healthcare Advancement through Knowledge, Technology & Innovation) — ₹10,000 cr over 5 years to make India a global biopharma manufacturing hub. Includes 3 new NIPERs and 1,000+ accredited clinical trial sites.",
+    "tag": "budget",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-009",
+    "q": "Public capital expenditure in Budget 2026-27 was set at:",
+    "options": ["₹10.0 lakh cr", "₹11.2 lakh cr", "₹12.2 lakh cr", "₹14.0 lakh cr"],
+    "correct": 2,
+    "explain": "Capex raised to ₹12.2 lakh cr in BE 2026-27, up from ₹11.2 lakh cr (RE 2025-26) — about 9% higher. Capex-led growth is the centre's fiscal narrative.",
+    "tag": "budget",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-010",
+    "q": "Who is the current Chairperson of IRDAI?",
+    "options": ["Subhash Chandra Khuntia", "Debasish Panda", "T. S. Vijayan", "Mrutyunjay Mahapatra"],
+    "correct": 1,
+    "explain": "Debasish Panda (1987-batch IAS, UP cadre) took charge as IRDAI Chairman in March 2022. IRDAI is HQ'd in Hyderabad. IRDAI's vision: 'Insurance for All by 2047.'",
+    "tag": "ga",
+    "difficulty": 1
+  },
+  {
+    "id": "qrbi-011",
+    "q": "What is 'Bima Sugam'?",
+    "options": [
+      "A new RBI digital lending platform",
+      "IRDAI's planned digital insurance marketplace — buy, claim, port, service from one place",
+      "A government health insurance scheme",
+      "A reinsurance regulator"
+    ],
+    "correct": 1,
+    "explain": "Bima Sugam is IRDAI's planned 'UPI moment for insurance' — a unified digital marketplace. Part of the 'Bima Trinity': Bima Sugam (marketplace), Bima Vistaar (bundled cover), Bima Vahak (rural distribution).",
+    "tag": "ga",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-012",
+    "q": "Which is NOT part of IRDAI's 'Bima Trinity'?",
+    "options": ["Bima Sugam", "Bima Vistaar", "Bima Vahak", "Bima Yojana"],
+    "correct": 3,
+    "explain": "Bima Trinity = Sugam (digital marketplace), Vistaar (bundled affordable cover: life+health+property+accident), Vahak (women-led rural distribution force). 'Bima Yojana' is not a Trinity component.",
+    "tag": "ga",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-013",
+    "q": "Who chairs the 16th Finance Commission?",
+    "options": ["N. K. Singh", "Y. V. Reddy", "Arvind Panagariya", "Rajiv Mehrishi"],
+    "correct": 2,
+    "explain": "Arvind Panagariya chairs the 16th Finance Commission. Recommendations apply to FY 2026-27 to 2030-31. Centre transferred ₹1.4 lakh cr as FC grants in BE 2026-27.",
+    "tag": "ga",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-014",
+    "q": "Which of these can a Payments Bank do?",
+    "options": [
+      "Accept deposits up to ₹2 lakh per customer; cannot lend",
+      "Issue credit cards and lend up to ₹50 lakh",
+      "Issue corporate loans",
+      "All commercial banking activities"
+    ],
+    "correct": 0,
+    "explain": "Payments Banks (Airtel, Paytm, India Post, Fino, Jio): can take deposits up to ₹2 lakh, issue ATM/debit cards, do remittances, distribute MFs. Cannot lend or issue credit cards. Created on Nachiket Mor committee (2014) recommendation.",
+    "tag": "banking",
+    "difficulty": 2
+  },
+  {
+    "id": "qrbi-015",
+    "q": "The Standing Deposit Facility (SDF) was introduced in:",
+    "options": ["April 2020", "April 2022", "Jan 2023", "Sep 2024"],
+    "correct": 1,
+    "explain": "SDF was introduced in April 2022, replacing fixed-rate reverse repo as the floor of the LAF corridor. Currently at 5.00%. The corridor is now: SDF (floor) → Repo → MSF (ceiling), 50 bps wide.",
+    "tag": "banking",
+    "difficulty": 3
+  },
+  {
+    "id": "qrbi-016",
+    "q": "The new Income Tax Act, 2025 takes effect from:",
+    "options": ["1 January 2026", "1 April 2026", "1 July 2026", "1 April 2027"],
+    "correct": 1,
+    "explain": "The Income Tax Act, 2025 — replacing the 1961 Act after a comprehensive review announced in Budget 2024-25 — comes into effect from 1 April 2026. Simplified rules; redesigned forms; buyback now taxed as capital gains.",
+    "tag": "budget",
+    "difficulty": 2
+  }
+]

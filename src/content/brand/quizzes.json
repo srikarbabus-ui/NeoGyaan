@@ -1,0 +1,202 @@
+[
+  {
+    "id": "qb-001",
+    "q": "What was the core branding mistake with the Tata Nano?",
+    "options": [
+      "The engine was underpowered",
+      "It was positioned as the 'cheapest car' instead of 'most affordable'",
+      "Distribution was poor in Tier-1 cities",
+      "The colour palette was too dull"
+    ],
+    "correct": 1,
+    "explain": "Ratan Tata's vision was 'people's car at ₹1 lakh,' but the marketing landed as 'world's cheapest.' In status-conscious India, no one wants to be seen owning the cheapest anything. Words frame perception.",
+    "tag": "positioning",
+    "difficulty": 1
+  },
+  {
+    "id": "qb-002",
+    "q": "Avis built a brand around being #2 with the slogan:",
+    "options": ["'We're better than Hertz'", "'We try harder'", "'#2 means smaller queues'", "'Drive Avis. Forget Hertz.'"],
+    "correct": 1,
+    "explain": "'We're #2. We try harder.' (1962, DDB) — by openly admitting weakness, Avis turned trust into market share. They went from -$3.2M to +$1.2M profit in a year.",
+    "tag": "positioning",
+    "difficulty": 1
+  },
+  {
+    "id": "qb-003",
+    "q": "When Coca-Cola reformulated to 'New Coke' in 1985, what happened?",
+    "options": [
+      "It outsold the original within a year",
+      "It was banned in 12 states for chemical content",
+      "Public backlash brought back Coca-Cola Classic in 79 days",
+      "It was successful only in the US South"
+    ],
+    "correct": 2,
+    "explain": "New Coke won blind taste tests but failed in market. Customers weren't drinking sugar water — they were drinking the IDEA of Coke. After 79 days, Classic returned. Lesson: brand = memory, not formula.",
+    "tag": "psychology",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-004",
+    "q": "What is 'shrinkflation' as practised by Parle-G?",
+    "options": [
+      "Reducing variety to save costs",
+      "Reducing pack size while keeping the price the same",
+      "Inflating the package volume with air",
+      "Discontinuing low-margin SKUs"
+    ],
+    "correct": 1,
+    "explain": "Parle-G held the ₹5 price from 1994-2021 by quietly shrinking the pack. ₹5 is a magic number for kids' pocket money — psychologically anchored — so it stays even as gram weight falls.",
+    "tag": "pricing",
+    "difficulty": 1
+  },
+  {
+    "id": "qb-005",
+    "q": "Why did Coca-Cola buy Thums Up in 1993?",
+    "options": [
+      "To gain Indian distribution networks",
+      "To eventually retire it and push Coke",
+      "To use the bottling lines for Sprite",
+      "To enter the rural market"
+    ],
+    "correct": 1,
+    "explain": "Coke acquired Parle's brands intending to phase Thums Up out. But Thums Up's strong-flavour, masculine positioning was too entrenched. By 2017, Thums Up crossed $1B — outselling Coke in India.",
+    "tag": "positioning",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-006",
+    "q": "Which two-word ad copy is credited with launching modern advertising?",
+    "options": ["'Just Do It'", "'Think Different'", "'Think Small'", "'Got Milk?'"],
+    "correct": 2,
+    "explain": "DDB's 1959 'Think Small' ad for VW used minimalist white space and irony — a counter to chrome-heavy American auto ads. It birthed the modern creative-led era under Bill Bernbach.",
+    "tag": "advertising",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-007",
+    "q": "What was the Marlboro Man originally created to do?",
+    "options": [
+      "Replace celebrity endorsements",
+      "Reposition Marlboro from a women's cigarette to men's",
+      "Compete with Hollywood Westerns",
+      "Test rural advertising effectiveness"
+    ],
+    "correct": 1,
+    "explain": "Pre-1954, Marlboro was a women's filter cigarette ('Mild as May'). Leo Burnett invented the cowboy to flip it masculine. Within 4 years, Marlboro became the world's #1 cigarette. Same product, different story.",
+    "tag": "repositioning",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-008",
+    "q": "What does 'genericide' mean in branding?",
+    "options": [
+      "When a brand fails due to bad ads",
+      "When a brand becomes the generic name for the category, losing trademark protection",
+      "When a brand is merged with a parent company",
+      "When a brand's product is copied by generics"
+    ],
+    "correct": 1,
+    "explain": "Xerox, Aspirin, Escalator, Trampoline — all lost trademark protection by becoming generic. Bisleri risked it in India but recovered. Becoming a verb is good; losing the trademark is not.",
+    "tag": "category",
+    "difficulty": 3
+  },
+  {
+    "id": "qb-009",
+    "q": "Why did Maggi recover quickly from the 2015 FSSAI ban?",
+    "options": [
+      "Aggressive legal counter-suits",
+      "Heavy discounting on relaunch",
+      "Emotional 'nostalgia' campaign + clear narrative ('Maggi is back')",
+      "Reformulating the product entirely"
+    ],
+    "correct": 2,
+    "explain": "Nestlé burned 35,000 tonnes of stock and reformulated, but the comeback engine was emotional — 'we missed you, you missed us.' 60% market share returned in a year. Crisis recovery is about giving permission to forgive.",
+    "tag": "crisis",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-010",
+    "q": "boAt's primary edge over JBL in India was:",
+    "options": [
+      "Better audio specifications",
+      "Lower import duties",
+      "Lifestyle / community positioning ('boAtheads', IPL, cricket tribe)",
+      "Larger retail distribution"
+    ],
+    "correct": 2,
+    "explain": "boAt didn't compete on specs. Aman Gupta sold a tribe — IPL sponsorships, 'boAthead' identity, unboxing as a moment. Indian Gen Z bought belonging. JBL sold features.",
+    "tag": "challenger",
+    "difficulty": 1
+  },
+  {
+    "id": "qb-011",
+    "q": "Patanjali's category disruption was based on:",
+    "options": [
+      "Lower manufacturing cost",
+      "Reframing FMCG as 'foreign chemical vs swadeshi pure'",
+      "Better distribution than HUL",
+      "Endorsements by film stars"
+    ],
+    "correct": 1,
+    "explain": "Baba Ramdev didn't out-formulate HUL. He repositioned the entire category through nationalism + ayurveda. Identity became the product. Worth ₹10,000 cr by 2017.",
+    "tag": "positioning",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-012",
+    "q": "Why is the Amul Girl considered a branding masterpiece?",
+    "options": [
+      "She's voiced by a famous actress",
+      "Topical, hand-drawn ads since 1966 — never ages, never gets cancelled, costs little",
+      "She's officially a national mascot",
+      "She holds the record for most ad awards"
+    ],
+    "correct": 1,
+    "explain": "Sylvester daCunha drew her in 1966. She's been topical-cartooning every event since — IPL, Modi, Rushdie, COVID. World's longest-running ad campaign. A character is a moat: never ages, can't be cancelled.",
+    "tag": "icon",
+    "difficulty": 1
+  },
+  {
+    "id": "qb-013",
+    "q": "Why does a new Rolex Daytona cost less than a used one?",
+    "options": [
+      "Used ones include collector documentation",
+      "Manufactured scarcity — supply constrained, not price",
+      "Customs duties on new imports",
+      "Inflation since the model was launched"
+    ],
+    "correct": 1,
+    "explain": "Retail Daytona ~$14,800; secondary market $35,000+. Rolex limits supply by quota, not pricing. Scarcity, not features, is the brand asset. Same play: Hermès Birkin, Ferrari Purosangue.",
+    "tag": "luxury",
+    "difficulty": 3
+  },
+  {
+    "id": "qb-014",
+    "q": "Cadbury's 'Purity Sealed' wrapper + Amitabh Bachchan campaign was a response to:",
+    "options": [
+      "A new competitor entering India",
+      "The 2003 worms-in-bars crisis",
+      "FSSAI labelling regulations",
+      "A failed product launch"
+    ],
+    "correct": 1,
+    "explain": "October 2003: worms found in Cadbury bars in Maharashtra. Sales fell 30%. Recovery: redesigned 'Purity Sealed' packaging + Amitabh as ambassador. Trust returned in 8 months. Acknowledge → re-engineer perception.",
+    "tag": "crisis",
+    "difficulty": 2
+  },
+  {
+    "id": "qb-015",
+    "q": "Mamaearth's positioning of 'toxin-free' is technically:",
+    "options": [
+      "A regulatory designation",
+      "An emotional claim — most 'toxins' (parabens, sulphates) are scientifically safe at usage levels",
+      "Patented terminology",
+      "A medical certification"
+    ],
+    "correct": 1,
+    "explain": "'Toxin-free' isn't a chemistry term — it's a feeling. Mamaearth IPO'd at ₹10,000+ cr by selling reassurance to anxious millennial parents. Plum, Wow, Derma Co. all use the same fear lever.",
+    "tag": "positioning",
+    "difficulty": 3
+  }
+]

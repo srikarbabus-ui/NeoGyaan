@@ -1,0 +1,186 @@
+[
+  {
+    "id": "case-tata-nano",
+    "title": "Tata Nano: How a ₹1 lakh dream became a brand cautionary tale",
+    "subtitle": "Positioning lessons from India's most ambitious car",
+    "hero": "🚗",
+    "panels": [
+      {
+        "heading": "The Vision",
+        "body": "Ratan Tata saw a family of four on a scooter in Mumbai rain. He pledged to build a safe car for them — for ₹1 lakh. In 2003 nobody believed it was possible."
+      },
+      {
+        "heading": "The Engineering Miracle",
+        "body": "5 years, 500 engineers, 37 patents. Launched Jan 2008 at Auto Expo Delhi. Cost: ₹1 lakh ex-factory. The world called it the cheapest car ever made.",
+        "highlight": "₹1,00,000 — a price no one had achieved before"
+      },
+      {
+        "heading": "The Word That Killed It",
+        "body": "Global media headline: 'World's cheapest car.' Indian aspirational class read it as 'a car for the poor.' Owning the cheapest anything was a status downgrade.",
+        "twist": true
+      },
+      {
+        "heading": "The Singur Wound",
+        "body": "Land protests forced relocation from West Bengal to Gujarat. Production delayed 18 months. By the time supply matured, the brand had absorbed two body blows."
+      },
+      {
+        "heading": "The Fire That Wasn't Forgotten",
+        "body": "A handful of early Nanos caught fire (electrical issues). Tata fixed them quickly — but 'cheap car catches fire' became internet shorthand. Engineering won; perception lost."
+      },
+      {
+        "heading": "The End",
+        "body": "Production ended 2018 after fewer than 300,000 units sold across a decade. The factory pivoted to other models. Ratan Tata called it 'a learning.'"
+      },
+      {
+        "heading": "The Lesson Taught in Every B-School",
+        "body": "Same product, different word: 'most affordable family car' instead of 'cheapest car' might have changed history. Words frame perception, perception is the brand."
+      }
+    ],
+    "takeaway": "Engineering builds the product. Words build the brand. They are not the same thing.",
+    "tags": ["positioning", "indian-business", "failure"]
+  },
+  {
+    "id": "case-kingfisher-airlines",
+    "title": "Kingfisher Airlines: How a beer brand crashed an airline",
+    "subtitle": "Brand extension is not a free transfer of equity",
+    "hero": "✈️",
+    "panels": [
+      {
+        "heading": "The Promise",
+        "body": "May 2005: Kingfisher Airlines launches as India's first premium full-service carrier. Vijay Mallya's pitch — 'King of Good Times' — would translate from beer to aviation."
+      },
+      {
+        "heading": "The Theatre",
+        "body": "In-flight: 5-course meals, leather seats, branded amenity kits. Cabin crew uniforms by Manish Malhotra. The most lavish Indian airline ever launched.",
+        "highlight": "Rated 5-star Skytrax — only Indian carrier to ever earn it"
+      },
+      {
+        "heading": "The Mismatch No One Saw",
+        "body": "Beer drinkers and business travellers are different audiences. Kingfisher beer = parties. Premium business flyers wanted reliability, on-time, predictability. The brand promised the wrong thing.",
+        "twist": true
+      },
+      {
+        "heading": "The Air Deccan Mistake",
+        "body": "2007: Mallya buys Air Deccan (low-cost) and folds it into Kingfisher Red. Now Kingfisher meant both luxury AND budget. The brand split. Premium customers fled."
+      },
+      {
+        "heading": "The Money Disappears",
+        "body": "Fuel prices spiked, debt ballooned past $2.5B. Banks froze accounts. Salaries unpaid. By 2012, Kingfisher had become India's most public airline failure — and a fraud investigation."
+      },
+      {
+        "heading": "The Aftermath",
+        "body": "DGCA suspended licence Oct 2012. Mallya fled to UK in 2016. His Kingfisher beer brand lives on with United Breweries (now Heineken's). Same name, totally different fate."
+      }
+    ],
+    "takeaway": "Brand equity transfers only when the customer-promise transfers. Aviation isn't beer with wings.",
+    "tags": ["extension", "indian-business", "failure"]
+  },
+  {
+    "id": "case-old-spice-2010",
+    "title": "Old Spice: How a 75-year-old aftershave became cool again",
+    "subtitle": "A masterclass in repositioning without reformulating",
+    "hero": "🧴",
+    "panels": [
+      {
+        "heading": "The Problem",
+        "body": "By 2008, Old Spice was 'your grandfather's aftershave.' P&G research showed: 60% of body wash purchases were made by women, for men in their lives. Old Spice was being skipped entirely by that buyer."
+      },
+      {
+        "heading": "The Insight",
+        "body": "The customer wasn't men. It was the women buying for them. The campaign needed to make Old Spice feel desirable to *her*, not impressive to him."
+      },
+      {
+        "heading": "The Ad",
+        "body": "Wieden+Kennedy made 'The Man Your Man Could Smell Like' (Feb 2010). Isaiah Mustafa, shirtless, addressing women directly, in surreal Continuous-take comedy. 30 seconds. No product specs.",
+        "highlight": "107% sales increase in 30 days — among the largest measured in CPG history"
+      },
+      {
+        "heading": "The Twist",
+        "body": "Then they did something nobody had done before: real-time video responses. 186 personalised videos to fans, celebrities, journalists — all shot in 48 hours, from one set, in-character.",
+        "twist": true
+      },
+      {
+        "heading": "The Result",
+        "body": "Brand became #1 male body wash within 6 months. 1.4 billion media impressions. Over 200 million YouTube views. All from a brand declared dead."
+      },
+      {
+        "heading": "What Changed",
+        "body": "Same formula. Same packaging. Same price. The only thing that changed was how it was talked about — and to whom."
+      }
+    ],
+    "takeaway": "If you can't change the product, change the conversation. Repositioning is the cheapest reformulation.",
+    "tags": ["repositioning", "advertising", "comeback"]
+  },
+  {
+    "id": "case-jio-launch",
+    "title": "Jio: Free 4G as the world's biggest brand stunt",
+    "subtitle": "How Mukesh Ambani gave away $25 billion to own a category",
+    "hero": "📶",
+    "panels": [
+      {
+        "heading": "The Setup",
+        "body": "Sept 2016: India's mobile data was expensive — ₹250/GB on average. Reliance had spent years quietly building a 4G-only network covering 18,000+ cities."
+      },
+      {
+        "heading": "The Bomb",
+        "body": "Mukesh Ambani's announcement: free voice calls forever, free 4G data till March 2017. No catch. SIM cards distributed free in stores. Queues snaked around city blocks.",
+        "highlight": "100 million subscribers in 170 days — fastest scale-up in telecom history"
+      },
+      {
+        "heading": "Not a 'Cheap' Brand",
+        "body": "Critically: Jio wasn't positioned as the budget option. The framing was 'digital revolution for India' — Modi quoted, Bollywood stars in ads, slogan 'Jio Digital Life.' Free was framed as liberation, not discount.",
+        "twist": true
+      },
+      {
+        "heading": "The Domino Effect",
+        "body": "Idea, Vodafone, Airtel — incumbents — bled. Idea + Vodafone merged 2018. RCom collapsed 2019. Within 3 years, Indian telecom went from a 6-player market to effectively 3."
+      },
+      {
+        "heading": "The Real Game",
+        "body": "Free data was customer acquisition cost. Jio later sold stakes to Facebook ($5.7B), Google ($4.5B), KKR, Silver Lake — at valuations that recovered the spend many times over."
+      },
+      {
+        "heading": "The Lesson",
+        "body": "Free isn't a price. It's a story. Tell it with conviction and 'free' becomes onboarding to a worldview, not a discount."
+      }
+    ],
+    "takeaway": "Price is the most copyable lever in business. Story is the least.",
+    "tags": ["positioning", "indian-business", "disruption"]
+  },
+  {
+    "id": "case-cadbury-1993",
+    "title": "Cadbury Worms: How to survive a brand-killing crisis",
+    "subtitle": "A textbook crisis-comms recovery from 2003",
+    "hero": "🍫",
+    "panels": [
+      {
+        "heading": "The Day Trust Broke",
+        "body": "October 2003: A Pune consumer found worms in a Cadbury Dairy Milk bar. News spread. Within a week, 8 more cases reported across Maharashtra."
+      },
+      {
+        "heading": "The Easy Wrong Move",
+        "body": "Most companies would deny — blame retailers, blame storage, blame the consumer. Sales had dropped 30% in two weeks. Defensiveness was the instinct.",
+        "highlight": "Cadbury's market share fell from ~70% to ~50% in 4 weeks"
+      },
+      {
+        "heading": "The Brave Move",
+        "body": "Cadbury didn't deny. They acknowledged retail-level storage as the failure point. Then they re-engineered: 'Purity Sealed' wrapper introduced — an extra aluminum layer at extra cost, on every bar.",
+        "twist": true
+      },
+      {
+        "heading": "The Ambassador",
+        "body": "They signed Amitabh Bachchan — the most trusted man in India at the time. His TV spot: 'I've trusted Cadbury for years.' Trust transferred from him to the bar."
+      },
+      {
+        "heading": "The Recovery",
+        "body": "8 months later, Cadbury market share was back above 70%. Revenue grew. The 'Purity Sealed' wrapper became a feature competitors couldn't easily match — turning a crisis into a moat."
+      },
+      {
+        "heading": "The Counter-Example",
+        "body": "Compare Boeing 2024 (737 MAX door blowout): denied, deflected, blamed pilots. Lost 30% market value. Crisis comms isn't a discipline you can wing — it's an entire playbook."
+      }
+    ],
+    "takeaway": "In a crisis: acknowledge fast, fix visibly, borrow trust. Apology campaigns don't work — engineering does.",
+    "tags": ["crisis", "indian-business", "recovery"]
+  }
+]

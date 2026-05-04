@@ -1,0 +1,110 @@
+[
+  {
+    "id": "case-chatgpt-launch",
+    "title": "ChatGPT: The 60-day product that reshaped tech",
+    "subtitle": "How a research preview became the iPhone moment of AI",
+    "hero": "💬",
+    "panels": [
+      {
+        "heading": "The Quiet Setup",
+        "body": "Late November 2022. OpenAI's GPT-3 had been around for two years, mostly used by developers via API. The team built a chat interface as a 'research preview' to gather feedback. Internal expectations: maybe a million users."
+      },
+      {
+        "heading": "Launch Day",
+        "body": "Nov 30, 2022: ChatGPT goes live with a tweet. No press launch. No paid marketing. Within 5 days: 1 million users. Within 60 days: 100 million. The fastest consumer-product adoption in history.",
+        "highlight": "100M users in 2 months — TikTok took 9, Instagram took 2.5 years"
+      },
+      {
+        "heading": "The Panic",
+        "body": "Google declared a 'code red.' Larry Page and Sergey Brin returned from semi-retirement. Sundar Pichai cancelled holidays. Bard was rushed to a launch in Feb 2023. The first demo had a factual error. Stock dropped $100B.",
+        "twist": true
+      },
+      {
+        "heading": "The Realignment",
+        "body": "Microsoft doubled down on its OpenAI investment ($10B+). Anthropic accelerated Claude's release. Meta bet on open-source with Llama. By mid-2023, the entire industry had restructured around generative AI."
+      },
+      {
+        "heading": "The Sober Truth",
+        "body": "ChatGPT's success wasn't the model — GPT-3.5 was 18 months old. It was the chat interface. Conversational UI made the same model feel 100x more useful. Distribution and design beat raw capability."
+      },
+      {
+        "heading": "The Lesson",
+        "body": "The technology had been ready for 2 years. The product hadn't. The win was packaging an existing capability into something a non-engineer could use in 5 seconds."
+      }
+    ],
+    "takeaway": "AI capability ≠ AI product. The interface is often the breakthrough.",
+    "tags": ["history", "openai", "interface"]
+  },
+  {
+    "id": "case-deepseek-2025",
+    "title": "DeepSeek's $5M Bomb",
+    "subtitle": "How a Chinese lab broke the compute-moat assumption",
+    "hero": "💥",
+    "panels": [
+      {
+        "heading": "The Quiet Backstory",
+        "body": "DeepSeek is the AI arm of High-Flyer, a Chinese quant hedge fund. Founded 2023. They had H100 GPUs (acquired before US export controls), but only ~10,000 — peanuts vs OpenAI's 500,000+."
+      },
+      {
+        "heading": "The Release",
+        "body": "Jan 20, 2025: DeepSeek releases R1 — a reasoning model competitive with OpenAI's o1, sometimes better. Open weights. MIT-licensed. Free to download and run.",
+        "highlight": "Reported training cost: $5.6M vs OpenAI's billions"
+      },
+      {
+        "heading": "The Reaction",
+        "body": "Jan 27, 2025: Nvidia stock falls 17% in one day — $600B in market cap evaporates. Largest single-day loss for any US company in history. The narrative 'compute moats are unbreakable' was shattered overnight.",
+        "twist": true
+      },
+      {
+        "heading": "The Innovation",
+        "body": "DeepSeek didn't have more compute — they had better algorithms. Mixture-of-Experts routing, FP8 training, multi-token prediction. They published every trick. The world saw that algorithmic progress + efficiency could match brute-force scale."
+      },
+      {
+        "heading": "The Aftermath",
+        "body": "OpenAI accelerated o3 release. Anthropic released Claude 3.7. Meta increased its capex. The race intensified. Six months later: smaller, faster, more efficient models from every lab. Costs collapsed across the industry."
+      },
+      {
+        "heading": "The Open Question",
+        "body": "If $5M can match $5B today, what does $50M get tomorrow? The 'foundation-model startup' moat — once thought to need $100B+ — looks porous. The strategic question is no longer 'who has compute?' but 'who's distilling fastest?'"
+      }
+    ],
+    "takeaway": "Algorithmic efficiency compounds. Compute moats erode. The advantage curve in AI is steeper and shorter than in traditional software.",
+    "tags": ["industry", "history", "open-source"]
+  },
+  {
+    "id": "case-alphafold",
+    "title": "AlphaFold: AI Solves a 50-Year Biology Problem",
+    "subtitle": "How DeepMind cracked protein folding and won a Nobel",
+    "hero": "🧬",
+    "panels": [
+      {
+        "heading": "The Problem (1972 - 2020)",
+        "body": "Proteins are sequences of amino acids that fold into 3D shapes. The shape determines function. Predicting that shape from sequence alone — 'the protein folding problem' — had stumped biology for 50 years. CASP, the field's main competition, hadn't seen substantial progress in a decade."
+      },
+      {
+        "heading": "The Bet",
+        "body": "DeepMind, fresh off AlphaGo, applied deep learning to the problem. Lab built a system trained on the Protein Data Bank — known structures from X-ray crystallography. AlphaFold-1 entered CASP13 (2018) and shocked everyone."
+      },
+      {
+        "heading": "The Breakthrough",
+        "body": "CASP14 (2020): AlphaFold-2 achieved near-experimental accuracy on most proteins. Median error: ~1 Ångström. Other entries averaged 3-4Å. The problem wasn't 'solved' but the gap was so large that the field declared it effectively done.",
+        "highlight": "GDT score 92.4 — experimental quality is ~95",
+        "twist": true
+      },
+      {
+        "heading": "The Gift",
+        "body": "Instead of paywalling, DeepMind partnered with EMBL-EBI to release AlphaFold structures for 200M+ proteins — essentially every known protein from every known organism — for free. Drug discovery timelines for many classes collapsed from years to months."
+      },
+      {
+        "heading": "The Recognition",
+        "body": "October 2024: Demis Hassabis and John Jumper win the Nobel Prize in Chemistry. The first Nobel awarded for AI work. The committee cited 'cracking the code of biology's structures.'"
+      },
+      {
+        "heading": "The Bigger Pattern",
+        "body": "AlphaProof (mathematics), AlphaProteo (protein design), GNoME (materials science) — DeepMind keeps finding domains where structured AI beats human researchers on narrow problems. Scientific AI is graduating from chatbot to lab partner."
+      }
+    ],
+    "takeaway": "AI for science is the quiet, real revolution. While ChatGPT got headlines, AlphaFold transformed biology.",
+    "tags": ["science", "deepmind", "biology"]
+  }
+]

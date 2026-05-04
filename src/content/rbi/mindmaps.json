@@ -1,0 +1,188 @@
+[
+  {
+    "id": "mm-monetary-policy",
+    "title": "RBI Monetary Policy Tools",
+    "root": {
+      "id": "mp",
+      "label": "Monetary Policy",
+      "detail": "Tools the RBI uses to manage money supply, inflation, and growth.",
+      "children": [
+        {
+          "id": "quant",
+          "label": "Quantitative Tools",
+          "detail": "Affect overall money supply.",
+          "children": [
+            { "id": "repo",  "label": "Repo Rate (5.25%)", "detail": "Rate at which RBI lends to banks against govt securities. Most-used policy lever." },
+            { "id": "sdf",   "label": "SDF (5.00%)",       "detail": "Standing Deposit Facility — floor of LAF corridor since April 2022. Banks park surplus." },
+            { "id": "msf",   "label": "MSF (5.50%)",       "detail": "Marginal Standing Facility — ceiling of LAF corridor. Emergency overnight borrowing." },
+            { "id": "crr",   "label": "CRR (4%)",          "detail": "Cash with RBI, no interest. Currently 4% of NDTL." },
+            { "id": "slr",   "label": "SLR (18%)",         "detail": "Held in safe assets (govt securities, gold, cash). Earns interest." },
+            { "id": "omo",   "label": "OMO",               "detail": "Open Market Operations — RBI buys/sells govt securities to inject/absorb liquidity." }
+          ]
+        },
+        {
+          "id": "qual",
+          "label": "Qualitative Tools",
+          "detail": "Affect specific sectors or behaviours.",
+          "children": [
+            { "id": "ltv",     "label": "LTV ratios",      "detail": "Loan-to-Value caps on housing, gold, etc." },
+            { "id": "margin",  "label": "Margin requirements","detail": "Higher margins on speculative loans." },
+            { "id": "rationing","label": "Credit rationing","detail": "Direct controls on sectoral credit." },
+            { "id": "moral",   "label": "Moral suasion",   "detail": "Informal pressure on banks (governor's letters, speeches)." }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mm-budget-structure",
+    "title": "Union Budget — Receipts & Expenditure",
+    "root": {
+      "id": "budget",
+      "label": "Union Budget 2026-27",
+      "detail": "Total expenditure ₹53.5 lakh cr | Fiscal deficit 4.3% of GDP",
+      "children": [
+        {
+          "id": "receipts",
+          "label": "Receipts",
+          "detail": "Where the rupee comes from",
+          "children": [
+            {
+              "id": "revenue",
+              "label": "Revenue Receipts",
+              "children": [
+                { "id": "tax",    "label": "Tax revenue",    "detail": "Income tax (21%), Corporation tax (18%), GST (15%), Excise (6%), Customs (4%)" },
+                { "id": "nontax", "label": "Non-tax revenue","detail": "Dividends from PSUs, RBI surplus, fees" }
+              ]
+            },
+            {
+              "id": "capital",
+              "label": "Capital Receipts",
+              "children": [
+                { "id": "borrow", "label": "Borrowings",       "detail": "Funds the fiscal deficit (4.3% of GDP)" },
+                { "id": "disinvest","label": "Disinvestment",  "detail": "Selling stakes in PSUs (target ₹80,000 cr in 2026-27)" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "expenditure",
+          "label": "Expenditure",
+          "detail": "Where the rupee goes",
+          "children": [
+            {
+              "id": "revenuex",
+              "label": "Revenue Expenditure",
+              "detail": "Day-to-day running",
+              "children": [
+                { "id": "interest", "label": "Interest payments", "detail": "20% of total — largest single head" },
+                { "id": "subsidy",  "label": "Major subsidies",   "detail": "6% — food, fertiliser, fuel" },
+                { "id": "salaries", "label": "Salaries & pensions" }
+              ]
+            },
+            {
+              "id": "capitalx",
+              "label": "Capital Expenditure",
+              "detail": "Asset creation — ₹12.2 lakh cr in BE 2026-27",
+              "children": [
+                { "id": "infra",   "label": "Infrastructure",   "detail": "Roads, railways, ports, defence" },
+                { "id": "loans",   "label": "Loans to states",  "detail": "Long-term capital support" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mm-bima-trinity",
+    "title": "IRDAI's Bima Trinity",
+    "root": {
+      "id": "trinity",
+      "label": "Bima Trinity",
+      "detail": "IRDAI's three-pronged push for 'Insurance for All by 2047'",
+      "children": [
+        {
+          "id": "sugam",
+          "label": "Bima Sugam",
+          "detail": "Digital marketplace — the 'UPI for insurance'",
+          "children": [
+            { "id": "buy",     "label": "Buy any policy" },
+            { "id": "claim",   "label": "Claim digitally" },
+            { "id": "port",    "label": "Port between insurers" },
+            { "id": "service", "label": "Service & renewal" }
+          ]
+        },
+        {
+          "id": "vistaar",
+          "label": "Bima Vistaar",
+          "detail": "Bundled affordable cover for the masses",
+          "children": [
+            { "id": "life",   "label": "Life cover" },
+            { "id": "health", "label": "Health cover" },
+            { "id": "property","label": "Property cover" },
+            { "id": "accident","label": "Personal accident" }
+          ]
+        },
+        {
+          "id": "vahak",
+          "label": "Bima Vahak",
+          "detail": "Women-led rural distribution force — door-to-door insurance agents",
+          "children": [
+            { "id": "rural",   "label": "Last-mile rural reach" },
+            { "id": "women",   "label": "Women empowerment angle" },
+            { "id": "trust",   "label": "Local trust networks" }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mm-banking-types",
+    "title": "Types of Banks in India",
+    "root": {
+      "id": "banks",
+      "label": "Indian Banking System",
+      "children": [
+        {
+          "id": "scheduled",
+          "label": "Scheduled Banks (in 2nd Schedule of RBI Act)",
+          "children": [
+            {
+              "id": "commercial",
+              "label": "Commercial Banks",
+              "children": [
+                { "id": "psb",     "label": "Public Sector (e.g. SBI, PNB)" },
+                { "id": "private", "label": "Private Sector (HDFC, ICICI, Axis)" },
+                { "id": "foreign", "label": "Foreign Banks (Citi, HSBC, StanChart)" },
+                { "id": "rrb",     "label": "Regional Rural Banks (RRBs)" }
+              ]
+            },
+            {
+              "id": "cooperative",
+              "label": "Cooperative Banks",
+              "children": [
+                { "id": "urbancoop", "label": "Urban Cooperative" },
+                { "id": "rurralcoop","label": "State / Central / Primary Cooperative" }
+              ]
+            },
+            {
+              "id": "diff",
+              "label": "Differentiated Banks",
+              "detail": "Niche-licensed banks with restricted scope",
+              "children": [
+                { "id": "sfb",       "label": "Small Finance Banks", "detail": "AU, Equitas, Ujjivan — focus on small loans, MSMEs" },
+                { "id": "payments",  "label": "Payments Banks",      "detail": "Airtel, Paytm, India Post, Fino, Jio — deposits up to ₹2 lakh, no lending" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nonscheduled",
+          "label": "Non-Scheduled Banks",
+          "detail": "Not in 2nd Schedule — limited RBI privileges. Few remain."
+        }
+      ]
+    }
+  }
+]

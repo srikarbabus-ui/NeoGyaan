@@ -1,0 +1,165 @@
+[
+  {
+    "id": "qp-001",
+    "q": "What was Instagram before it was Instagram?",
+    "options": ["Hipstagram (filter app)", "Burbn (check-in + photos + games)", "Photoboard (private photo album)", "Quickr (instant photo share)"],
+    "correct": 1,
+    "explain": "Burbn was a Foursquare-like check-in app with too many features. Founders noticed users only used the photo+filter+share part. They cut everything else and rebranded. Lesson: kill what users ignore.",
+    "tag": "pivot",
+    "difficulty": 1
+  },
+  {
+    "id": "qp-002",
+    "q": "How did Dropbox validate demand before building?",
+    "options": [
+      "Closed-beta with 50 users",
+      "A 4-minute screencast video showing the product in action",
+      "Surveys with 10,000 respondents",
+      "An open-source prototype on GitHub"
+    ],
+    "correct": 1,
+    "explain": "Drew Houston posted a screencast of the proposed product — file sync between Mac, PC, iPhone. Beta waitlist went from 5,000 to 75,000 overnight. An MVP can be a video, not a product.",
+    "tag": "mvp",
+    "difficulty": 1
+  },
+  {
+    "id": "qp-003",
+    "q": "What is Sean Ellis's 'product-market fit' test?",
+    "options": [
+      "DAU/MAU ratio above 50%",
+      "Net Promoter Score above 70",
+      "≥40% of users say they'd be 'very disappointed' if the product disappeared",
+      "MoM growth above 20% for 3 months"
+    ],
+    "correct": 2,
+    "explain": "Sean Ellis (Dropbox, LogMeIn) found that 40% 'very disappointed' is the empirical threshold separating products that survive from those that don't. Below 40%, you're still searching for PMF.",
+    "tag": "framework",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-004",
+    "q": "Why did Bezos ban PowerPoint at Amazon?",
+    "options": [
+      "Cost of Microsoft licences",
+      "Bullets hide weak thinking; narrative memos expose it",
+      "Slides slowed down meetings",
+      "PowerPoint files were too large to email"
+    ],
+    "correct": 1,
+    "explain": "Amazon meetings start with 20 minutes of silent reading of a 6-page memo. Bezos's view: bullets let you sound smart without being smart. Sentences force you to think.",
+    "tag": "process",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-005",
+    "q": "What is 'Jobs to be Done' (JTBD)?",
+    "options": [
+      "A roadmap prioritisation framework",
+      "A theory: customers 'hire' products to do specific jobs in their lives",
+      "An OKR alternative",
+      "A user research methodology by Nielsen"
+    ],
+    "correct": 1,
+    "explain": "Christensen's JTBD: people don't buy products, they hire them for jobs. McDonald's realised commuters 'hired' milkshakes to make boring drives less boring — so they made them thicker. Sales doubled.",
+    "tag": "framework",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-006",
+    "q": "How did Slack come into being?",
+    "options": [
+      "Built from scratch by ex-Yahoo execs",
+      "It was the internal chat tool from Stewart Butterfield's failed game 'Glitch'",
+      "Acquired from a smaller competitor",
+      "Spun off from Flickr"
+    ],
+    "correct": 1,
+    "explain": "Glitch (an online game) failed. The internal communication tool the team built to ship it was the real product. Sold to Salesforce for $27.7B in 2020.",
+    "tag": "pivot",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-007",
+    "q": "Razorpay's strategic wedge against Paytm/PayU was:",
+    "options": [
+      "Cheaper transaction fees",
+      "Sell to developers via clean API docs (bottom-up), not merchants via sales (top-down)",
+      "Government contracts and integrations",
+      "TV advertising during IPL"
+    ],
+    "correct": 1,
+    "explain": "Developers integrated Razorpay first, then convinced their bosses internally. PayU/Paytm relied on a sales force selling to merchants. Bottom-up developer adoption was the moat.",
+    "tag": "wedge",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-008",
+    "q": "Why did Tinder use a swipe gesture instead of buttons?",
+    "options": [
+      "Patent reasons",
+      "User testing showed people instinctively swiping cards on iPad — they followed user behaviour",
+      "Buttons looked dated in 2012",
+      "Swipes used less battery than taps"
+    ],
+    "correct": 1,
+    "explain": "Original prototype had yes/no buttons. iPad user testing revealed instinctive card-swiping. Sean Rad: 'The product followed user behaviour, not vice versa.' Swipe became a verb.",
+    "tag": "ux",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-009",
+    "q": "Which positioning trick made Airtable an $11B company?",
+    "options": [
+      "Free tier + open source",
+      "Reframing as 'spreadsheet but database' — familiar mental model, new power",
+      "Pre-built templates for finance teams",
+      "AI-generated formulas before competitors"
+    ],
+    "correct": 1,
+    "explain": "Airtable didn't pitch 'database for non-engineers.' They pitched 'spreadsheet but better.' Users didn't have to learn anything new. Reframing existing tools is often easier than inventing new categories.",
+    "tag": "positioning",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-010",
+    "q": "Snapchat's product insight in 2011 was:",
+    "options": [
+      "Photos should be square",
+      "Most communication is meant to be ephemeral, not permanent",
+      "Teens want a private network from parents",
+      "Camera-first beats text-first apps"
+    ],
+    "correct": 1,
+    "explain": "Every social network in 2011 was permanence-obsessed. Spiegel realised that ephemerality matched real conversation. The 10-second disappearing photo became a category.",
+    "tag": "insight",
+    "difficulty": 1
+  },
+  {
+    "id": "qp-011",
+    "q": "Why did CRED launch invite-only with a 750+ credit score gate?",
+    "options": [
+      "Regulatory requirements",
+      "To create exclusivity and emotional belonging — the friction WAS the product",
+      "Server capacity limitations",
+      "RBI mandate for credit-card apps"
+    ],
+    "correct": 1,
+    "explain": "Kunal Shah excluded 99% of India intentionally. Those who got in felt elite. Counter-intuitive friction created brand value. Same play: Clubhouse, Hey Email, early Gmail.",
+    "tag": "psychology",
+    "difficulty": 2
+  },
+  {
+    "id": "qp-012",
+    "q": "What killed BlackBerry's smartphone dominance?",
+    "options": [
+      "Higher prices than Nokia",
+      "Apple's choice to remove the physical keyboard, enabling unlimited app possibilities",
+      "Better cameras on competitors",
+      "5G rollout delays"
+    ],
+    "correct": 1,
+    "explain": "In 2007, every smartphone had a physical keyboard. Apple removed it — bet on touch + apps + glass. BlackBerry kept the keyboard, lost the future. Sometimes the obvious feature is the one to remove.",
+    "tag": "vision",
+    "difficulty": 1
+  }
+]

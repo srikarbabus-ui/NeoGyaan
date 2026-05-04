@@ -1,0 +1,162 @@
+[
+  {
+    "id": "rbi-governor-2024",
+    "hook": "GA — CURRENT",
+    "title": "RBI Governor: Sanjay Malhotra",
+    "body": "Sanjay Malhotra took charge as the 26th Governor of RBI on Dec 11, 2024, succeeding Shaktikanta Das. A 1990-batch IAS officer (Rajasthan cadre), he was Revenue Secretary at MoF before joining RBI.",
+    "tag": "ga",
+    "whyToday": "Frequently asked across RBI/IRDA/SEBI Phase 1 GA. Tenure: 3 years. Key signal: rate-cut cycle through 2025."
+  },
+  {
+    "id": "rbi-repo-rate-2026",
+    "hook": "BANKING — CURRENT",
+    "title": "Repo rate at 5.25% (April 2026)",
+    "body": "RBI cut repo by 125 bps starting Feb 2025 — its most aggressive easing since 2019. Held at 5.25% in Feb and April 2026 MPC meetings. Stance: neutral. CPI inflation projection: 4.6% for FY27.",
+    "tag": "banking",
+    "whyToday": "Active rate cycle = high probability question. Memorise: SDF 5.00%, Repo 5.25%, MSF 5.50%, Bank Rate 5.50%."
+  },
+  {
+    "id": "rbi-mpc-composition",
+    "hook": "BANKING",
+    "title": "MPC has 6 members — 3+3 split",
+    "body": "Monetary Policy Committee has 3 RBI members (Governor as Chair, Deputy Governor for monetary policy, RBI-nominated officer) and 3 external members appointed by the central government for 4-year terms. Decisions by majority. Governor casts tie-breaker.",
+    "tag": "banking",
+    "whyToday": "Frequently asked compositional question. The current external members rotate — verify current names before exam."
+  },
+  {
+    "id": "rbi-crr-slr",
+    "hook": "BANKING",
+    "title": "CRR vs SLR — they're not the same thing",
+    "body": "CRR (Cash Reserve Ratio) = % of deposits parked with RBI as cash, NO interest earned. Currently 4%. SLR (Statutory Liquidity Ratio) = % of deposits banks must hold in safe assets (govt securities, gold, cash) — interest IS earned on the securities. Currently 18%.",
+    "tag": "banking",
+    "whyToday": "Classic GA confusion. Mnemonic: 'CRR = Cash with RBI, no Returns. SLR = Securities, you Lend to govt, Returns.'"
+  },
+  {
+    "id": "rbi-sdf",
+    "hook": "BANKING",
+    "title": "SDF replaced reverse repo as the floor",
+    "body": "Standing Deposit Facility (SDF), introduced April 2022, is now the floor of the LAF corridor. Banks park surplus liquidity at SDF rate (currently 5.00%). MSF (Marginal Standing Facility) is the ceiling at 5.50%. Repo (5.25%) is in between. Width: 50 bps.",
+    "tag": "banking",
+    "whyToday": "Newer policy tool — high frequency in 2024-26 papers."
+  },
+  {
+    "id": "budget-2026-headline",
+    "hook": "BUDGET 2026-27",
+    "title": "Budget 2026-27: ₹53.5 lakh cr expenditure",
+    "body": "Presented Feb 1, 2026 by FM Nirmala Sitharaman. Total expenditure: ₹53.5 lakh cr. Non-debt receipts: ₹36.5 lakh cr. Fiscal deficit: 4.3% of GDP. Debt-to-GDP: 55.6% (target ~50% by March 2031).",
+    "tag": "budget",
+    "whyToday": "Most-likely Phase-1 question. Memorise the four numbers."
+  },
+  {
+    "id": "budget-2026-three-kartavya",
+    "hook": "BUDGET 2026-27",
+    "title": "The 3 Kartavyas of Budget 2026-27",
+    "body": "FM framed Budget 2026-27 around 3 'duties': (1) Accelerate sustainable economic growth, (2) Fulfil aspirations + build capacity, (3) Sabka Sath Sabka Vikas (inclusive opportunity). 'Yuva Shakti-driven' is the headline tagline.",
+    "tag": "budget",
+    "whyToday": "Theme questions are easier marks — memorise tagline + 3 kartavyas."
+  },
+  {
+    "id": "budget-2026-capex",
+    "hook": "BUDGET 2026-27",
+    "title": "Capex jump: ₹11.2L cr → ₹12.2L cr",
+    "body": "Public capital expenditure raised to ₹12.2 lakh crore in BE 2026-27, up ~9% from RE 2025-26 (₹11.2 lakh cr). 7 high-speed rail corridors. Defence allocation ₹7.84 lakh cr — 15% of total expenditure (highest single allocation).",
+    "tag": "budget",
+    "whyToday": "Capex story is centre's fiscal narrative. Defence allocation as % of budget often asked."
+  },
+  {
+    "id": "budget-2026-biopharma",
+    "hook": "BUDGET 2026-27",
+    "title": "Biopharma SHAKTI: ₹10,000 cr over 5 years",
+    "body": "New scheme to make India a global biopharma manufacturing hub. SHAKTI = Strategy for Healthcare Advancement through Knowledge, Technology & Innovation. Includes 3 new NIPERs (National Institutes of Pharmaceutical Education & Research) and 1,000+ accredited clinical trial sites.",
+    "tag": "budget",
+    "whyToday": "Flagship new scheme — high probability factual question. Acronyms matter."
+  },
+  {
+    "id": "budget-2026-ism2",
+    "hook": "BUDGET 2026-27",
+    "title": "India Semiconductor Mission 2.0 (ISM 2.0)",
+    "body": "Budget 2026-27 launches ISM 2.0 — focus on equipment, materials, full-stack Indian IP, supply-chain fortification. Industry-led research centres + skilled workforce training. Builds on the original 2021 ISM that drew Foxconn, Tata, Micron, etc.",
+    "tag": "budget",
+    "whyToday": "Strategic-sector flagship — gets repeated across multiple sections of the paper."
+  },
+  {
+    "id": "income-tax-act-2025",
+    "hook": "BUDGET 2026-27",
+    "title": "New Income Tax Act, 2025 — effective April 1, 2026",
+    "body": "Replaces the 1961 Act. Comprehensive review announced July 2024, completed and enacted as Income Tax Act, 2025. Simplified rules, redesigned forms for ordinary citizens. Buyback now taxed as capital gains; promoters pay additional 22%/30% tax.",
+    "tag": "budget",
+    "whyToday": "Major regulatory change — likely to dominate Phase 2 banking & finance papers."
+  },
+  {
+    "id": "irdai-debasish-panda",
+    "hook": "GA — IRDAI",
+    "title": "IRDAI Chairman: Debasish Panda",
+    "body": "Took charge March 2022 for 3 years, extended. 1987-batch IAS officer (UP cadre). Headquartered in Hyderabad. IRDAI's vision: 'Insurance for All by 2047' — every Indian to have appropriate life, health, property cover.",
+    "tag": "ga",
+    "whyToday": "Standard GA staple. Pair with mission ('Insurance for All') and HQ location."
+  },
+  {
+    "id": "irdai-bima-sugam",
+    "hook": "IRDAI INITIATIVE",
+    "title": "Bima Sugam: Insurance UPI moment",
+    "body": "Bima Sugam is IRDAI's planned digital marketplace — buy, claim, port, service insurance from one platform. Modelled on the success of UPI in payments. Aims to cut intermediary costs, improve transparency, drive penetration.",
+    "tag": "ga",
+    "whyToday": "Flagship reform — frequently combined with 'Bima Vahak' (rural agents) and 'Bima Vistaar' (bundled product)."
+  },
+  {
+    "id": "irdai-bima-trinity",
+    "hook": "IRDAI INITIATIVE",
+    "title": "The Bima Trinity: Sugam, Vistaar, Vahak",
+    "body": "IRDAI's three-pronged push for 'Insurance for All by 2047': (1) Bima Sugam — digital marketplace, (2) Bima Vistaar — bundled affordable cover (life+health+property+accident), (3) Bima Vahak — women-led rural distribution force.",
+    "tag": "ga",
+    "whyToday": "Highly examinable triplet. Memorise all three together — frequently appears as 'match the following.'"
+  },
+  {
+    "id": "rbi-digital-rupee",
+    "hook": "BANKING",
+    "title": "Digital Rupee (e₹) — India's CBDC",
+    "body": "RBI's Central Bank Digital Currency, launched in pilots from Nov 2022 (wholesale) and Dec 2022 (retail). Two forms: e₹-W (wholesale, banks) and e₹-R (retail, public). Token-based, not account-based. Different from UPI — UPI moves bank deposits, e₹ IS the money.",
+    "tag": "banking",
+    "whyToday": "CBDC vs crypto vs UPI is a classic distinction question."
+  },
+  {
+    "id": "rbi-digital-fraud-comp",
+    "hook": "BANKING — RECENT",
+    "title": "₹25,000 compensation for small digital frauds",
+    "body": "Feb 2026 MPC: RBI proposed compensating customers up to ₹25,000 for small-value digital frauds. Draft guidelines on mis-selling and a small-fraud compensation framework also being issued.",
+    "tag": "banking",
+    "whyToday": "Recent regulatory move — likely current-affairs question for 2026 attempts."
+  },
+  {
+    "id": "rbi-forex-reserves-2026",
+    "hook": "BANKING — CURRENT",
+    "title": "Forex reserves: ~$696 billion (Apr 2026)",
+    "body": "India's foreign exchange reserves stood at USD 696.1 billion as on April 3, 2026. Among the world's top 4-5 holders. Includes foreign currency assets, gold, SDRs (Special Drawing Rights from IMF), and reserve tranche position.",
+    "tag": "banking",
+    "whyToday": "Reserves figure is almost always asked. Round to ~$700 bn for memory."
+  },
+  {
+    "id": "ga-finance-commission",
+    "hook": "GA",
+    "title": "16th Finance Commission's recommendations kicked in",
+    "body": "16th FC (Chair: Arvind Panagariya) recommendations effective FY 2026-27 onwards — covers 5-year period 2026-27 to 2030-31. Centre transferred ₹1.4 lakh cr as FC grants in BE 2026-27. Tax devolution to states: ₹15.26 lakh cr (+9.6% YoY).",
+    "tag": "ga",
+    "whyToday": "Each FC matters — 16th FC is current. Chair's name + period + key numbers are exam staples."
+  },
+  {
+    "id": "ga-payments-banks",
+    "hook": "BANKING — CONCEPT",
+    "title": "Payments banks ≠ regular banks",
+    "body": "Payments banks (Airtel, Paytm, India Post, Fino, Jio) can take deposits up to ₹2 lakh per customer, cannot lend, cannot issue credit cards. They issue ATM/debit cards, do remittances, distribute MFs. Created on Nachiket Mor committee recommendation (2014).",
+    "tag": "banking",
+    "whyToday": "Type-of-bank question is a guaranteed marks-grabber. Distinguish: SFB ≠ Payments Bank ≠ NBFC ≠ Commercial Bank."
+  },
+  {
+    "id": "ga-sebi-2025",
+    "hook": "GA",
+    "title": "SEBI Chair: Tuhin Kanta Pandey",
+    "body": "Tuhin Kanta Pandey took charge as SEBI Chairman in Feb 2025, succeeding Madhabi Puri Buch. He is a 1987-batch IAS (Odisha cadre), former Finance Secretary. Term: 3 years.",
+    "tag": "ga",
+    "whyToday": "SEBI/IRDAI/RBI heads are 'who-is-who' staples in every banking exam."
+  }
+]

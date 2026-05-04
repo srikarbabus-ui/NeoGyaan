@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ───────────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #1A1D2E;
+  color: #F8F8FC;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Prevent Safari from auto-zooming on small input fonts. */
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Ambient backdrop — visible glows on base for depth and warmth */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 30% 0%, rgba(149, 128, 255, 0.18), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 100% 100%, rgba(77, 239, 255, 0.10), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(255, 148, 205, 0.08), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* iOS PWA: prevent rubber-band scroll feeling janky on the home screen install. */
+body {
+  overscroll-behavior-y: contain;
+}
+
+/* Better tap highlight on iOS */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Focus ring — subtle but visible. Accessibility matters. */
+*:focus-visible {
+  outline: 2px solid #B8A4FF;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Hide scrollbars on the swipe deck container while keeping scroll behaviour. */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* React Flow dark-mode tweaks */
+.react-flow__node {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+.react-flow__attribution {
+  display: none !important;
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "case-instagram-pivot",
+    "title": "Burbn → Instagram: The greatest pivot in tech history",
+    "subtitle": "How killing 90% of your product can save it",
+    "hero": "📸",
+    "panels": [
+      {
+        "heading": "The Original Bet",
+        "body": "March 2010: Stanford grad Kevin Systrom builds Burbn — an HTML5 location-check-in app with photo sharing, points, badges, and games. It's a Swiss-army-knife trying to beat Foursquare on its own turf."
+      },
+      {
+        "heading": "The Frustration",
+        "body": "Burbn raises $500K from Baseline and A16Z. Months pass. Users sign up but don't return. Burbn does too many things. Nothing well. Foursquare keeps winning check-ins."
+      },
+      {
+        "heading": "The Audit",
+        "body": "Systrom and co-founder Mike Krieger study their analytics. ONE feature dominates usage: the photo-with-filter share. Everything else — points, places, games — is mostly ignored.",
+        "highlight": "80% of usage was concentrated in 1 feature"
+      },
+      {
+        "heading": "The Hard Decision",
+        "body": "They face the founder's hardest question: do we double down on Burbn (the original vision, the funded plan, the brand we've built), or kill 90% of it and bet on photos?",
+        "twist": true
+      },
+      {
+        "heading": "The 8-Week Sprint",
+        "body": "They strip Burbn to bare metal. Photo, filter, share. New name: 'Instagram' — 'instant + telegram.' Renamed iOS app submitted October 2010. 25,000 users in 24 hours. 1 million in 2 months."
+      },
+      {
+        "heading": "The Sale",
+        "body": "April 2012, before any revenue model exists, Facebook buys Instagram for $1B (then 13 employees, 30M users). Today: 2B+ users, $50B+ in annual ad revenue. The pivot was the product."
+      },
+      {
+        "heading": "The Lesson",
+        "body": "Most products die from feature bloat, not feature lack. If 1 thing in your product is everything, build a product that's only that thing. Subtraction is strategy."
+      }
+    ],
+    "takeaway": "When users vote with their behaviour, listen — even if they vote against your business plan.",
+    "tags": ["pivot", "instagram", "minimalism"]
+  },
+  {
+    "id": "case-figma-vs-sketch",
+    "title": "Figma: How browser tech beat native dominance",
+    "subtitle": "The wedge play that ended Sketch and trapped Adobe",
+    "hero": "🎨",
+    "panels": [
+      {
+        "heading": "The Battlefield (2016)",
+        "body": "Sketch ruled Mac design. InVision dominated prototyping. Adobe owned PCs with Photoshop+Illustrator. The category looked saturated, with platform lock-in everywhere."
+      },
+      {
+        "heading": "The Heretical Bet",
+        "body": "Dylan Field bet on something everyone said was impossible: a design tool that ran in the browser. Sketch users laughed. WebGL was slow. Browsers couldn't handle complex vector ops. The category 'knew' this.",
+        "highlight": "Figma spent 4 years before launch making WebGL fast enough"
+      },
+      {
+        "heading": "The Insight That Changed Everything",
+        "body": "Browsers meant something Sketch couldn't match: real-time multiplayer. Two designers editing the same file simultaneously, like Google Docs. PMs could leave comments without owning a Mac.",
+        "twist": true
+      },
+      {
+        "heading": "The Trojan Horse",
+        "body": "PMs and engineers — non-designers — started using Figma to comment, prototype, hand off. Designers had to follow. Figma went viral inside companies bottom-up, not top-down."
+      },
+      {
+        "heading": "The Outcome",
+        "body": "By 2022, Figma had 4M+ users. Adobe announced acquisition for $20B — the largest software acquisition ever at the time. (Regulators blocked it in 2023, Figma went on to IPO at $20B+ anyway.)"
+      },
+      {
+        "heading": "The Wider Lesson",
+        "body": "When a category is locked by a platform incumbent, find a substrate they cannot easily reach. For Figma it was the browser. For Slack vs email, it was real-time chat. For TikTok vs YouTube, it was vertical video."
+      }
+    ],
+    "takeaway": "If you can't win the war, change the battleground. Substrate beats strategy.",
+    "tags": ["wedge", "saas", "browser"]
+  },
+  {
+    "id": "case-stripe-developers",
+    "title": "Stripe: Selling to developers, not finance teams",
+    "subtitle": "The 7-line code snippet that became a $70B company",
+    "hero": "💳",
+    "panels": [
+      {
+        "heading": "The Mess in 2010",
+        "body": "PayPal owned online payments. Integration took 7+ days. Developer docs were buried in PDFs. Bank approvals required compliance officers, signed agreements, sales calls. Building a payment flow was a multi-week IT project."
+      },
+      {
+        "heading": "The Brothers' Idea",
+        "body": "John and Patrick Collison (Irish, 19 and 21) — both engineers — saw the friction firsthand. Their hypothesis: if developers could ship payments in 7 minutes instead of 7 days, they'd choose Stripe even if it cost more."
+      },
+      {
+        "heading": "The Pitch",
+        "body": "No flashy site. No sales team. One screenshot, posted on Hacker News: 7 lines of JavaScript that took payments. Developers shared it instantly. The image WAS the marketing.",
+        "highlight": "Stripe never had an outbound sales team for its first 5 years"
+      },
+      {
+        "heading": "The Counter-Insight",
+        "body": "Conventional wisdom: enterprise sales = sell to the CFO. Stripe's wisdom: developers are the actual decision-makers — they choose libraries, then convince their CFO. Sell to the bottom of the org chart, win the top.",
+        "twist": true
+      },
+      {
+        "heading": "The Snowball",
+        "body": "Y Combinator companies adopted Stripe. Y Combinator's network adopted them. By 2014, every new SaaS launched on Stripe by default. Network effects without a network — just developer reputation."
+      },
+      {
+        "heading": "Today",
+        "body": "Stripe processes $1+ trillion annually, valued at $70B+ in 2025. PayPal's share of new internet businesses has collapsed. The bet on developers worked because developers, not buyers, define modern infrastructure."
+      }
+    ],
+    "takeaway": "In a world of APIs, developers are kingmakers. Sell to them and the rest of the organisation follows.",
+    "tags": ["wedge", "developer-tools", "stripe"]
+  },
+  {
+    "id": "case-cred-india",
+    "title": "CRED: How rejecting users became the product",
+    "subtitle": "Kunal Shah's ₹40,000 cr bet on exclusivity",
+    "hero": "💎",
+    "panels": [
+      {
+        "heading": "The Setup",
+        "body": "2018: Indian fintech is exploding — Paytm, PhonePe, Razorpay battling for everyone. Kunal Shah, after selling Freecharge for $400M, asks: what if you build the OPPOSITE — for the few, not the many?"
+      },
+      {
+        "heading": "The Bouncer at the Door",
+        "body": "CRED launches with two gates: credit score 750+ AND an invitation. 99% of India is rejected at signup. Most apps want everyone. CRED wanted almost no one.",
+        "highlight": "750+ credit score = top 30% of credit-card holders, ~5M Indians"
+      },
+      {
+        "heading": "The Counter-Logic",
+        "body": "Indian startups had one playbook: cashback, discounts, race to the bottom. CRED ran the opposite: 'You're elite. Pay your bills here. Get rewards we negotiate with luxury brands.' The exclusion was the brand.",
+        "twist": true
+      },
+      {
+        "heading": "The Spectacle",
+        "body": "IPL ads featuring forgotten celebs (Madhuri Dixit, Kapil Dev, Dravid as 'Indiranagar ka gunda'). Absurdist, expensive, talked about. Brand awareness in 90s — CRED became a status app. Using it was a flex."
+      },
+      {
+        "heading": "The Numbers",
+        "body": "By 2022: 11M+ users, $4B valuation. 25%+ of all Indian credit card payments by value. Most contentious metric: still loss-making. Critics call it a brand looking for a business model."
+      },
+      {
+        "heading": "The Open Question",
+        "body": "Will exclusivity convert to durable revenue, or is CRED an expensive marketing experiment? Kunal Shah's bet: rich users are sticky and cross-sellable to insurance, lending, travel. The thesis is still being tested."
+      }
+    ],
+    "takeaway": "Friction can be a feature, not a bug. Exclusion creates brand — but it has to convert eventually.",
+    "tags": ["psychology", "indian-startup", "fintech"]
+  }
+]

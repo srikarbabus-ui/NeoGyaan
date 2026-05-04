@@ -1,0 +1,2598 @@
+{
+  "moduleId": "ai",
+  "title": "Artificial Intelligence",
+  "intro": "A guided journey from 'what is AI?' to 'how do today's LLMs and agents actually work?' Six chapters, 24 lessons, ~3 hours of focused reading. Plain English throughout. Real Indian businesses, real numbers, real recent events. Read in order — each chapter builds on the last.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Foundations",
+      "description": "Where AI fits, what counts as 'intelligence,' and why the field has died twice already.",
+      "emoji": "🌱",
+      "accent": 1,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <defs><linearGradient id=\"g1\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#34D399\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#34D399\" stop-opacity=\"0.18\"/></linearGradient></defs>\n  <rect x=\"20\" y=\"20\" width=\"360\" height=\"140\" rx=\"18\" fill=\"none\" stroke=\"#6E6E82\" stroke-dasharray=\"3 3\" stroke-width=\"1.2\"/>\n  <text x=\"32\" y=\"38\" fill=\"#B8B8C8\" font-size=\"9\" font-family=\"ui-sans-serif\" font-weight=\"600\" letter-spacing=\"1.5\">TECHNOLOGY</text>\n  <rect x=\"55\" y=\"50\" width=\"290\" height=\"100\" rx=\"14\" fill=\"#1D2030\" stroke=\"#6E6E82\" stroke-width=\"1\"/>\n  <text x=\"68\" y=\"68\" fill=\"#B8B8C8\" font-size=\"9\" font-family=\"ui-sans-serif\" font-weight=\"600\" letter-spacing=\"1.5\">COMPUTER SCIENCE</text>\n  <rect x=\"90\" y=\"80\" width=\"220\" height=\"60\" rx=\"10\" fill=\"url(#g1)\" stroke=\"#34D399\" stroke-width=\"1.6\"/>\n  <text x=\"200\" y=\"108\" fill=\"#34D399\" font-size=\"14\" font-family=\"ui-sans-serif\" font-weight=\"700\" text-anchor=\"middle\">AI &amp; MACHINE LEARNING</text>\n  <text x=\"200\" y=\"125\" fill=\"#6EE7B7\" font-size=\"9\" font-family=\"ui-sans-serif\" font-weight=\"500\" text-anchor=\"middle\" letter-spacing=\"1\">YOU ARE HERE</text>\n  <circle cx=\"200\" cy=\"140\" r=\"3\" fill=\"#34D399\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" repeatCount=\"indefinite\"/></circle>\n</svg>",
+      "lessons": [
+        {
+          "id": "l1-1",
+          "title": "The Big Picture",
+          "subtitle": "Where AI sits in the world of computing — your mall directory before the journey",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "You walk into Hyderabad's Sarath City Mall. 11 floors, 200+ shops. Before exploring, what's the first thing you look for? The directory. AI is the same — a giant field with hundreds of branches. Without a directory, every news headline sounds like noise. Five minutes here will make the next six chapters click."
+            },
+            {
+              "type": "paragraph",
+              "text": "'AI' is an umbrella term. A 1997 chess engine is AI. A Roomba is AI. ChatGPT is AI. They share almost nothing technically — they all just do something that, if a human did it, we'd call smart. To talk seriously about AI, you have to know which corner of the umbrella you're in."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The full hierarchy"
+            },
+            {
+              "type": "tree",
+              "root": {
+                "label": "Technology",
+                "children": [
+                  {
+                    "label": "Computer Science",
+                    "children": [
+                      {
+                        "label": "Hardware",
+                        "detail": "CPUs (Intel, AMD), GPUs (Nvidia), memory, networks"
+                      },
+                      {
+                        "label": "Software",
+                        "children": [
+                          {
+                            "label": "Operating systems",
+                            "detail": "Windows, macOS, Linux, Android"
+                          },
+                          {
+                            "label": "Databases",
+                            "detail": "MySQL, Postgres (JUBMS uses this), MongoDB"
+                          },
+                          {
+                            "label": "Programming languages",
+                            "detail": "Python, JavaScript, C++"
+                          },
+                          {
+                            "label": "Algorithms & AI",
+                            "highlight": true,
+                            "children": [
+                              {
+                                "label": "Classical algorithms",
+                                "detail": "Sort, search — what powers Google search ranking"
+                              },
+                              {
+                                "label": "Machine Learning",
+                                "highlight": true,
+                                "detail": "Computers learn from examples",
+                                "children": [
+                                  {
+                                    "label": "Classical ML",
+                                    "detail": "Regression, decision trees — banks use this for loan scoring"
+                                  },
+                                  {
+                                    "label": "Deep Learning",
+                                    "highlight": true,
+                                    "detail": "Neural networks — everything modern",
+                                    "children": [
+                                      {
+                                        "label": "CNNs",
+                                        "detail": "Image recognition — Aadhaar face match uses this"
+                                      },
+                                      {
+                                        "label": "RNNs",
+                                        "detail": "Old, mostly retired"
+                                      },
+                                      {
+                                        "label": "Transformers",
+                                        "highlight": true,
+                                        "detail": "ChatGPT, Claude, Gemini — Chapter 3"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "analogy",
+              "text": "Russian doll. Technology is the biggest doll. Inside: Computer Science. Inside that: Software. Then Algorithms & AI. Keep opening dolls and you eventually reach Transformers — the specific architecture ChatGPT runs on. Each layer is a smaller, more focused piece of the layer above.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Decoding any AI conversation"
+            },
+            {
+              "type": "paragraph",
+              "text": "When someone says 'AI' in 2026, they almost always mean Deep Learning. Within Deep Learning, they almost always mean Transformers. The other branches still exist — your bank's loan-scoring model is still classical ML, Aadhaar's face-match is still a CNN — but the headlines and the hype are concentrated in one tiny corner of the tree."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Mix-ups are everywhere. People say 'AI' and 'ML' interchangeably. Marketing says 'AI-powered' for things that are 'IF-THEN' scripts. After this lesson, when someone says 'we're building AI,' you can ask the right question: which level of the tree? 9 out of 10 startup pitches fail this question."
+            },
+            {
+              "type": "keyTerms",
+              "terms": [
+                {
+                  "term": "AI",
+                  "definition": "Anything we'd call 'smart' if a human did it. Very broad."
+                },
+                {
+                  "term": "Machine Learning (ML)",
+                  "definition": "AI that improves by seeing examples, not by following hand-coded rules."
+                },
+                {
+                  "term": "Deep Learning (DL)",
+                  "definition": "ML that uses neural networks with many layers. The hot branch."
+                },
+                {
+                  "term": "Transformer",
+                  "definition": "A specific neural network architecture from 2017. Powers all famous chatbots. Chapter 3."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Next time a vendor pitches you 'AI for your business,' ask: 'classical ML, deep learning, or a transformer wrapper?' If they fumble the answer, walk away. If they say 'we use GPT-4 with RAG' — Chapter 5 — you know exactly what they're doing and what to charge them for."
+            }
+          ],
+          "takeaway": "AI is a small branch of Computer Science. Modern 'AI' = Deep Learning + Transformers. Hold this picture — it makes the rest of the curriculum click."
+        },
+        {
+          "id": "l1-2",
+          "title": "What is Intelligence?",
+          "subtitle": "Turing, Chinese Room, and a 75-year-old question we still can't answer",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "It's 1950. Alan Turing — the man who broke Nazi codes — writes a paper asking: 'Can machines think?' He realises the question is hopeless. Nobody can define 'thinking.' So he reframes: forget definitions. If you can't tell a machine from a human in conversation, the machine is — for all practical purposes — intelligent. He calls it the Imitation Game. We now call it the Turing Test."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <rect x=\"20\" y=\"60\" width=\"80\" height=\"100\" rx=\"8\" fill=\"#1D2030\" stroke=\"#6E6E82\" stroke-width=\"1.5\"/>\n  <circle cx=\"60\" cy=\"95\" r=\"14\" fill=\"#34D399\" fill-opacity=\"0.25\" stroke=\"#34D399\" stroke-width=\"1.5\"/>\n  <text x=\"60\" y=\"100\" font-family=\"ui-sans-serif\" font-size=\"14\" fill=\"#34D399\" text-anchor=\"middle\" font-weight=\"700\">?</text>\n  <text x=\"60\" y=\"135\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\" text-anchor=\"middle\">JUDGE</text>\n  <text x=\"60\" y=\"150\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"8\" text-anchor=\"middle\">(human)</text>\n  <line x1=\"100\" y1=\"100\" x2=\"160\" y2=\"80\" stroke=\"#6E6E82\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"100\" y1=\"120\" x2=\"160\" y2=\"140\" stroke=\"#6E6E82\" stroke-dasharray=\"3 3\"/>\n  <text x=\"130\" y=\"78\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">text</text>\n  <text x=\"130\" y=\"156\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">text</text>\n  <rect x=\"170\" y=\"40\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#1D2030\" stroke=\"#6E6E82\" stroke-width=\"1.5\"/>\n  <circle cx=\"220\" cy=\"68\" r=\"11\" fill=\"#FFB547\" fill-opacity=\"0.25\" stroke=\"#FFB547\" stroke-width=\"1.5\"/>\n  <text x=\"220\" y=\"73\" font-family=\"ui-sans-serif\" font-size=\"11\" fill=\"#FFB547\" text-anchor=\"middle\">A</text>\n  <rect x=\"170\" y=\"120\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#1D2030\" stroke=\"#6E6E82\" stroke-width=\"1.5\"/>\n  <rect x=\"208\" y=\"138\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#7C5CFF\" fill-opacity=\"0.25\" stroke=\"#7C5CFF\" stroke-width=\"1.5\"/>\n  <text x=\"220\" y=\"155\" font-family=\"ui-monospace,monospace\" font-size=\"11\" fill=\"#B8A4FF\" text-anchor=\"middle\">B</text>\n  <text x=\"320\" y=\"73\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"600\">?</text>\n  <text x=\"320\" y=\"155\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"600\">?</text>\n  <text x=\"200\" y=\"22\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Which is the human, which is the machine?</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "The Turing Test setup. Judge texts with two hidden parties. One human, one machine. If the judge can't tell which is which, the machine 'passes.'"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Modern AI passes — but does it understand?"
+            },
+            {
+              "type": "paragraph",
+              "text": "In 2026, GPT-5 and Claude pass casual Turing tests routinely. You can chat with Claude for an hour and not be sure if you're talking to a person. The Turing benchmark, set in 1950, has been cleared."
+            },
+            {
+              "type": "paragraph",
+              "text": "So — are these systems intelligent? Here's where it gets philosophically slippery."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Searle's Chinese Room counter"
+            },
+            {
+              "type": "paragraph",
+              "text": "Philosopher John Searle (1980) said: imagine a man locked in a room with a giant rule book. Slips of paper come in through a slot — Chinese characters. He looks them up in the book, slides Chinese back. To anyone outside, the room speaks fluent Chinese. The man inside understands nothing. He's just shuffling symbols."
+            },
+            {
+              "type": "analogy",
+              "text": "A parrot can recite Shakespeare. An actor can perform Shakespeare. Both produce the same words. Only one understands what they mean. Searle's claim: LLMs are the parrot. They've memorised so much that the output looks intelligent — but no actual understanding is happening inside.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "stat",
+              "value": "75 years",
+              "label": "How long this question has been open",
+              "detail": "Modern LLMs haven't answered it. They've just made it harder to dodge."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why this isn't just philosophy"
+            },
+            {
+              "type": "paragraph",
+              "text": "Searle's argument has a real-world cost. If LLMs are sophisticated parrots, you should expect them to hallucinate confidently when asked about things outside their training (Lesson 4.2). If they actually 'understand,' they should know what they don't know. The honest answer in 2026 is: we don't know which it is, and the same model behaves like both at different moments."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "OpenAI's o1 (Sept 2024) was the first model trained to think before responding. Its reasoning traces sometimes look genuinely thoughtful — and sometimes look like elaborate parrotry. We can't yet tell from the output alone."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "When someone insists ChatGPT is 'really intelligent' or 'just a parrot,' they're picking a side in a 75-year-old debate that hasn't been settled. The honest position: it does things that look like intelligence, well enough that the practical question — when can I trust it? — matters now in ways it didn't before. 'Trust but verify' (Lesson 4.2) isn't pessimism. It's calibration."
+            }
+          ],
+          "takeaway": "Modern AI passes the Turing Test. Whether it actually understands anything is still open. Both sides of the debate make real predictions about how LLMs fail — and both predictions sometimes come true."
+        },
+        {
+          "id": "l1-3",
+          "title": "The Birth of AI",
+          "subtitle": "Four men, eight weeks, one summer that named a field",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Summer 1956. Dartmouth College, USA. Four researchers — McCarthy, Minsky, Shannon, Rochester — host an 8-week workshop. They needed a name for what they were studying. McCarthy proposed 'Artificial Intelligence.' Today AI is a $200B+ industry. It started as a 10-person summer camp."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Their actual claim"
+            },
+            {
+              "type": "quote",
+              "text": "Every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it.",
+              "attribution": "Dartmouth Proposal, 1956"
+            },
+            {
+              "type": "paragraph",
+              "text": "Read carefully: every part of intelligence — learning, language, reasoning, creativity — can be broken down into rules a computer can follow. They believed this was an 8-week problem."
+            },
+            {
+              "type": "stat",
+              "value": "70 years",
+              "label": "Time since AI was named",
+              "detail": "...and the original Dartmouth claim still isn't fully proven or disproven. Modern AI does some things they predicted, fails at others, and surprises us at things they didn't expect."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "They were a little optimistic"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "1956",
+                  "event": "AI named at Dartmouth. Confidence: high."
+                },
+                {
+                  "year": "1958",
+                  "event": "First neural network (Perceptron) built. Press calls it 'embryo of a computer that will walk, talk, see, write.' Confidence: very high."
+                },
+                {
+                  "year": "1965",
+                  "event": "Herbert Simon: 'Machines will do any work a man can do, within 20 years.' (Spoiler: didn't happen by 1985.)"
+                },
+                {
+                  "year": "1970",
+                  "event": "Marvin Minsky: 'In 3 to 8 years, we'll have a machine with the general intelligence of an average human.' (Still false in 2026.)"
+                },
+                {
+                  "year": "1973",
+                  "event": "Lighthill Report (UK gov) declares AI a failure. Funding crashes. Confidence: shattered."
+                }
+              ]
+            },
+            {
+              "type": "analogy",
+              "text": "It's like the Wright Brothers flying in 1903. People predicted personal aeroplanes in every garage by 1920. Reality: it took 50 more years for commercial aviation to even become normal. New tech always feels closer than it is. AI has been doing this for 70 years.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why they got it so wrong"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Dartmouth founders thought they could write down rules for thinking. Look at a face? Just measure the angles. Recognise speech? Match sound patterns to words. The reality: human thinking is wildly more complicated than any rule book. We don't recognise faces by measuring angles — we use a process we ourselves can't explain. Trying to write rules for these things turns out to be like writing a recipe for swimming."
+            },
+            {
+              "type": "callout",
+              "kind": "warning",
+              "text": "Every decade since 1956 has produced confident predictions of imminent human-level AI. Almost all have been wrong. The current wave (2023-2026) is the strongest yet — but the pattern is the pattern. Be skeptical of anyone who tells you EXACTLY when AGI is arriving."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "In 2025-26, OpenAI's Sam Altman, Anthropic's Dario Amodei, and xAI's Elon Musk all predicted human-level AI by 2027-2030. The track record on these predictions is bad. Doesn't mean they're definitely wrong this time — but the optimism gap is a permanent feature of the field. For Sudhakar's businesses: don't bet 5-year strategy on AI capability you don't yet have. Build for what works today."
+            }
+          ],
+          "takeaway": "AI was named in 1956 by people who thought it would be solved by 1965. They were wrong by 60+ years. Watch for this same optimism gap in any AI prediction you read today."
+        },
+        {
+          "id": "l1-4",
+          "title": "The Two AI Winters",
+          "subtitle": "When the field went broke — twice — and why it could happen again",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "It's 1985. You're a young researcher who wants to work on neural networks. You apply for a research grant. The funding agency reads your proposal. They say no. You go home, change every mention of 'AI' to 'pattern recognition,' resubmit. Same project, new label. Now you get the grant. This actually happened — twice in 60 years."
+            },
+            {
+              "type": "paragraph",
+              "text": "AI has died financially twice in living memory. Researchers had to literally hide that they were doing AI to keep funding. The pattern matters because it might be about to happen a third time."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Two collapses"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "1956–1973",
+                  "event": "Boom 1: Dartmouth optimism. DARPA pours money in. Toy successes feel like the start of something huge.",
+                  "tag": "boom"
+                },
+                {
+                  "year": "1973",
+                  "event": "Lighthill Report: 'AI has not delivered.' UK government cuts AI funding to nearly zero.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "1974–1980",
+                  "event": "First AI Winter. Most academic AI labs shrink or close. 'AI is dead' becomes common.",
+                  "tag": "winter"
+                },
+                {
+                  "year": "1980s",
+                  "event": "Boom 2: Expert systems (computers programmed with thousands of IF-THEN rules) become a billion-dollar industry. Banks, hospitals, factories deploy them.",
+                  "tag": "boom"
+                },
+                {
+                  "year": "1987",
+                  "event": "Specialised AI computers ('LISP machines') collapse. Cheap general computers do the job better. Expert systems prove brittle in real use.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "1987–1993",
+                  "event": "Second AI Winter. Researchers rebrand 'AI' as 'machine learning' or 'informatics' to keep getting funding.",
+                  "tag": "winter"
+                },
+                {
+                  "year": "1990s–2010s",
+                  "event": "Slow rebuild. Narrow ML quietly wins (Google search, spam filters, recommendations).",
+                  "tag": "rebuild"
+                },
+                {
+                  "year": "2012",
+                  "event": "AlexNet. Deep learning breaks the dam. Modern AI era begins.",
+                  "tag": "rebirth"
+                },
+                {
+                  "year": "2022",
+                  "event": "ChatGPT. AI becomes consumer-mainstream.",
+                  "tag": "boom"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What killed each winter"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "First Winter (1974)",
+                "points": [
+                  "Promised: human-level vision, language, reasoning",
+                  "Delivered: toy demos that broke on real inputs",
+                  "Cause: hand-written rules don't scale"
+                ]
+              },
+              "right": {
+                "label": "Second Winter (1987)",
+                "points": [
+                  "Promised: expert systems will replace doctors, engineers",
+                  "Delivered: brittle systems with 10,000+ rules to maintain",
+                  "Cause: maintenance was a nightmare"
+                ]
+              }
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Same shape both times: hype outran capability. The technology delivered SOME real value, but not at the scale promised. When investors realised this, they pulled out fast. Money disappeared. Decades of progress slowed."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Are we heading into a third winter?"
+            },
+            {
+              "type": "paragraph",
+              "text": "This is being seriously debated in 2026. The numbers don't quite add up:"
+            },
+            {
+              "type": "stat",
+              "value": "$300B+",
+              "label": "Capex committed by Big Tech for AI infrastructure (2024-25)",
+              "detail": "Microsoft $80B, Meta $60B+, Amazon $75B+, Google $75B+. The money invested has to generate equivalent revenue."
+            },
+            {
+              "type": "list",
+              "items": [
+                "OpenAI's revenue: $4-5B annual run rate (mid-2025). Capex backing it: hundreds of billions.",
+                "Anthropic, Google, Meta, xAI: similar gap between spend and revenue.",
+                "Most enterprises haven't found clear ROI from AI yet. Surveys suggest 50-70% of corporate AI projects don't produce measurable value.",
+                "Indian IT services companies (TCS, Infosys, Wipro) reporting flat-to-negative growth in 2024-25 — AI eating into their existing revenue."
+              ]
+            },
+            {
+              "type": "analogy",
+              "text": "It's like 1999. The internet was real. The technology worked. Eventually the economic value was huge. But the gap between 1999 hype ('Pets.com will be $50B by 2001!') and 1999 reality crashed the whole sector for years before recovery. AI in 2026 has similar shape.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Whether or not we hit a third winter: don't bet your business on AI capability getting dramatically better next year. Build with what works today. Most AI companies that died in the previous two winters had bet that capability would keep improving fast enough. For Sudhakar's businesses — Just Unboxed, Stylewood, JUBMS — the safe play is using mature AI tools (Claude, ChatGPT, GitHub Copilot) for clear ROI use cases, not betting on speculative agents or future capability."
+            }
+          ],
+          "takeaway": "AI has died twice in 70 years — both times because hype outran capability and money fled. The pattern doesn't guarantee a third winter, but it's worth building plans that don't depend on it."
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "The Learning Revolution",
+      "description": "How AI shifted from hand-written rules to learning from data — and why GPUs broke everything open in 2012.",
+      "emoji": "🧠",
+      "accent": 2,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <g stroke=\"#A78BFA\" stroke-width=\"1\" opacity=\"0.5\">\n    <line x1=\"60\" y1=\"60\" x2=\"160\" y2=\"50\"/><line x1=\"60\" y1=\"60\" x2=\"160\" y2=\"90\"/><line x1=\"60\" y1=\"60\" x2=\"160\" y2=\"130\"/>\n    <line x1=\"60\" y1=\"100\" x2=\"160\" y2=\"50\"/><line x1=\"60\" y1=\"100\" x2=\"160\" y2=\"90\"/><line x1=\"60\" y1=\"100\" x2=\"160\" y2=\"130\"/>\n    <line x1=\"60\" y1=\"140\" x2=\"160\" y2=\"50\"/><line x1=\"60\" y1=\"140\" x2=\"160\" y2=\"90\"/><line x1=\"60\" y1=\"140\" x2=\"160\" y2=\"130\"/>\n    <line x1=\"160\" y1=\"50\" x2=\"260\" y2=\"60\"/><line x1=\"160\" y1=\"50\" x2=\"260\" y2=\"100\"/><line x1=\"160\" y1=\"50\" x2=\"260\" y2=\"140\"/>\n    <line x1=\"160\" y1=\"90\" x2=\"260\" y2=\"60\"/><line x1=\"160\" y1=\"90\" x2=\"260\" y2=\"100\"/><line x1=\"160\" y1=\"90\" x2=\"260\" y2=\"140\"/>\n    <line x1=\"160\" y1=\"130\" x2=\"260\" y2=\"60\"/><line x1=\"160\" y1=\"130\" x2=\"260\" y2=\"100\"/><line x1=\"160\" y1=\"130\" x2=\"260\" y2=\"140\"/>\n    <line x1=\"260\" y1=\"60\" x2=\"340\" y2=\"90\"/><line x1=\"260\" y1=\"100\" x2=\"340\" y2=\"90\"/><line x1=\"260\" y1=\"140\" x2=\"340\" y2=\"90\"/>\n  </g>\n  <g fill=\"#A78BFA\"><circle cx=\"60\" cy=\"60\" r=\"6\"/><circle cx=\"60\" cy=\"100\" r=\"6\"/><circle cx=\"60\" cy=\"140\" r=\"6\"/></g>\n  <g fill=\"#C4B5FD\"><circle cx=\"160\" cy=\"50\" r=\"7\"/><circle cx=\"160\" cy=\"90\" r=\"7\"/><circle cx=\"160\" cy=\"130\" r=\"7\"/></g>\n  <g fill=\"#C4B5FD\"><circle cx=\"260\" cy=\"60\" r=\"7\"/><circle cx=\"260\" cy=\"100\" r=\"7\"/><circle cx=\"260\" cy=\"140\" r=\"7\"/></g>\n  <circle cx=\"340\" cy=\"90\" r=\"9\" fill=\"#A78BFA\" stroke=\"#C4B5FD\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"170\" fill=\"#B8B8C8\" font-size=\"10\" text-anchor=\"middle\" font-family=\"ui-sans-serif\">input</text>\n  <text x=\"210\" y=\"170\" fill=\"#B8B8C8\" font-size=\"10\" text-anchor=\"middle\" font-family=\"ui-sans-serif\">hidden layers (the \"deep\" in deep learning)</text>\n  <text x=\"340\" y=\"170\" fill=\"#B8B8C8\" font-size=\"10\" text-anchor=\"middle\" font-family=\"ui-sans-serif\">output</text>\n</svg>",
+      "lessons": [
+        {
+          "id": "l2-1",
+          "title": "From Rules to Statistics",
+          "subtitle": "Why expert systems failed and learning from examples won",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "It's 1985. You're hired by Apollo Hospital, Hyderabad to build a 'medical AI.' Task: diagnose fevers. You start: IF temp > 38°C AND rash AND tropics-travel THEN suspect malaria. Six months later you have 4,000 such rules. The program nails textbook cases. It fails on every real patient with even a slight twist. This was AI for thirty years."
+            },
+            {
+              "type": "paragraph",
+              "text": "The field called this approach 'symbolic AI.' Hand-written rules typed by experts. It dominated from 1960s through 1980s. It hit a wall — and got replaced by something fundamentally different."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why rules don't scale"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Rules don't generalise. A patient with a fever from a tropical country your rule didn't list? Nonsense output.",
+                "Rules conflict. Adding rule #847 sometimes broke rule #142 in subtle ways.",
+                "Real-world has too many edge cases. No team can hand-write rules for all of them.",
+                "Rules don't update. The world changes — new diseases, new drugs — but the rule book doesn't."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The new idea: just show the computer examples"
+            },
+            {
+              "type": "paragraph",
+              "text": "In the 1990s, a new approach took hold. Don't write rules. Instead: show the computer thousands of labelled examples — 'malaria,' 'flu,' 'food poisoning' — and let it figure out the patterns itself."
+            },
+            {
+              "type": "paragraph",
+              "text": "This is statistical machine learning. The computer doesn't 'know' anything in the way a doctor does. It just notices that certain combinations of symptoms tend to predict certain illnesses. Statistics, not logic."
+            },
+            {
+              "type": "analogy",
+              "text": "Two cooks. Cook A has a recipe book with 4,000 exact recipes. Cook B has tasted 4,000 dishes and never read a recipe. Both can produce great food. Only Cook B can handle ingredients they've never seen before — by tasting and adapting. Cook A is symbolic AI. Cook B is machine learning.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Symbolic AI (1960s-90s)",
+                "points": [
+                  "Humans write the rules",
+                  "Brittle on edge cases",
+                  "Easy to explain decisions",
+                  "Doesn't get better with more data"
+                ]
+              },
+              "right": {
+                "label": "Statistical ML (1990s-now)",
+                "points": [
+                  "Computer learns from examples",
+                  "Generalises to new cases",
+                  "Hard to explain ('black box')",
+                  "Improves with more data"
+                ]
+              }
+            },
+            {
+              "type": "quote",
+              "text": "Every time I fire a linguist, the system's performance goes up.",
+              "attribution": "Frederick Jelinek, IBM Speech Recognition (1988)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Jelinek was joking — but only just. His point: experts writing rules consistently lost to statistics over data. The lesson took the field 30 years to fully accept."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "'Hard to explain' is not a small problem. When HDFC Bank's ML model rejects your loan, neither HDFC nor the model can give you a clean reason. RBI is now mandating 'explainable AI' for credit decisions. This is one of the biggest practical issues with modern AI — and it's getting worse, not better, as models scale."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Modern AI is statistical, not logical. Every behaviour you see in ChatGPT — generalising to new questions, hallucinating confidently, struggling with explanations — traces back to: it learned from examples. Knowing this changes how you use it. Don't argue with AI like you'd argue with a doctor; correct it like you'd correct a junior employee who has read a lot but lacks judgement."
+            }
+          ],
+          "takeaway": "Old AI tried to write down expertise as rules. It failed because the world is too messy. New AI shows the computer many examples and lets statistics do the work. The most important shift in 70 years of AI."
+        },
+        {
+          "id": "l2-2",
+          "title": "Neural Networks",
+          "subtitle": "What's actually happening inside the 'black box' — without math",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "You've heard 'neural network.' You imagine something brain-like, mysterious, magical. The truth is much more boring — and useful to know. A neural network is a very large pile of multiplication and addition, repeated billions of times per second. That's it. There's no algorithm in there encoding intelligence."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The minimum picture"
+            },
+            {
+              "type": "paragraph",
+              "text": "Imagine a tiny voting booth. It receives signals from a hundred other voting booths. Each signal comes with a weight — how much that voter matters. The booth multiplies each signal by its weight, adds them all up, and asks: is the total big enough? If yes, send a 'fire' signal forward. If no, stay quiet."
+            },
+            {
+              "type": "paragraph",
+              "text": "That's a single artificial neuron. Stack thousands of them in layers. Output of layer 1 → input to layer 2 → input to layer 3. Build it 50 to 1,000 layers deep, you have a 'deep' neural network."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"22\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">A single artificial neuron</text>\n  <g stroke=\"#A78BFA\" stroke-width=\"1\" opacity=\"0.6\">\n    <line x1=\"60\" y1=\"60\" x2=\"180\" y2=\"100\"/>\n    <line x1=\"60\" y1=\"100\" x2=\"180\" y2=\"100\"/>\n    <line x1=\"60\" y1=\"140\" x2=\"180\" y2=\"100\"/>\n  </g>\n  <g fill=\"#A78BFA\"><circle cx=\"60\" cy=\"60\" r=\"9\"/><circle cx=\"60\" cy=\"100\" r=\"9\"/><circle cx=\"60\" cy=\"140\" r=\"9\"/></g>\n  <text x=\"40\" y=\"65\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">input 1</text>\n  <text x=\"40\" y=\"105\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">input 2</text>\n  <text x=\"40\" y=\"145\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">input 3</text>\n  <text x=\"115\" y=\"78\" fill=\"#FCD34D\" font-family=\"ui-monospace,monospace\" font-size=\"10\" text-anchor=\"middle\">×0.7</text>\n  <text x=\"115\" y=\"98\" fill=\"#FCD34D\" font-family=\"ui-monospace,monospace\" font-size=\"10\" text-anchor=\"middle\">×0.2</text>\n  <text x=\"115\" y=\"135\" fill=\"#FCD34D\" font-family=\"ui-monospace,monospace\" font-size=\"10\" text-anchor=\"middle\">×0.5</text>\n  <text x=\"115\" y=\"160\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">\"weights\"</text>\n  <circle cx=\"200\" cy=\"100\" r=\"22\" fill=\"#A78BFA\" fill-opacity=\"0.2\" stroke=\"#A78BFA\" stroke-width=\"2\"/>\n  <text x=\"200\" y=\"98\" fill=\"#C4B5FD\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\" font-weight=\"700\">Σ</text>\n  <text x=\"200\" y=\"112\" fill=\"#C4B5FD\" font-family=\"ui-sans-serif\" font-size=\"7\" text-anchor=\"middle\">add up</text>\n  <line x1=\"222\" y1=\"100\" x2=\"280\" y2=\"100\" stroke=\"#A78BFA\" stroke-width=\"1\" opacity=\"0.6\"/>\n  <rect x=\"280\" y=\"86\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#A78BFA\" fill-opacity=\"0.15\" stroke=\"#A78BFA\"/>\n  <text x=\"305\" y=\"104\" fill=\"#C4B5FD\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">if &gt; threshold</text>\n  <line x1=\"330\" y1=\"100\" x2=\"370\" y2=\"100\" stroke=\"#A78BFA\" stroke-width=\"1.5\"/>\n  <text x=\"375\" y=\"105\" fill=\"#C4B5FD\" font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"700\">→ fire!</text>\n  <text x=\"200\" y=\"190\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">Stack thousands in layers → \"deep\" neural network. That's it.</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "A single artificial neuron. Multiplies inputs by weights, adds them up, fires if total crosses threshold. Stack thousands in layers — that's deep learning."
+            },
+            {
+              "type": "analogy",
+              "text": "Chain of bouncers at a club. Bouncer 1 lets some people in based on simple rules (age, dress). Those people meet Bouncer 2, who decides if they're 'cool enough' for the inner room. Then Bouncer 3, then Bouncer 4. By the time someone reaches Bouncer 50, they've been filtered through layers of increasingly subtle judgements. Each bouncer alone is dumb. The chain together is smart.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Where the magic isn't"
+            },
+            {
+              "type": "paragraph",
+              "text": "The 'intelligence' is in the numbers themselves — the weights — and those weights are not designed by humans. They're learned by trial and error. The weights of GPT-5 were not written by anyone. They emerged from training on roughly the entire internet."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "How they learn — backpropagation"
+            },
+            {
+              "type": "paragraph",
+              "text": "This is the part that took 40 years to figure out. The simple version:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Start with random weights",
+                  "text": "Build a fresh network. Set all weights to random numbers. The network knows nothing. Predictions will be garbage."
+                },
+                {
+                  "title": "Show it a labelled example",
+                  "text": "Picture of a cat with the label 'cat.' Network outputs a wrong prediction — say, 73% confident it's a dog."
+                },
+                {
+                  "title": "Measure how wrong",
+                  "text": "The gap between 'predicted dog' and 'should have said cat' is the error."
+                },
+                {
+                  "title": "Nudge every weight",
+                  "text": "Mathematical trick (calculus): figure out which direction each of the millions of weights should move to make the prediction less wrong. Move them slightly that way."
+                },
+                {
+                  "title": "Repeat for millions of examples",
+                  "text": "Eventually the weights settle into values that get most predictions right."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "This nudging trick is called 'backpropagation' — invented in 1986 by Geoffrey Hinton and others. Without backprop, deep learning is impossible. With it, you can train networks with hundreds of billions of weights using just multiplication and calculus. It's the engine of every modern AI."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why GPUs"
+            },
+            {
+              "type": "paragraph",
+              "text": "Backprop is millions of small multiplications. Tedious. Slow on a normal computer chip (CPU). But there's another kind of chip — the GPU — originally designed for video games. Its whole job is doing millions of tiny multiplications in parallel, to render 3D graphics. In the 2000s researchers realised: the math we need for neural networks is exactly what GPUs are best at. Switching from CPUs to GPUs gave them 100× faster training."
+            },
+            {
+              "type": "stat",
+              "value": "$3 trillion+",
+              "label": "Nvidia's market value (2025)",
+              "detail": "Why? Nvidia makes the GPUs used to train AI. Every big AI breakthrough — GPT-4, Claude, AlphaFold, DeepSeek — trained on Nvidia chips. The video-game chip company became the most valuable company in the world."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "This is why every Indian AI startup (Sarvam, Krutrim, BharatGen) and the IndiaAI Mission is talking about 'GPU compute.' GPUs are the new oil. Whoever has more GPUs trains better models faster. India's AI strategy is partly a fight to secure GPU supply against US export controls and Chinese competition. When you read 'India to invest ₹10,000 crore in AI,' a chunk of that is literal GPU purchases."
+            }
+          ],
+          "takeaway": "Neural networks are math, not magic. Multiplication + addition, repeated billions of times. They learn by getting wrong answers and slowly nudging their internal numbers until the answers get less wrong. Everything you use — ChatGPT, Claude, image generators — runs on this single trick."
+        },
+        {
+          "id": "l2-3",
+          "title": "The AlexNet Moment",
+          "subtitle": "September 2012 — the day computer vision changed forever",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "September 30, 2012. ImageNet competition results. Yearly contest: classify 1.2 million images into 1,000 categories. 2011's winner: 25.8% error. 2012's winner: 15.3% error. Second place 2012: 26.2% error. The gap between first and second is the largest in the contest's history. Computer vision will never be the same again."
+            },
+            {
+              "type": "paragraph",
+              "text": "This was AlexNet. A neural network built by Alex Krizhevsky, a graduate student at University of Toronto, supervised by Geoffrey Hinton, working with Ilya Sutskever (who later co-founded OpenAI). They trained it on two consumer GPUs in Krizhevsky's bedroom. Total cost: a few thousand dollars."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <line x1=\"40\" y1=\"170\" x2=\"380\" y2=\"170\" stroke=\"#6E6E82\" stroke-width=\"1\"/>\n  <line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"170\" stroke=\"#6E6E82\" stroke-width=\"1\"/>\n  <text x=\"20\" y=\"35\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">28%</text>\n  <text x=\"20\" y=\"100\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">14%</text>\n  <text x=\"20\" y=\"170\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"end\">0%</text>\n  <rect x=\"80\" y=\"32\" width=\"40\" height=\"138\" fill=\"#6E6E82\" fill-opacity=\"0.5\"/>\n  <text x=\"100\" y=\"190\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">2010</text>\n  <text x=\"100\" y=\"25\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">28.2%</text>\n  <rect x=\"140\" y=\"40\" width=\"40\" height=\"130\" fill=\"#6E6E82\" fill-opacity=\"0.5\"/>\n  <text x=\"160\" y=\"190\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">2011</text>\n  <text x=\"160\" y=\"33\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">25.8%</text>\n  <rect x=\"200\" y=\"92\" width=\"40\" height=\"78\" fill=\"#A78BFA\"/>\n  <text x=\"220\" y=\"190\" fill=\"#A78BFA\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\" font-weight=\"700\">2012</text>\n  <text x=\"220\" y=\"85\" fill=\"#A78BFA\" font-family=\"ui-sans-serif\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"700\">15.3%</text>\n  <rect x=\"260\" y=\"120\" width=\"40\" height=\"50\" fill=\"#A78BFA\" fill-opacity=\"0.7\"/>\n  <text x=\"280\" y=\"190\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">2013</text>\n  <text x=\"280\" y=\"113\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">11.7%</text>\n  <rect x=\"320\" y=\"135\" width=\"40\" height=\"35\" fill=\"#A78BFA\" fill-opacity=\"0.5\"/>\n  <text x=\"340\" y=\"190\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">2014</text>\n  <text x=\"340\" y=\"128\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">7.4%</text>\n  <path d=\"M 200 80 L 250 75\" stroke=\"#A78BFA\" stroke-width=\"1.5\" fill=\"none\" marker-end=\"url(#arr)\"/>\n  <defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#A78BFA\"/></marker></defs>\n  <text x=\"265\" y=\"73\" fill=\"#A78BFA\" font-family=\"ui-sans-serif\" font-size=\"9\" font-weight=\"600\">deep learning era</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "ImageNet error rates 2010-2014. Note the cliff between 2011 and 2012 — that's AlexNet. Within 24 months, every serious vision lab in the world had switched to deep learning."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why this was such a shock"
+            },
+            {
+              "type": "paragraph",
+              "text": "Until 2012, deep learning was considered fringe. Mainstream computer vision relied on hand-crafted features — humans writing code to detect edges, shapes, patterns. Most senior researchers thought deep learning was a dead end. Too data-hungry, too compute-hungry, theoretically unstable."
+            },
+            {
+              "type": "stat",
+              "value": "11 points",
+              "label": "AlexNet's lead over second place",
+              "detail": "Second place beat third by under 1 point. AlexNet beat second by 11. It was an extinction-level event for hand-crafted computer vision."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Three things that finally came together"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Deep architecture",
+                  "text": "AlexNet was 8 layers deep. Earlier networks: 1-3 layers. The 'deep' in deep learning is 8+ layers. AlexNet was the first to seriously try."
+                },
+                {
+                  "title": "Lots of labelled data",
+                  "text": "ImageNet provided 1.2 million labelled images. Earlier datasets had 60,000 max. Without ImageNet, AlexNet had nothing to learn from."
+                },
+                {
+                  "title": "Lots of compute",
+                  "text": "Two consumer GPUs running for a week. Trivial today. Revolutionary in 2012 — most academic labs were still on CPUs."
+                }
+              ]
+            },
+            {
+              "type": "analogy",
+              "text": "Imagine a 100-year-old recipe everyone said wouldn't work. Then someone finally has all the right ingredients — and bakes the cake. That's AlexNet. The idea of deep neural networks existed since the 1960s. Backpropagation since 1986. CNNs (the type AlexNet used) since 1989. None worked at the time. In 2012, they all suddenly did — because finally, the data and compute were big enough.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What happened next"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "Sept 2012",
+                  "event": "AlexNet wins ImageNet. Field is shocked.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "2013",
+                  "event": "Almost every CV lab switches to deep learning. Hand-crafted feature methods abandoned within 12 months.",
+                  "tag": "stampede"
+                },
+                {
+                  "year": "2014",
+                  "event": "Google buys DeepMind for $500M. Deep learning is now strategically valuable.",
+                  "tag": "money"
+                },
+                {
+                  "year": "2015",
+                  "event": "Microsoft's ResNet beats human-level accuracy on ImageNet.",
+                  "tag": "human-level"
+                },
+                {
+                  "year": "2017",
+                  "event": "ImageNet competition ends. Problem considered solved.",
+                  "tag": "end"
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "All three AlexNet authors left academia. Sutskever co-founded OpenAI in 2015. Hinton worked at Google for 10 years, then quit in 2023 to publicly warn about AI risks. Krizhevsky joined Google, then Anthropic. The recipe AlexNet established — deep network + lots of data + lots of compute — still defines every breakthrough since, including ChatGPT."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "AlexNet wasn't a new idea. It was an old idea (CNNs from 1989) that finally had enough data + compute to actually work. This pattern repeats. Every major AI breakthrough since 2012: take an idea that's been around for decades, throw 100× more data + 100× more compute at it, watch what happens. There's a deep lesson — we'll cover it in the next lesson."
+            }
+          ],
+          "takeaway": "AlexNet (2012) didn't invent deep learning. It proved deep learning works — when you finally give it enough data and compute. Everything you've heard about since is downstream of this single moment."
+        },
+        {
+          "id": "l2-4",
+          "title": "The Bitter Lesson",
+          "subtitle": "Why brute force keeps beating clever ideas — and why DeepSeek scared OpenAI",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "1997. IBM's Deep Blue beats world champion Garry Kasparov at chess. Method: search billions of positions per second. No deep chess understanding — just brute force. 2017. DeepMind's AlphaZero beats every chess engine on Earth. Method: taught itself chess in 4 hours starting from random play. The grandmaster's lifetime of pattern recognition lost to a system with zero human chess knowledge but more compute. The pattern keeps repeating, every decade, every domain."
+            },
+            {
+              "type": "paragraph",
+              "text": "In 2019, researcher Richard Sutton — one of the founders of reinforcement learning — wrote a 1-page essay summarising 70 years of AI history. He called it 'The Bitter Lesson.' It's now one of the most-quoted texts in AI."
+            },
+            {
+              "type": "quote",
+              "text": "The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin.",
+              "attribution": "Richard Sutton, The Bitter Lesson (2019)"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "In plain English"
+            },
+            {
+              "type": "paragraph",
+              "text": "Every time AI researchers tried to be clever — to bake their own knowledge of a problem into the system — they eventually lost. They lost to a simpler approach: a generic neural network with more compute. This has happened in chess, Go, image recognition, translation, protein folding, language."
+            },
+            {
+              "type": "paragraph",
+              "text": "The pattern: a researcher spends 20 years carefully encoding chess knowledge into an engine. Builds something that beats other chess engines. Then someone shows up with a generic neural network that knows zero chess but has 100× more compute. The generic system wins."
+            },
+            {
+              "type": "stat",
+              "value": "70 years",
+              "label": "How long the pattern has held",
+              "detail": "Every domain in AI eventually has its 'bitter lesson' moment — clever specialists losing to generic-method-plus-compute."
+            },
+            {
+              "type": "analogy",
+              "text": "Arm wrestling. You can have incredible technique. But if your opponent just keeps lifting heavier weights every year, eventually their raw strength wins, regardless of your form. In AI: raw compute is the muscle. Clever ideas are the technique. Technique helps short-term. Muscle wins long-term.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why the big labs are spending hundreds of billions"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sutton's lesson is why every major AI lab is locked in a compute arms race. They've all read the essay. They believe whoever has more compute wins."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Microsoft committed $80B for AI infrastructure in 2025",
+                "Meta committed $60B+ in 2025",
+                "Amazon committed $75B+ in 2025",
+                "Google committed $75B+ in 2025"
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The DeepSeek shock"
+            },
+            {
+              "type": "paragraph",
+              "text": "January 2025. A Chinese AI lab called DeepSeek released a model called R1. Open-source. Free to download. Performance comparable to OpenAI's o1. Training cost: $5-6 million. OpenAI's comparable spend: many billions."
+            },
+            {
+              "type": "paragraph",
+              "text": "This shocked the field. If $5M can match $5B, the simple 'more compute = wins' read of the Bitter Lesson is wrong, or at least incomplete. DeepSeek proved that algorithmic ingenuity — clever ideas about how to train more efficiently — can compensate for huge compute gaps. (Full DeepSeek story in Chapter 6.)"
+            },
+            {
+              "type": "stat",
+              "value": "$600B",
+              "label": "Nvidia's stock loss in ONE day after DeepSeek (Jan 27, 2025)",
+              "detail": "Largest single-day market cap loss in history. Investors had bet on the 'compute moat' assumption. DeepSeek questioned it."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "DeepSeek doesn't disprove Sutton — it refines him. The lesson now reads: 'compute matters most, but the gap between #1 and #5 in compute may not matter as much as people thought.' Compute is still a moat, but a thinner one than expected."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "For India this is the most important development since 2012. DeepSeek showed a small focused team can match global frontier AI without global frontier compute. Indian AI labs (Sarvam, Krutrim, BharatGen) and the IndiaAI Mission (₹10,000 crore allocated 2024-25) are now built on the bet that algorithmic progress will keep eroding the compute moat. Whether that bet pays off is one of the most important strategic questions in tech today."
+            }
+          ],
+          "takeaway": "70 years of AI: throw more compute at simple methods, beat clever specialised ones. This is why labs are spending $300B+ on compute. But DeepSeek (2025) proved compute isn't everything — algorithmic ingenuity can erode the moat. Both halves matter."
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "The Transformer Revolution",
+      "description": "The 2017 paper that quietly changed everything — and the 5-year path from research curiosity to ChatGPT.",
+      "emoji": "⚡",
+      "accent": 3,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <g font-family=\"ui-sans-serif\" font-size=\"13\" font-weight=\"600\">\n    <text x=\"40\" y=\"55\" fill=\"#B8B8C8\">The</text>\n    <text x=\"80\" y=\"55\" fill=\"#B8B8C8\">cat</text>\n    <text x=\"120\" y=\"55\" fill=\"#B8B8C8\">sat</text>\n    <text x=\"160\" y=\"55\" fill=\"#B8B8C8\">on</text>\n    <text x=\"195\" y=\"55\" fill=\"#B8B8C8\">the</text>\n    <text x=\"230\" y=\"55\" fill=\"#B8B8C8\">mat</text>\n    <text x=\"270\" y=\"55\" fill=\"#B8B8C8\">because</text>\n    <text x=\"335\" y=\"55\" fill=\"#FBBF24\">it</text>\n  </g>\n  <g stroke=\"#FBBF24\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.85\">\n    <path d=\"M 340 65 Q 240 130 95 65\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M 340 65 Q 280 110 175 65\" opacity=\"0.4\"/>\n    <path d=\"M 340 65 Q 310 95 240 65\" opacity=\"0.4\"/>\n  </g>\n  <g fill=\"#FBBF24\"><circle cx=\"95\" cy=\"65\" r=\"3\"/><circle cx=\"340\" cy=\"65\" r=\"4\"/></g>\n  <text x=\"200\" y=\"155\" fill=\"#FCD34D\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">attention: every word can look at every other word</text>\n  <text x=\"200\" y=\"170\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">\"it\" weights \"cat\" most heavily — pronoun resolved</text>\n</svg>",
+      "lessons": [
+        {
+          "id": "l3-1",
+          "title": "Why RNNs Hit a Wall",
+          "subtitle": "The bottleneck that made the next breakthrough necessary",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Try reading 'Harry Potter and the Philosopher's Stone' by holding only one word in your mind at a time. You read 'The,' forget it. Read 'Boy,' forget 'The.' Read 'Who,' forget 'Boy.' By page 200, when the text says 'she went home,' you have no idea who 'she' is. That's basically how Recurrent Neural Networks (RNNs) — the dominant approach to language tasks before 2017 — worked."
+            },
+            {
+              "type": "paragraph",
+              "text": "RNNs and their fancier cousins (LSTMs, GRUs) processed text one word at a time, carrying a 'memory' of previous words forward. They worked, sort of. Powered Google Translate (2006-2017), Siri's early voice recognition, Alexa, basic chatbots. But they had two crippling problems."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"100\" y=\"20\" fill=\"#FF8FA3\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">RNN: word by word</text>\n  <text x=\"300\" y=\"20\" fill=\"#3DDC97\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">Transformer: all at once</text>\n  <g font-family=\"ui-sans-serif\" font-size=\"10\" font-weight=\"600\">\n    <rect x=\"30\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#FF5C7A\" fill-opacity=\"0.2\" stroke=\"#FF5C7A\"/><text x=\"50\" y=\"55\" fill=\"#FF8FA3\" text-anchor=\"middle\">The</text>\n    <rect x=\"80\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#FF5C7A\" fill-opacity=\"0.15\" stroke=\"#FF5C7A\" stroke-opacity=\"0.5\"/><text x=\"100\" y=\"55\" fill=\"#FF8FA3\" text-anchor=\"middle\" opacity=\"0.6\">cat</text>\n    <rect x=\"130\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#FF5C7A\" fill-opacity=\"0.05\" stroke=\"#FF5C7A\" stroke-opacity=\"0.2\"/><text x=\"150\" y=\"55\" fill=\"#FF8FA3\" text-anchor=\"middle\" opacity=\"0.3\">sat</text>\n  </g>\n  <line x1=\"70\" y1=\"51\" x2=\"80\" y2=\"51\" stroke=\"#FF5C7A\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"51\" x2=\"130\" y2=\"51\" stroke=\"#FF5C7A\" stroke-width=\"1.5\" stroke-opacity=\"0.5\"/>\n  <text x=\"100\" y=\"78\" fill=\"#FF8FA3\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">step 1, then 2, then 3...</text>\n  <text x=\"100\" y=\"95\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">slow on long text</text>\n  <text x=\"100\" y=\"108\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">forgets early words</text>\n  <line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"200\" stroke=\"#252839\" stroke-width=\"2\"/>\n  <g font-family=\"ui-sans-serif\" font-size=\"10\" font-weight=\"600\">\n    <rect x=\"220\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#3DDC97\" fill-opacity=\"0.2\" stroke=\"#3DDC97\"/><text x=\"240\" y=\"55\" fill=\"#7DEFB8\" text-anchor=\"middle\">The</text>\n    <rect x=\"270\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#3DDC97\" fill-opacity=\"0.2\" stroke=\"#3DDC97\"/><text x=\"290\" y=\"55\" fill=\"#7DEFB8\" text-anchor=\"middle\">cat</text>\n    <rect x=\"320\" y=\"40\" width=\"40\" height=\"22\" rx=\"4\" fill=\"#3DDC97\" fill-opacity=\"0.2\" stroke=\"#3DDC97\"/><text x=\"340\" y=\"55\" fill=\"#7DEFB8\" text-anchor=\"middle\">sat</text>\n  </g>\n  <g stroke=\"#3DDC97\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\">\n    <path d=\"M 240 65 Q 265 85 290 65\"/><path d=\"M 240 65 Q 290 95 340 65\"/>\n    <path d=\"M 290 65 Q 315 85 340 65\"/>\n  </g>\n  <text x=\"290\" y=\"105\" fill=\"#7DEFB8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">all words at once</text>\n  <text x=\"290\" y=\"118\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">parallel = fast</text>\n  <text x=\"290\" y=\"131\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">never forgets</text>\n  <text x=\"200\" y=\"160\" fill=\"#FBBF24\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">2017: Transformer killed RNN</text>\n  <text x=\"200\" y=\"180\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">8 Google researchers, single paper</text>\n  <text x=\"200\" y=\"195\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">\"Attention is All You Need\"</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "RNN (left): processes words one after another, forgets early ones. Transformer (right): looks at all words simultaneously. The shift killed an entire generation of architectures."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Problem 1: Sequential = slow"
+            },
+            {
+              "type": "paragraph",
+              "text": "To process word #1000 in a sentence, an RNN had to first process words 1 through 999, in order. You couldn't parallelise. On a long document, training was painfully slow even on the best GPUs. You couldn't throw 10× more compute at the problem and finish 10× faster — the architecture itself fought against parallelism."
+            },
+            {
+              "type": "analogy",
+              "text": "RNNs are a single chef preparing a 50-dish meal one dish at a time. Each dish must finish before the next starts. Hiring 10 more chefs doesn't help if your kitchen design forces them to wait their turn. The architecture is the bottleneck.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Problem 2: Forgetting"
+            },
+            {
+              "type": "paragraph",
+              "text": "By the time an RNN reached word 1000, the 'memory' of word 1 had been blurred through 999 layers of mathematical operations. Long-range connections — pronoun in chapter 5 referring to a character introduced in chapter 1 — were lost. The network had strong recency bias and weak long-term memory."
+            },
+            {
+              "type": "stat",
+              "value": "999×",
+              "label": "Operations between word 1 and word 1000 in an RNN",
+              "detail": "Each operation introduces a tiny distortion. Stack 999 of them and the original signal is barely recognisable."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The opening for someone better"
+            },
+            {
+              "type": "paragraph",
+              "text": "By 2016, the field had spent 30+ years trying to make RNNs work. Every clever fix had been tried. Improvements were getting smaller. The frontier was clearly stuck."
+            },
+            {
+              "type": "paragraph",
+              "text": "The opening was obvious to anyone paying attention: if someone could invent an architecture that (a) processed all words in parallel and (b) directly connected any two words regardless of distance — that architecture would obsolete RNNs overnight."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "This pattern repeats in technology. A dominant approach hits a wall. Researchers patch it with smaller and smaller wins. The opening for a totally new approach grows. Eventually someone takes it. In 2017, that someone was a small team at Google. Their answer was the Transformer — the next lesson."
+            }
+          ],
+          "takeaway": "RNNs were sequential and forgetful. By 2016, every clever fix had been tried. The field needed an architecture that could process text in parallel and remember long range. That architecture turned out to be the Transformer."
+        },
+        {
+          "id": "l3-2",
+          "title": "Attention Is All You Need",
+          "subtitle": "8 researchers, 1 paper, 150,000 citations — and counting",
+          "estimatedMinutes": 8,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "June 12, 2017. Eight researchers at Google submit a paper to a research conference. Title: 'Attention Is All You Need.' Six months later, deep learning has a new dominant architecture. Within five years, this paper is the foundation of every famous chatbot in the world. Within ten years, 150,000+ citations — among the most-cited papers in computer science history."
+            },
+            {
+              "type": "paragraph",
+              "text": "This is the moment ChatGPT, Claude, Gemini, DeepSeek, Llama, and every other Large Language Model became possible. The paper introduced something called the Transformer."
+            },
+            {
+              "type": "stat",
+              "value": "150,000+",
+              "label": "Citations of 'Attention Is All You Need' by 2025",
+              "detail": "Among the most-cited papers in CS history. Watson & Crick's 1953 DNA paper has ~16,000."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The core idea: attention"
+            },
+            {
+              "type": "paragraph",
+              "text": "In an RNN, each word can only see previous words, in order. In a Transformer, each word can directly look at every other word — past or future, near or far. This 'looking' is called attention."
+            },
+            {
+              "type": "paragraph",
+              "text": "Attention is a weighted lookup. For each word, the model computes a relevance score with every other word. Then it forms a weighted average. So when processing 'it' in 'the cat sat on the mat because it was tired,' attention can heavily weight 'cat' — letting the model resolve the pronoun in one direct step."
+            },
+            {
+              "type": "analogy",
+              "text": "Picture a meeting where everyone is asked the same question: 'Who's the most relevant person to listen to right now?' Each person votes. Votes are weighted. Output is a blended summary. Stack many such meetings (called 'layers' in the model), and the system learns increasingly sophisticated views of what matters.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "'Attention' as a concept existed before 2017. The Google paper's contribution was: throw away recurrence entirely. Use ONLY attention. Researchers had used attention as a helper on top of RNNs. The Google team said: what if attention is enough by itself? It was."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why the architecture won"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Parallelisable. All words processed simultaneously. Train on 100× more data, finish 100× faster.",
+                "Long-range. Word 1 connects directly to word 10,000. No memory degradation.",
+                "Stackable. Add more attention layers, get more capability. Predictable scaling.",
+                "General. Same architecture works for translation, summarisation, code, images, music. One model, many uses."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Where the 8 authors went"
+            },
+            {
+              "type": "paragraph",
+              "text": "Most extraordinary epilogue in modern tech. All 8 authors of 'Attention Is All You Need' have left Google. Most founded their own AI companies."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Aidan Gomez → co-founded Cohere (Canadian AI company, valued $5B+)",
+                "Ashish Vaswani → co-founded Adept (then Essential AI)",
+                "Noam Shazeer → co-founded Character.AI; later returned to Google in 2024 for ~$2B",
+                "Llion Jones → co-founded Sakana AI (Tokyo-based, valued $1B+)",
+                "Jakob Uszkoreit → co-founded Inceptive (biotech AI)",
+                "Niki Parmar → joined Adept, then Essential AI",
+                "Łukasz Kaiser → joined OpenAI",
+                "Illia Polosukhin → co-founded NEAR Protocol (crypto)"
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "$10B+",
+              "label": "Combined value of companies founded by these 8 authors",
+              "detail": "Most consequential brain-drain in tech history. Google trained the most important AI architecture, then watched all its inventors walk out."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Every modern Large Language Model — GPT, Claude, Gemini, Llama, DeepSeek, Mistral, India's Sarvam-1, Krutrim — descends from this single paper. The 'T' in 'GPT' stands for Transformer. Without 'Attention Is All You Need,' the AI conversation in 2026 would look completely different. We'd probably still be using RNNs, hitting walls, with chatbots that forgot the start of every sentence. It's worth knowing the names of the 8 people who wrote it."
+            }
+          ],
+          "takeaway": "The Transformer replaced 'process words one at a time' with 'every word looks at every other word.' That single architectural shift, in a 15-page paper from 2017, is the foundation of everything in modern AI."
+        },
+        {
+          "id": "l3-3",
+          "title": "From GPT-1 to ChatGPT",
+          "subtitle": "How OpenAI scaled from a research curiosity to a global phenomenon in 5 years",
+          "estimatedMinutes": 8,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "November 30, 2022. OpenAI quietly releases ChatGPT. They expect maybe a few thousand researchers to try it. Within 5 days: 1 million users. Within 2 months: 100 million. Fastest-growing consumer software product in history. By March 2023, every Big Tech CEO is on stage explaining their AI strategy. Within 12 months, AI replaces crypto as the dominant tech narrative globally."
+            },
+            {
+              "type": "paragraph",
+              "text": "This wasn't an accident. It was the culmination of a 5-year deliberate scaling program at OpenAI. Walking through the path tells you something important about how product unlocks happen."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The timeline"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "Dec 2015",
+                  "event": "OpenAI founded with $1B pledge from Sam Altman, Elon Musk, others. Initial focus: broad AI research, not language.",
+                  "tag": "founded"
+                },
+                {
+                  "year": "June 2018",
+                  "event": "GPT-1 — 117M parameters. Just a research paper. Proves transformer pre-training works for language.",
+                  "tag": "GPT-1"
+                },
+                {
+                  "year": "Feb 2019",
+                  "event": "GPT-2 — 1.5B parameters. OpenAI initially refuses to release the full model, calling it 'too dangerous.' (Marketing.)",
+                  "tag": "GPT-2"
+                },
+                {
+                  "year": "May 2020",
+                  "event": "GPT-3 — 175B parameters. 100× bigger than GPT-2. Released as developer API. Public has no idea it exists.",
+                  "tag": "GPT-3"
+                },
+                {
+                  "year": "Mar 2022",
+                  "event": "InstructGPT — GPT-3 fine-tuned with RLHF (Chapter 4). Suddenly useful at following instructions.",
+                  "tag": "RLHF"
+                },
+                {
+                  "year": "Nov 2022",
+                  "event": "ChatGPT — InstructGPT wrapped in a chat interface. 100M users in 2 months.",
+                  "tag": "ChatGPT"
+                },
+                {
+                  "year": "Mar 2023",
+                  "event": "GPT-4 — multimodal (handles images), much smarter, paid only.",
+                  "tag": "GPT-4"
+                },
+                {
+                  "year": "Sept 2024",
+                  "event": "GPT-o1 — first reasoning model that thinks before responding (Chapter 6).",
+                  "tag": "o1"
+                },
+                {
+                  "year": "2025-26",
+                  "event": "GPT-5, GPT-o3 — release cadence is now monthly across all labs.",
+                  "tag": "ongoing"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The bet that paid off"
+            },
+            {
+              "type": "paragraph",
+              "text": "OpenAI's bet from GPT-2 to GPT-3 was: bigger models will keep getting smarter. They observed empirical patterns called 'scaling laws' — basically, if you 10× the model size and 10× the data, performance improves predictably."
+            },
+            {
+              "type": "paragraph",
+              "text": "This bet was risky. GPT-3 cost approximately $5 million to train, in 2020. Many researchers thought GPT-3 would just be a slightly bigger GPT-2 and bigger wouldn't help much. They were wrong. GPT-3 could write essays, write code, translate languages — things GPT-2 simply couldn't — with no fundamental architectural change. Just bigger."
+            },
+            {
+              "type": "stat",
+              "value": "100×",
+              "label": "GPT-3 was bigger than GPT-2 (parameters)",
+              "detail": "OpenAI bet that scale alone would unlock new capabilities. It did. The Bitter Lesson, applied to language."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why ChatGPT was the real moment, not GPT-3"
+            },
+            {
+              "type": "paragraph",
+              "text": "GPT-3 was available to developers via API for two years before ChatGPT. Most non-engineers had no idea it existed. ChatGPT didn't add new AI capability — it added a chat interface. That single packaging decision turned a developer tool into a consumer product."
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "GPT-3 (May 2020)",
+                "points": [
+                  "API only — needed code to use",
+                  "No memory between calls",
+                  "Per-token pricing — ~$0.06/1K tokens",
+                  "Almost zero public awareness"
+                ]
+              },
+              "right": {
+                "label": "ChatGPT (Nov 2022)",
+                "points": [
+                  "Free chat interface anyone could use",
+                  "Maintained context within conversation",
+                  "Free tier, no credit card",
+                  "100M users in 2 months"
+                ]
+              }
+            },
+            {
+              "type": "analogy",
+              "text": "It's like the iPhone moment. Touchscreen phones, mobile internet, apps — all existed before 2007. Apple combined them into one elegant package and suddenly everyone wanted one. ChatGPT did the same for AI: took technology that already existed (GPT-3 + RLHF) and packaged it so a 12-year-old could use it.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "OpenAI launched ChatGPT as a 'research preview.' Internal predictions were modest. They were wildly underprepared for the scale of public interest. For weeks after launch, ChatGPT was unreliable simply because OpenAI didn't have enough servers."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Lesson for builders — including Sudhakar's businesses. AI capability and AI product are different things. The capability had been ready for two years. The product hadn't. The win was in interface, not intelligence. Most of the value Srikar will see from AI in the next 5 years will come from someone wrapping existing capability in a better interface — not from new capability itself. JUBMS's value isn't 'we use AI.' It's 'AI made these specific business workflows faster.' The interface is the moat."
+            }
+          ],
+          "takeaway": "OpenAI's playbook: scale the model, then scale the interface. The technology was ready before the world was. ChatGPT was the unlock — and the lesson is that interface matters as much as intelligence."
+        },
+        {
+          "id": "l3-4",
+          "title": "The Race",
+          "subtitle": "OpenAI, Anthropic, Google, Meta, xAI, DeepSeek — and India's bet",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "ChatGPT launched November 2022. By January 2023, every Big Tech CEO had an AI strategy on stage. Microsoft committed $10B+ to OpenAI. Google hit code-red and accelerated Gemini. Meta open-sourced Llama. Amazon invested $4B in Anthropic. Elon Musk founded xAI. Within 12 months, every major company had picked a horse. The most expensive corporate war in history was on."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The closed labs (charge per use)"
+            },
+            {
+              "type": "list",
+              "items": [
+                "OpenAI — GPT family. Microsoft partner. Valued ~$300B+ (2025). Market leader, but politically turbulent (Sam Altman briefly fired Nov 2023; key safety researchers leaving).",
+                "Anthropic — Claude family. Founded 2021 by Dario and Daniela Amodei (left OpenAI over safety). Valued $60B+ by 2025. Backed by Amazon ($8B) and Google ($2B+). Known for safety focus and Constitutional AI.",
+                "Google DeepMind — Gemini. Internal AI division. Direct integration into Google Search, Gmail, Docs, Android.",
+                "xAI — Grok. Elon Musk's lab, founded 2023. Tightly integrated with X (Twitter). Less mature, rapidly improving."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The open-weight contenders (free to download)"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Meta — Llama family. Open weights, free for commercial use. Strategic bet: commoditise the LLM layer so Meta doesn't depend on OpenAI/Google. Llama 4 (2024) was the first open model to seriously challenge frontier closed models.",
+                "Mistral — French startup. Open weights for smaller models, premium models closed. Strong in Europe.",
+                "DeepSeek — Chinese lab. Shocked the world in January 2025 with R1 — open-weights, frontier performance, $5M training cost. Now arguably the most influential open-source AI lab globally.",
+                "Qwen (Alibaba), Yi (01.AI) — other Chinese open-weight models, increasingly competitive."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "And India's contenders"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Sarvam AI — Bangalore-based. Released Sarvam-1, an open-weight Indic-language model (Hindi, Telugu, Tamil, etc.) in 2024. Backed by Lightspeed.",
+                "Krutrim — by Bhavish Aggarwal (Ola). India's first AI unicorn (Jan 2024). Building Indic LLMs and AI cloud.",
+                "BharatGen — IIT Bombay-led consortium. Government-backed. India's official Indic LLM project.",
+                "IndiaAI Mission — Government of India ₹10,000 crore allocation (2024). Funds GPU compute and Indic models."
+              ]
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Closed-weight (Claude, GPT)",
+                "points": [
+                  "Access via API only",
+                  "Pay per token",
+                  "You can't see how it works",
+                  "Provider can update or retire any time",
+                  "Easier to keep state-of-the-art"
+                ]
+              },
+              "right": {
+                "label": "Open-weight (Llama, DeepSeek)",
+                "points": [
+                  "Download and run yourself",
+                  "Free (compute is your cost)",
+                  "Fine-tune, modify, audit",
+                  "Runs forever without depending on a vendor",
+                  "Usually 6-12 months behind frontier"
+                ]
+              }
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Anthropic's origin matters. Dario and Daniela Amodei left OpenAI in 2021 over disagreements about AI safety strategy. They founded Anthropic, released Claude in 2023, grew to a $60B+ valuation by 2025. The pattern of safety researchers splitting from leading labs has happened multiple times since — most notably during 2024-25 when several senior OpenAI researchers left for Anthropic. The 'AI safety vs commercial speed' tension is now a permanent feature of the industry."
+            },
+            {
+              "type": "stat",
+              "value": "$300B+",
+              "label": "OpenAI's valuation (2025)",
+              "detail": "For comparison: Anthropic $60B, xAI $50B, Mistral $7B, Krutrim ~$1B (India). The race is increasingly capital-driven."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "For Indian businesses specifically: open-weight is increasingly attractive. Lets you run AI on your own servers, with your own data, paying only for compute. Matters for compliance (DPDP Act, RBI data residency rules) and cost (Hindi/Telugu cost 3-5× more on per-token APIs — see Lesson 4.1). Sarvam, Krutrim, BharatGen are betting that open-source India-specific models will be where the value lives. For Sudhakar's JUBMS: the practical play in 2026 is using closed APIs (Claude/GPT) for hardest tasks and open-weight (Llama/Mistral) for routine ones — same as everyone else."
+            }
+          ],
+          "takeaway": "AI is now a 6-way race: closed labs (OpenAI, Anthropic, Google, xAI), open-weight challengers (Meta, DeepSeek, Mistral, Chinese labs), and India's emerging contenders (Sarvam, Krutrim, BharatGen). Each has different economics. For Indian businesses in 2026, the right answer is usually a mix."
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "How LLMs Actually Work",
+      "description": "Tokens, embeddings, hallucinations, context windows, alignment. The mental models you need to use AI well.",
+      "emoji": "🔬",
+      "accent": 4,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"35\" fill=\"#B8B8C8\" font-size=\"13\" font-family=\"ui-sans-serif\" text-anchor=\"middle\">\"unbelievable\"</text>\n  <line x1=\"200\" y1=\"44\" x2=\"200\" y2=\"58\" stroke=\"#B8B8C8\" stroke-width=\"1\"/>\n  <g font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <rect x=\"120\" y=\"65\" width=\"50\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"145\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">un</text>\n    <rect x=\"180\" y=\"65\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"210\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">believ</text>\n    <rect x=\"250\" y=\"65\" width=\"50\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"275\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">able</text>\n  </g>\n  <g stroke=\"#B8B8C8\" stroke-width=\"1\" opacity=\"0.5\">\n    <line x1=\"145\" y1=\"95\" x2=\"145\" y2=\"115\"/><line x1=\"210\" y1=\"95\" x2=\"210\" y2=\"115\"/><line x1=\"275\" y1=\"95\" x2=\"275\" y2=\"115\"/>\n  </g>\n  <g font-family=\"ui-monospace,monospace\" font-size=\"9\">\n    <text x=\"145\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[0.23,</text>\n    <text x=\"145\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">-0.41,</text>\n    <text x=\"145\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">0.88...]</text>\n    <text x=\"210\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[0.71,</text>\n    <text x=\"210\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">0.05,</text>\n    <text x=\"210\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">-0.32...]</text>\n    <text x=\"275\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[-0.18,</text>\n    <text x=\"275\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">0.62,</text>\n    <text x=\"275\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">0.44...]</text>\n  </g>\n  <text x=\"50\" y=\"83\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\">tokens →</text>\n  <text x=\"50\" y=\"142\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\">vectors →</text>\n</svg>",
+      "lessons": [
+        {
+          "id": "l4-1",
+          "title": "Tokens & Embeddings",
+          "subtitle": "How an LLM actually sees your text — and why Hindi costs 4× more",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Sudhakar types into ChatGPT: 'Customer wants Dell 5490 in Telugu.' From his side, ChatGPT reads English. From the AI's side, the sentence has been chopped into 8 fragments, each fragment converted into a list of 12,288 numbers, and the answer is generated as more lists of numbers. The English text never enters or leaves the AI directly. Only numbers."
+            },
+            {
+              "type": "paragraph",
+              "text": "Understanding this conversion explains a surprising amount: why LLMs cost more for Indian languages, why semantic search works, why the same word can be expensive or cheap depending on language. Two minutes here saves you money for years."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"35\" fill=\"#B8B8C8\" font-size=\"13\" font-family=\"ui-sans-serif\" text-anchor=\"middle\">\"unbelievable\"</text>\n  <line x1=\"200\" y1=\"44\" x2=\"200\" y2=\"58\" stroke=\"#B8B8C8\" stroke-width=\"1\"/>\n  <g font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <rect x=\"120\" y=\"65\" width=\"50\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"145\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">un</text>\n    <rect x=\"180\" y=\"65\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"210\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">believ</text>\n    <rect x=\"250\" y=\"65\" width=\"50\" height=\"26\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"275\" y=\"83\" fill=\"#67E8F9\" text-anchor=\"middle\">able</text>\n  </g>\n  <g stroke=\"#B8B8C8\" stroke-width=\"1\" opacity=\"0.5\">\n    <line x1=\"145\" y1=\"95\" x2=\"145\" y2=\"115\"/><line x1=\"210\" y1=\"95\" x2=\"210\" y2=\"115\"/><line x1=\"275\" y1=\"95\" x2=\"275\" y2=\"115\"/>\n  </g>\n  <g font-family=\"ui-monospace,monospace\" font-size=\"9\">\n    <text x=\"145\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[0.23,</text>\n    <text x=\"145\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">-0.41,</text>\n    <text x=\"145\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">0.88...]</text>\n    <text x=\"210\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[0.71,</text>\n    <text x=\"210\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">0.05,</text>\n    <text x=\"210\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">-0.32...]</text>\n    <text x=\"275\" y=\"128\" fill=\"#67E8F9\" text-anchor=\"middle\">[-0.18,</text>\n    <text x=\"275\" y=\"142\" fill=\"#67E8F9\" text-anchor=\"middle\">0.62,</text>\n    <text x=\"275\" y=\"156\" fill=\"#67E8F9\" text-anchor=\"middle\">0.44...]</text>\n  </g>\n  <text x=\"50\" y=\"83\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\">tokens →</text>\n  <text x=\"50\" y=\"142\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\">vectors →</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "Your text → tokens (chunks of words) → vectors (lists of numbers). The AI never sees text directly — only numbers."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Step 1: Tokenisation"
+            },
+            {
+              "type": "paragraph",
+              "text": "When you send text to an LLM, it's first chopped into 'tokens' — pieces of words. The word 'unbelievable' might become three tokens: 'un', 'believ', 'able.' Common words are usually one token. Rare words and names are often multiple tokens."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "OpenAI's tokeniser is trained mostly on English. English text is roughly 1.3 tokens per word. Hindi or Telugu often need 3-5 tokens per word. Sanskrit can need 5-7. Same idea, expressed in Telugu, costs 3-4× more on per-token APIs than the same idea in English."
+            },
+            {
+              "type": "stat",
+              "value": "3-5×",
+              "label": "More tokens for Hindi/Telugu vs English",
+              "detail": "Per OpenAI's tokeniser. Same content, same model, same answer — but you pay 3-5× more if you write in Telugu. Major reason Indian-built LLMs (Sarvam, Krutrim) tokenise differently."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What this means in rupees"
+            },
+            {
+              "type": "paragraph",
+              "text": "If Sudhakar uses Claude API to handle Just Unboxed customer support in Telugu, his costs will be 3-4× higher than if he handled the same volume in English. For 10,000 customer queries/month at ~500 tokens each:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "English: ~5M tokens × $3/1M tokens = $15/month (~₹1,250)",
+                "Telugu: ~17M tokens × $3/1M tokens = $51/month (~₹4,250)",
+                "Same 10,000 queries. Just different language. Different bill."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Step 2: Embeddings"
+            },
+            {
+              "type": "paragraph",
+              "text": "After tokenisation, each token is converted to a vector — a long list of numbers (1,024 to 12,288 of them). This vector is the token's 'embedding.' The numbers aren't random — they were learned during training to encode the token's meaning."
+            },
+            {
+              "type": "analogy",
+              "text": "Embeddings are like map coordinates. On a real map, two cities that are close together have similar coordinates. In embedding space, two words that mean similar things have similar vectors. 'Cat' and 'dog' sit close together. 'Cat' and 'banker' sit far apart. The model learned, from billions of examples, what counts as 'close in meaning.'",
+              "title": "Think of it like"
+            },
+            {
+              "type": "paragraph",
+              "text": "Everything the LLM does next — attention, prediction, reasoning — happens in this numerical space. The text never reappears until the very end, when output tokens are converted back to readable strings."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why embeddings matter for products"
+            },
+            {
+              "type": "paragraph",
+              "text": "Embeddings power a lot of practical AI:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Semantic search — find documents that mean similar things, not just match keywords. (Like JUBMS searching customer notes for 'unhappy customer' even when they wrote 'angry,' 'frustrated,' 'pissed off.')",
+                "Recommendation systems — Netflix, Hotstar, YouTube suggest content whose embeddings are close to what you've watched.",
+                "RAG (Lesson 5.2) — find right paragraphs in your company's docs by meaning, not exact wording.",
+                "Duplicate detection — finding similar customer support tickets even if worded differently."
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "If you build anything with AI, you'll meet embeddings on day one. The mental model: text → numbers in space → things close in space mean similar things. That's the whole modern AI stack in one sentence. Practically: if Sudhakar wants AI in JUBMS for tasks like 'find similar past complaints' or 'group these inquiries by topic,' the answer is embeddings + a vector database. Not a full LLM. Embeddings are 100× cheaper."
+            }
+          ],
+          "takeaway": "LLMs see numbers, not text. Your text → tokens (small chunks) → vectors (long number lists). This explains tokenisation costs (3-5× more for Telugu), how semantic search works, and why most production AI doesn't need a full LLM at all — just embeddings."
+        },
+        {
+          "id": "l4-2",
+          "title": "Why LLMs Hallucinate",
+          "subtitle": "It's not a bug. It's the architecture.",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Sudhakar asks ChatGPT for 5 academic papers on refurbished laptop market growth in India. It gives him five — formatted perfectly, plausible authors, plausible journals, plausible years. He emails three to a partner. The partner Googles them. Three are real. Two are completely invented — the authors don't exist, the journals are real but never published these papers. ChatGPT was just as confident about the fakes as the reals."
+            },
+            {
+              "type": "paragraph",
+              "text": "This is hallucination. It's the single biggest reason 'just throw an LLM at it' doesn't work for serious tasks. To fix this, you have to understand what an LLM is mechanically doing."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What an LLM is doing, mechanically"
+            },
+            {
+              "type": "paragraph",
+              "text": "Given a sequence of tokens, an LLM predicts the most probable next token. Then the next. Then the next. It is NOT retrieving facts from a database. It is NOT reasoning from first principles. It is generating plausible continuations based on patterns it learned during training."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"22\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">An LLM picks the most likely next word</text>\n  <g font-family=\"ui-monospace,monospace\" font-size=\"13\">\n    <text x=\"40\" y=\"80\" fill=\"#B8B8C8\">\"India's capital is</text>\n  </g>\n  <g font-family=\"ui-sans-serif\" font-size=\"12\" font-weight=\"600\">\n    <rect x=\"180\" y=\"62\" width=\"80\" height=\"28\" rx=\"6\" fill=\"#3DDC97\" fill-opacity=\"0.2\" stroke=\"#3DDC97\"/>\n    <text x=\"220\" y=\"80\" fill=\"#7DEFB8\" text-anchor=\"middle\">New Delhi\"</text>\n    <text x=\"280\" y=\"80\" fill=\"#3DDC97\" font-size=\"10\">99.4%</text>\n  </g>\n  <g font-family=\"ui-monospace,monospace\" font-size=\"13\">\n    <text x=\"40\" y=\"135\" fill=\"#B8B8C8\">\"In their 2019 paper,</text>\n    <text x=\"40\" y=\"153\" fill=\"#B8B8C8\">Dr. Sharma showed</text>\n  </g>\n  <g font-family=\"ui-sans-serif\" font-size=\"12\" font-weight=\"600\">\n    <rect x=\"180\" y=\"135\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#FF5C7A\" fill-opacity=\"0.2\" stroke=\"#FF5C7A\"/>\n    <text x=\"240\" y=\"153\" fill=\"#FF8FA3\" text-anchor=\"middle\">that gut bacteria...\"</text>\n    <text x=\"320\" y=\"153\" fill=\"#FF5C7A\" font-size=\"10\">14% (made up)</text>\n  </g>\n  <text x=\"200\" y=\"190\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">when likelihood and truth diverge, likelihood wins → hallucination</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "When the truth is well-represented in training data, 'likely' equals 'true.' When it's not (specific people, specific papers), 'likely' wins over 'true' — the LLM invents."
+            },
+            {
+              "type": "analogy",
+              "text": "LLMs are like a confident friend at a dinner party trying to impress you. They've read a lot of books. When you ask about a famous topic, they nail it. When you ask about something obscure, they don't admit they don't know — they generate something that sounds like they know. Output is fluent, plausible, and sometimes completely wrong.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "callout",
+              "kind": "warning",
+              "text": "The model doesn't know what's true. It knows what's likely. When the truth is well-represented in training data, 'likely' and 'true' overlap. When the truth is rare or specific (a particular person, a particular paper, a particular case), 'likely' wins over 'true' — and the model invents content that sounds right but isn't."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The Air Canada case (real, 2024)"
+            },
+            {
+              "type": "paragraph",
+              "text": "February 2024. Air Canada's chatbot told a customer they could get a bereavement-fare refund AFTER booking. This was wrong — actual policy was 'before booking only.' Customer booked, asked for refund, was denied. He sued. Air Canada argued: the chatbot's statement wasn't binding — it was a separate entity. The court ruled: no, you're responsible for what your chatbot says. Air Canada paid the refund. This is now legal precedent in Canada."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Industry studies in 2023-24 found even the best LLMs hallucinate facts in 15-30% of long-form answers. Newer reasoning models (o1, Claude with extended thinking) brought this lower — but not to zero, and likely never will. Treat 'verify before trusting' as a permanent rule."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What you cannot fix"
+            },
+            {
+              "type": "paragraph",
+              "text": "Hallucination is not a bug to patch. It's a fundamental property of next-token prediction. You can reduce it (better training, more data, better fine-tuning, retrieval) but you cannot eliminate it within the current architecture."
+            },
+            {
+              "type": "paragraph",
+              "text": "Future architectures might be different. Today's are not. Anyone selling you 'hallucination-free AI' is either misrepresenting their product or confused about how LLMs work."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What you can do"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Use RAG",
+                  "text": "Give the model actual documents, tell it to answer only from them. Reduces hallucination dramatically — but doesn't eliminate. (Lesson 5.2.)"
+                },
+                {
+                  "title": "Demand citations",
+                  "text": "Make the model quote its sources. Verify them. If it can't cite, treat the answer as suspect."
+                },
+                {
+                  "title": "Use tool calls",
+                  "text": "Let the model call a real database, calculator, or API instead of guessing. Hallucination drops because the model isn't generating the answer — it's looking it up."
+                },
+                {
+                  "title": "Calibrate confidence",
+                  "text": "Modern models can be trained to say 'I don't know' more often. Claude is generally more willing to admit uncertainty than GPT."
+                },
+                {
+                  "title": "Verify high-stakes outputs",
+                  "text": "Always have a human or another system check anything legal, medical, financial, or running in production."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Don't ask LLMs for facts that matter. Ask them for help finding facts. They're brilliant assistants for thinking-out-loud, drafting, brainstorming, summarising what you give them. They're poor sources-of-truth. The skill is knowing which mode you're in. For JUBMS, the rule should be: AI drafts, humans verify. AI summarises customer notes, humans confirm before billing decisions. Get this wrong and you'll get an Air-Canada-style problem. India's IT Act + DPDP Act mean liability questions will get sharper, not softer, in 2026-27."
+            }
+          ],
+          "takeaway": "LLMs don't lie deliberately. They generate plausible text. When plausible and true diverge, plausible wins. Built into the architecture — you can reduce, never eliminate. 'Trust but verify' is the permanent posture for serious work."
+        },
+        {
+          "id": "l4-3",
+          "title": "Context Windows",
+          "subtitle": "The LLM's working memory — and why it just got 1000× bigger in 5 years",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "In 2020, GPT-3 had a context window of 2,048 tokens — about 1,500 words, or 3 pages. Try to feed it a 50-page Just Unboxed product catalogue, it sees only the last 3 pages. By 2025, Gemini 2 has a 2,000,000-token context window — about 1.5 million words, or 15 full novels. You can paste an entire codebase, a year of WhatsApp conversations, an entire textbook, in one prompt. 1000× growth in 5 years."
+            },
+            {
+              "type": "paragraph",
+              "text": "This change is one of the fastest capability expansions in any technology, ever. It changes what AI can do practically."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <line x1=\"40\" y1=\"170\" x2=\"380\" y2=\"170\" stroke=\"#6E6E82\" stroke-width=\"1\"/>\n  <text x=\"200\" y=\"20\" fill=\"#67E8F9\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">Context window: how much an LLM can read at once</text>\n  <g font-family=\"ui-sans-serif\" font-size=\"9\" font-weight=\"600\">\n    <rect x=\"55\" y=\"160\" width=\"20\" height=\"10\" fill=\"#22D3EE\" fill-opacity=\"0.4\"/>\n    <text x=\"65\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">2k</text>\n    <text x=\"65\" y=\"155\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">GPT-3</text>\n    <text x=\"65\" y=\"145\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2020</text>\n    <rect x=\"100\" y=\"155\" width=\"22\" height=\"15\" fill=\"#22D3EE\" fill-opacity=\"0.45\"/>\n    <text x=\"111\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">4k</text>\n    <text x=\"111\" y=\"150\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">GPT-3.5</text>\n    <text x=\"111\" y=\"140\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2022</text>\n    <rect x=\"148\" y=\"120\" width=\"26\" height=\"50\" fill=\"#22D3EE\" fill-opacity=\"0.55\"/>\n    <text x=\"161\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">128k</text>\n    <text x=\"161\" y=\"115\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">GPT-4 T</text>\n    <text x=\"161\" y=\"105\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2023</text>\n    <rect x=\"200\" y=\"100\" width=\"28\" height=\"70\" fill=\"#22D3EE\" fill-opacity=\"0.65\"/>\n    <text x=\"214\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">200k</text>\n    <text x=\"214\" y=\"95\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">Claude 3</text>\n    <text x=\"214\" y=\"85\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2024</text>\n    <rect x=\"252\" y=\"50\" width=\"32\" height=\"120\" fill=\"#22D3EE\" fill-opacity=\"0.75\"/>\n    <text x=\"268\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">1M</text>\n    <text x=\"268\" y=\"45\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">Gemini 1.5</text>\n    <text x=\"268\" y=\"35\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2024</text>\n    <rect x=\"306\" y=\"35\" width=\"34\" height=\"135\" fill=\"#22D3EE\" fill-opacity=\"0.85\"/>\n    <text x=\"323\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\">2M</text>\n    <text x=\"323\" y=\"30\" fill=\"#67E8F9\" text-anchor=\"middle\" font-size=\"8\">Gemini 2</text>\n    <text x=\"323\" y=\"20\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"7\">2025</text>\n  </g>\n  <text x=\"200\" y=\"200\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">1000× growth in 5 years. A 2M-token window = ~1.5 million words.</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "Context window growth, 2020-2025. From 2K tokens to 2M tokens — a thousandfold increase. Each new size unlocks new use cases."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What 'context window' actually is"
+            },
+            {
+              "type": "paragraph",
+              "text": "An LLM's context window is the total amount of text — measured in tokens — it can process at once. Includes both your prompt (input) and the model's response (output). Once the limit hits, older tokens get dropped. The model literally can't see them anymore."
+            },
+            {
+              "type": "analogy",
+              "text": "Working memory. A human can hold maybe 4-7 items in working memory at once. Beyond that, you forget. The context window is the LLM's version — but it can be 2 million 'items' wide. The trade-off, like with humans, is that more memory costs more energy.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What bigger context unlocks for Sudhakar's businesses"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Paste an entire JUBMS codebase and ask Claude for a security audit",
+                "Upload a 200-page Stylewood vendor contract for legal review in one go",
+                "Have a conversation that 'remembers' a year of past chats with a key customer",
+                "Process all Just Unboxed customer service tickets from Q1 and find common complaints",
+                "Read all Stylewood project notes and surface budget overruns automatically",
+                "Take 50 WhatsApp customer queries and group them by topic in seconds"
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "2,000,000",
+              "label": "Tokens in Gemini 2's context window (2025)",
+              "detail": "Roughly 1.5 million words. You can put your entire company's documentation in one prompt and ask questions of all of it."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The cost catch"
+            },
+            {
+              "type": "callout",
+              "kind": "warning",
+              "text": "Pasting 1M tokens per query is not free — it's $5–15 per call on most APIs. Long context isn't a 'free' replacement for retrieval; it's an option you pay for. For high-volume use cases, RAG (Lesson 5.2) is still cheaper. For one-off analysis (review this contract once), long context is simpler."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Long context vs RAG — the trade-off"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Long context (paste it all)",
+                "points": [
+                  "Simple — no infrastructure",
+                  "Best for one-off analysis or smaller corpora",
+                  "Expensive per query (linear in tokens)",
+                  "Some 'lost in the middle' issues at huge scales",
+                  "Best when answer requires the WHOLE document"
+                ]
+              },
+              "right": {
+                "label": "RAG (retrieve relevant chunks)",
+                "points": [
+                  "Requires setup (embed + store + retrieve)",
+                  "Best for large or growing knowledge bases",
+                  "Cheap per query — only send relevant chunks",
+                  "Quality depends on retrieval quality",
+                  "Best when answer is in a specific section"
+                ]
+              }
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Most production systems use both. Retrieve the top 10-50 most-relevant chunks (~50K tokens), then send those to a long-context model. Get the precision of retrieval and the depth of long context."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "If you build with AI: don't reach for fancy infrastructure first. Try long-context first — paste the whole thing in. If it works and costs are acceptable, you're done. Move to RAG only when long-context becomes too expensive or slow. The simplest thing that works is usually the right answer. For JUBMS this means: a 'paste contract, get summary' feature can use Claude's 200K context window directly. No vector DB. Keep it simple until volume forces complexity."
+            }
+          ],
+          "takeaway": "Context windows are working memory. 1000× growth in 5 years has unlocked entirely new use cases. Long context is simple but expensive; RAG is complex but cheap. Most real systems use both. Always try the simple thing first."
+        },
+        {
+          "id": "l4-4",
+          "title": "RLHF & Constitutional AI",
+          "subtitle": "How LLMs learn manners — and why Claude, GPT, Gemini have different personalities",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Raw GPT-3 in 2020 was capable but rude. Ask it for homework help, it would launch into a tangent. Ask about something controversial, it would happily generate offensive content. Ask for medical advice, it would confidently recommend dangerous treatments. Intelligence was there. Judgement wasn't. Between GPT-3 (2020) and ChatGPT (2022), nothing fundamental changed about the underlying neural network. What changed was a training technique called RLHF — and it's responsible for almost everything you experience as 'helpful AI.'"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "RLHF in plain English"
+            },
+            {
+              "type": "paragraph",
+              "text": "Reinforcement Learning from Human Feedback. Despite the technical name, the idea is simple."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"20\" fill=\"#67E8F9\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">RLHF — teaching the AI what we want</text>\n  <g font-family=\"ui-sans-serif\" font-size=\"10\" font-weight=\"600\">\n    <rect x=\"20\" y=\"50\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.15\" stroke=\"#22D3EE\"/>\n    <text x=\"70\" y=\"68\" fill=\"#67E8F9\" text-anchor=\"middle\">Stage 1</text>\n    <text x=\"70\" y=\"82\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">Pretrain on internet</text>\n    <text x=\"70\" y=\"105\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ knows everything</text>\n    <text x=\"70\" y=\"118\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ no manners</text>\n    <rect x=\"150\" y=\"50\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.25\" stroke=\"#22D3EE\"/>\n    <text x=\"200\" y=\"68\" fill=\"#67E8F9\" text-anchor=\"middle\">Stage 2</text>\n    <text x=\"200\" y=\"82\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">Humans rank outputs</text>\n    <text x=\"200\" y=\"105\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ build a \"judge\"</text>\n    <text x=\"200\" y=\"118\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ knows good vs bad</text>\n    <rect x=\"280\" y=\"50\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\"0.35\" stroke=\"#22D3EE\"/>\n    <text x=\"330\" y=\"68\" fill=\"#67E8F9\" text-anchor=\"middle\">Stage 3</text>\n    <text x=\"330\" y=\"82\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">AI learns from judge</text>\n    <text x=\"330\" y=\"105\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ becomes helpful</text>\n    <text x=\"330\" y=\"118\" fill=\"#6E6E82\" text-anchor=\"middle\" font-size=\"8\">→ ChatGPT-like</text>\n  </g>\n  <line x1=\"120\" y1=\"70\" x2=\"150\" y2=\"70\" stroke=\"#22D3EE\" stroke-width=\"1.5\" marker-end=\"url(#arr2)\"/>\n  <line x1=\"250\" y1=\"70\" x2=\"280\" y2=\"70\" stroke=\"#22D3EE\" stroke-width=\"1.5\" marker-end=\"url(#arr2)\"/>\n  <defs><marker id=\"arr2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#22D3EE\"/></marker></defs>\n  <text x=\"200\" y=\"160\" fill=\"#67E8F9\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">Same brain. Different personality.</text>\n  <text x=\"200\" y=\"178\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">GPT-3 (2020) was rude and rambling. ChatGPT (2022) was helpful.</text>\n  <text x=\"200\" y=\"192\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">The difference? RLHF.</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "RLHF in 3 stages: pretrain on internet → humans rank outputs → AI learns from rankings. The 'personality' you experience comes from this training, not from underlying intelligence."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Stage 1: Pretrain on the internet",
+                  "text": "Train the base model on huge amounts of internet text. After this, it knows facts, languages, code — but is untrained on what kinds of responses humans actually want. Like a savant with no manners."
+                },
+                {
+                  "title": "Stage 2: Build a 'judge'",
+                  "text": "Hire human raters. Show them pairs of model outputs. Ask: which is better? Train a separate small model — the 'reward model' — to predict human preferences. The judge now 'knows' good vs bad responses."
+                },
+                {
+                  "title": "Stage 3: Train the AI to please the judge",
+                  "text": "Have the base model generate responses. The judge scores them. The base model gets nudged toward higher-scoring outputs. Repeat millions of times. Result: a model that has internalised what good answers look like."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "GPT-3 (2020) was a developer toy. ChatGPT (2022) was a global phenomenon. The model wasn't fundamentally smarter — it was RLHF'd into something usable. Most of the perceived value of ChatGPT over GPT-3 came from this fine-tuning, not from new capability."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Constitutional AI — Anthropic's twist"
+            },
+            {
+              "type": "paragraph",
+              "text": "Anthropic's approach. Instead of using thousands of human raters to score every response, you give the model a written 'constitution' — a list of principles like 'don't help with bioweapons,' 'be honest about uncertainty,' 'avoid being preachy' — and have the model critique and rewrite its own outputs against those principles."
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Standard RLHF",
+                "points": [
+                  "Humans rate thousands of model outputs",
+                  "Slow, expensive, hard to scale",
+                  "Hard to tell what values are being trained",
+                  "Used by OpenAI, most labs"
+                ]
+              },
+              "right": {
+                "label": "Constitutional AI (Anthropic)",
+                "points": [
+                  "Model self-critiques against written principles",
+                  "Faster, cheaper, scales well",
+                  "Principles are public — auditable",
+                  "Pioneered by Anthropic"
+                ]
+              }
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why personalities differ"
+            },
+            {
+              "type": "paragraph",
+              "text": "Every commercial LLM has been alignment-trained — but each lab does it differently. The personality differences between GPT, Claude, Gemini, and Llama come more from their alignment training than from underlying intelligence. The base models are more similar than you'd think. The personalities are designed."
+            },
+            {
+              "type": "list",
+              "items": [
+                "ChatGPT — eager, sometimes over-confident, heavy bullets, occasionally preachy",
+                "Claude — cautious about uncertainty, willing to disagree, less prone to hallucinate, sometimes verbose",
+                "Gemini — very safe, sometimes refuses harmless requests, well-integrated with Google data",
+                "Llama / open-source — varies wildly because anyone can fine-tune them differently"
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "When you read 'GPT-5 is more cautious now' or 'Claude won't help with my prompt anymore,' that's alignment training being adjusted. Labs constantly tune their models — sometimes loosening, sometimes tightening. The model you used 3 months ago may behave differently now even with the same name. Practical implication for Sudhakar: don't build production workflows that depend on EXACT model behaviour. Test regularly, especially after model updates. Anthropic and OpenAI both release new versions every few months — your prompts may need re-tuning."
+            }
+          ],
+          "takeaway": "Raw LLMs are intelligent but unusable. Alignment training (RLHF / Constitutional AI) is what makes them safe and useful — and is responsible for the personality differences between Claude, GPT, Gemini. Base brains are similar. Training shapes what you see."
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Production AI",
+      "description": "Prompting, RAG, agents, MCP. What people actually build with LLMs in 2026 — and how to evaluate AI products as a buyer.",
+      "emoji": "🛠️",
+      "accent": 5,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <g font-family=\"ui-sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <rect x=\"100\" y=\"22\" width=\"200\" height=\"26\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.18\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"40\" fill=\"#F9A8D4\" text-anchor=\"middle\">User Interface</text>\n    <rect x=\"80\" y=\"56\" width=\"240\" height=\"26\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.13\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"74\" fill=\"#F9A8D4\" text-anchor=\"middle\">Agent loop / Prompt orchestration</text>\n    <rect x=\"60\" y=\"90\" width=\"280\" height=\"26\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.10\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"108\" fill=\"#F9A8D4\" text-anchor=\"middle\">LLM (Claude, GPT, Gemini, Llama...)</text>\n    <rect x=\"40\" y=\"124\" width=\"320\" height=\"26\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.07\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <text x=\"200\" y=\"142\" fill=\"#F9A8D4\" text-anchor=\"middle\">Tools, vector DB, your data, the internet</text>\n  </g>\n  <text x=\"200\" y=\"170\" fill=\"#B8B8C8\" font-family=\"ui-sans-serif\" font-size=\"10\" text-anchor=\"middle\">how a real AI product is layered</text>\n</svg>",
+      "lessons": [
+        {
+          "id": "l5-1",
+          "title": "Prompting & Chain of Thought",
+          "subtitle": "How small wording changes produce huge accuracy swings",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "You give Claude the same math problem twice. First prompt: 'What's the answer?' It says 47. Wrong. Second prompt: 'Let's think step by step. What's the answer?' It walks through the calculation, shows working, gets 62. Correct. Same model. Same problem. Different wording. 0% vs 100% accuracy. This is real."
+            },
+            {
+              "type": "paragraph",
+              "text": "Prompting is the art of writing instructions for an LLM. It seems like a soft skill, but small wording changes routinely produce 30+ percentage point swings in benchmark accuracy."
+            },
+            {
+              "type": "stat",
+              "value": "18% → 78%",
+              "label": "Accuracy swing on math with one prompting trick",
+              "detail": "Just adding 'Let's think step by step' — discovered 2022 by Jason Wei at Google. Same model, four words, four times the accuracy."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The five techniques that matter"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Be specific",
+                  "text": "'Write a summary' is weak. 'Summarise this in 3 bullet points, each under 15 words, focused on financial implications' is strong. The model needs to know what 'good' looks like."
+                },
+                {
+                  "title": "Give examples",
+                  "text": "Show 2-3 sample input/output pairs before asking the real question ('few-shot prompting'). Often beats zero-shot by 10-30 percentage points on hard tasks."
+                },
+                {
+                  "title": "Decompose complex tasks",
+                  "text": "Instead of 'analyse and recommend,' break it: 'List pros, then cons, then synthesise.' The model can't think backward through complex tasks well."
+                },
+                {
+                  "title": "Tell the model who it is",
+                  "text": "'You are a senior procurement officer at a Hyderabad refurbished laptop business.' This shifts response style and depth measurably. Just helps the model orient."
+                },
+                {
+                  "title": "Demand structure",
+                  "text": "Ask for JSON, tables, XML — anything more structured than prose. Model sticks to structure better than you'd expect, downstream parsing is easier."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Chain of Thought — the single biggest trick"
+            },
+            {
+              "type": "paragraph",
+              "text": "In 2022, Jason Wei and colleagues at Google discovered that adding 'Let's think step by step' to a prompt made models dramatically better at math, logic, and multi-step reasoning. Called this 'Chain of Thought' (CoT). Single most important prompting technique."
+            },
+            {
+              "type": "paragraph",
+              "text": "The intuition: when an LLM thinks 'out loud,' the intermediate tokens become part of its context. The model can use those intermediate steps as a scratchpad before producing the final answer. More tokens generated = more compute spent per question = better accuracy on hard problems."
+            },
+            {
+              "type": "analogy",
+              "text": "Asking someone a hard math question. Demand instant answer? They guess. Say 'show your working'? They actually compute. LLMs work the same way. The 'show your working' step matters because it forces the model to break the problem into computable pieces.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "OpenAI's o1, DeepSeek's R1, Claude's extended thinking — all bake chain-of-thought into the architecture itself. Model thinks privately for 10-60 seconds before responding. The 'prompt hack' became a feature. (Chapter 6.)"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Anti-patterns"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Long, vague prompts — clarity beats length, edit ruthlessly",
+                "Asking for too many things at once — break into separate calls",
+                "Treating the LLM like a search engine — it generates, doesn't retrieve",
+                "Trusting the first response — for important tasks, generate 3 and pick the best",
+                "Polite filler — 'please,' 'kindly,' 'thank you' don't help and add tokens"
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Prompting is not magic words. It's clear thinking translated into instructions. Same model with a better prompt routinely outperforms a more expensive model with a worse prompt. For most use cases, learning to prompt well is more valuable than learning which model to use. This is a skill that compounds — every week of practice makes you noticeably better. For Srikar specifically: the highest-ROI 5 hours he can spend learning AI is reading Anthropic's prompt engineering docs and trying every technique. More valuable than picking up Python."
+            }
+          ],
+          "takeaway": "Prompting is the lever where small effort produces huge output gains. Be specific. Decompose. Give examples. Demand structure. Use chain-of-thought for hard problems. Same model can be 4× more accurate with a better prompt."
+        },
+        {
+          "id": "l5-2",
+          "title": "RAG — Retrieval-Augmented Generation",
+          "subtitle": "How AI 'knows your documents' — and why most AI products are 90% retrieval",
+          "estimatedMinutes": 8,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "A SaaS company sells you 'AI for your business documents' for ₹50,000/month. You upload 500 PDFs. Ask 'what's our refund policy?' It gives you a precise answer with the exact paragraph quoted. You're impressed. You think: 'This is incredible AI.' Actually, 90% of what's happening has nothing to do with AI's intelligence. It's a much older idea — search — wrapped in an LLM-shaped package. This pattern is called RAG. Once you see it, you'll see it everywhere."
+            },
+            {
+              "type": "paragraph",
+              "text": "RAG — Retrieval-Augmented Generation — is the single most common production AI pattern. It's how ChatGPT custom GPTs, NotebookLM, Claude Projects, Glean, Perplexity, and most internal corporate AI tools actually work."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The pattern in plain English"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Take your documents",
+                  "text": "PDFs, wikis, support tickets, anything text. 100 docs or 100,000."
+                },
+                {
+                  "title": "Split them into chunks",
+                  "text": "~500 tokens each (a few paragraphs). Why? You want to retrieve only the bits relevant to a question, not whole documents."
+                },
+                {
+                  "title": "Convert each chunk to an embedding",
+                  "text": "Use an embedding model (Lesson 4.1) — small AI that turns text into a vector. Store these vectors in a database optimised for similarity search."
+                },
+                {
+                  "title": "When user asks a question",
+                  "text": "Convert question to embedding. Find chunks whose embeddings are closest to the question's embedding. These are most semantically similar."
+                },
+                {
+                  "title": "Stuff those chunks into the LLM's prompt",
+                  "text": "Along with the question. Now the LLM has the relevant context."
+                },
+                {
+                  "title": "LLM 'reads' chunks and answers",
+                  "text": "LLM never had to 'know' your documents in its weights. Just needed to read the right ones at the right moment."
+                }
+              ]
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"20\" fill=\"#F9A8D4\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">RAG: how AI \"knows your docs\"</text>\n  <g font-family=\"ui-sans-serif\" font-size=\"9\" font-weight=\"600\">\n    <rect x=\"20\" y=\"50\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.15\" stroke=\"#F472B6\"/>\n    <text x=\"60\" y=\"68\" fill=\"#F9A8D4\" text-anchor=\"middle\">Your docs</text>\n    <text x=\"60\" y=\"80\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">PDFs, wikis</text>\n    <line x1=\"100\" y1=\"67\" x2=\"125\" y2=\"67\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"125\" y=\"50\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.18\" stroke=\"#F472B6\"/>\n    <text x=\"165\" y=\"68\" fill=\"#F9A8D4\" text-anchor=\"middle\">Chunks</text>\n    <text x=\"165\" y=\"80\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">~500 tokens each</text>\n    <line x1=\"205\" y1=\"67\" x2=\"230\" y2=\"67\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"230\" y=\"50\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.22\" stroke=\"#F472B6\"/>\n    <text x=\"270\" y=\"68\" fill=\"#F9A8D4\" text-anchor=\"middle\">Embeddings</text>\n    <text x=\"270\" y=\"80\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">vectors</text>\n    <line x1=\"310\" y1=\"67\" x2=\"335\" y2=\"67\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"320\" y=\"48\" width=\"60\" height=\"40\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.3\" stroke=\"#F472B6\"/>\n    <text x=\"350\" y=\"65\" fill=\"#F9A8D4\" text-anchor=\"middle\">Vector</text>\n    <text x=\"350\" y=\"78\" fill=\"#F9A8D4\" text-anchor=\"middle\">DB</text>\n  </g>\n  <text x=\"200\" y=\"105\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">— SETUP, done once —</text>\n  <line x1=\"40\" y1=\"115\" x2=\"360\" y2=\"115\" stroke=\"#252839\" stroke-dasharray=\"4 3\"/>\n  <g font-family=\"ui-sans-serif\" font-size=\"9\" font-weight=\"600\">\n    <rect x=\"20\" y=\"135\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.15\" stroke=\"#F472B6\"/>\n    <text x=\"60\" y=\"153\" fill=\"#F9A8D4\" text-anchor=\"middle\">User asks</text>\n    <text x=\"60\" y=\"165\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">\"how do I...?\"</text>\n    <line x1=\"100\" y1=\"152\" x2=\"125\" y2=\"152\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"125\" y=\"135\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.22\" stroke=\"#F472B6\"/>\n    <text x=\"165\" y=\"153\" fill=\"#F9A8D4\" text-anchor=\"middle\">Find similar</text>\n    <text x=\"165\" y=\"165\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">in vector DB</text>\n    <line x1=\"205\" y1=\"152\" x2=\"230\" y2=\"152\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"230\" y=\"135\" width=\"80\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.18\" stroke=\"#F472B6\"/>\n    <text x=\"270\" y=\"153\" fill=\"#F9A8D4\" text-anchor=\"middle\">Stuff into</text>\n    <text x=\"270\" y=\"165\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">LLM prompt</text>\n    <line x1=\"310\" y1=\"152\" x2=\"335\" y2=\"152\" stroke=\"#F472B6\" stroke-width=\"1.5\"/>\n    <rect x=\"335\" y=\"135\" width=\"55\" height=\"35\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.3\" stroke=\"#F472B6\"/>\n    <text x=\"362\" y=\"153\" fill=\"#F9A8D4\" text-anchor=\"middle\">Answer</text>\n    <text x=\"362\" y=\"165\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">grounded</text>\n  </g>\n  <text x=\"200\" y=\"190\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">— EVERY USER QUERY —</text>\n  <text x=\"200\" y=\"205\" fill=\"#F9A8D4\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\" font-weight=\"600\">90% of \"AI for your business\" products are this exact pattern</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "RAG pipeline. Setup once: docs → chunks → embeddings → vector DB. Then every user query: question → similar chunks → stuffed into LLM → grounded answer."
+            },
+            {
+              "type": "analogy",
+              "text": "A librarian with superpowers. Library has 100,000 books. You ask a question. The librarian instantly finds the 5 most relevant pages from across all 100,000 books, reads them to formulate an answer. That's RAG. The librarian is the retrieval system. The reading is the LLM. Both halves needed.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The unexciting truth about AI products"
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Most 'AI for your business' products are 90% retrieval and 10% LLM. Companies sell them as cutting-edge AI. The actual sophistication is usually in chunking strategy, embedding quality, and reranking — not in the LLM itself. When evaluating an AI product, ask: 'Is this RAG, or something more?' Most of the time, the answer is plain RAG."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "How to evaluate AI vendors (a Sudhakar checklist)"
+            },
+            {
+              "type": "paragraph",
+              "text": "If a vendor pitches you 'AI for your business' — for Just Unboxed, Stylewood, JUBMS — ask these questions:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "What's your chunking strategy? (Bad answer: 'we use AI.' Good: 'semantic chunking, ~500 tokens, with overlap.')",
+                "How do you handle tables and images in PDFs? (Bad: silence. Good: 'OCR + table extraction with Camelot/Unstructured.')",
+                "Do you re-rank retrieved chunks? (Bad: blank stare. Good: 'cross-encoder re-ranking with BGE or similar.')",
+                "Can your AI cite back to source paragraphs? (Bad: 'kind of.' Good: 'every answer links to the exact source chunk.')",
+                "What LLM do you use, and can we switch? (Bad: vendor lock. Good: 'pluggable, you choose Claude/GPT/Gemini/local.')"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Sales people will fumble these. Engineering teams will answer cleanly. Use this to filter — 90% of AI vendors will fail before question 3. Pay 1/3 the price to the ones who answer cleanly."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Where RAG breaks"
+            },
+            {
+              "type": "callout",
+              "kind": "warning",
+              "text": "RAG isn't magic. Common failures:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Answer requires synthesis across many chunks (retrieval might miss some)",
+                "Right chunk doesn't contain the literal answer (e.g. arithmetic over a table — chunk shows the table, doing the math is harder)",
+                "User's question is too vague to retrieve well ('what should I do about the issue?')",
+                "Document chunks lose context (a sentence about 'this' with no antecedent in the chunk)",
+                "Documents are images, scanned PDFs, or other non-text formats"
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "If you're building or buying any 'AI for your business' product in 2026, knowing this lets you ask the right questions. Sales people will fumble them — engineering teams will answer cleanly. Use this to filter. 9 out of 10 'AI SaaS' products are basic RAG with a fancy UI. Should cost ~₹15,000/month, not ₹1.5 lakh. Sudhakar specifically: if you ever consider 'AI assistant for JUBMS,' check first if it's just RAG you can build yourself in 2 weeks with Claude API + Postgres pgvector."
+            }
+          ],
+          "takeaway": "RAG = chunk + embed + retrieve + stuff into prompt. It's how 90% of 'AI knows your business' products actually work. Most sophistication is in retrieval, not the LLM. Knowing this helps you evaluate AI products and avoid being oversold."
+        },
+        {
+          "id": "l5-3",
+          "title": "Agents",
+          "subtitle": "LLMs that take actions — the architecture behind Claude Code, Cursor, and Devin",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Sudhakar opens Claude Code. Types: 'Find bugs in the JUBMS vehicle loan amortization feature.' Claude doesn't just suggest a fix — it reads the code files, runs the failing test, looks at error, edits the code, runs the test again, sees it still fails, tries a different fix, runs again, succeeds. 14 decisions, 14 actions, no human in the loop. 4 minutes total. This is an AI agent."
+            },
+            {
+              "type": "paragraph",
+              "text": "An 'agent' in modern AI terminology is an LLM in a loop with access to tools. Model decides what to do, takes an action, observes the result, decides again. This is the architecture behind Claude Code (which Sudhakar uses), Cursor, Devin, Manus, and most automation startups in 2025-26."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"20\" fill=\"#F9A8D4\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">An AI agent: LLM + tools + a loop</text>\n  <g font-family=\"ui-sans-serif\" font-size=\"10\" font-weight=\"600\">\n    <circle cx=\"200\" cy=\"120\" r=\"42\" fill=\"#F472B6\" fill-opacity=\"0.18\" stroke=\"#F472B6\" stroke-width=\"2\"/>\n    <text x=\"200\" y=\"118\" fill=\"#F9A8D4\" text-anchor=\"middle\">LLM</text>\n    <text x=\"200\" y=\"132\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">decides next step</text>\n    <rect x=\"60\" y=\"50\" width=\"80\" height=\"30\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.15\" stroke=\"#F472B6\"/>\n    <text x=\"100\" y=\"68\" fill=\"#F9A8D4\" text-anchor=\"middle\">Goal</text>\n    <line x1=\"140\" y1=\"70\" x2=\"160\" y2=\"100\" stroke=\"#F472B6\" stroke-width=\"1.5\" marker-end=\"url(#arrA)\"/>\n    <rect x=\"60\" y=\"160\" width=\"80\" height=\"30\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.18\" stroke=\"#F472B6\"/>\n    <text x=\"100\" y=\"173\" fill=\"#F9A8D4\" text-anchor=\"middle\">Tools</text>\n    <text x=\"100\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">browse, code, db</text>\n    <line x1=\"140\" y1=\"170\" x2=\"160\" y2=\"140\" stroke=\"#F472B6\" stroke-width=\"1.5\" marker-end=\"url(#arrA)\"/>\n    <line x1=\"240\" y1=\"140\" x2=\"260\" y2=\"170\" stroke=\"#F472B6\" stroke-width=\"1.5\" marker-end=\"url(#arrA)\"/>\n    <rect x=\"260\" y=\"160\" width=\"80\" height=\"30\" rx=\"6\" fill=\"#F472B6\" fill-opacity=\"0.15\" stroke=\"#F472B6\"/>\n    <text x=\"300\" y=\"173\" fill=\"#F9A8D4\" text-anchor=\"middle\">Result</text>\n    <text x=\"300\" y=\"185\" fill=\"#B8B8C8\" text-anchor=\"middle\" font-size=\"8\">read into context</text>\n    <path d=\"M 300 158 Q 320 140 300 120 Q 270 100 240 100\" fill=\"none\" stroke=\"#F472B6\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" marker-end=\"url(#arrA)\"/>\n    <text x=\"345\" y=\"130\" fill=\"#F9A8D4\" font-family=\"ui-sans-serif\" font-size=\"8\" text-anchor=\"middle\">loop</text>\n  </g>\n  <defs><marker id=\"arrA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#F472B6\"/></marker></defs>\n  <text x=\"200\" y=\"210\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">Goal in → AI decides → uses tools → reads result → decides again → done</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "An AI agent: goal goes in. LLM decides what to do, calls a tool, reads result, decides next, until goal is met or it gives up. The 'agent' part is the autonomy — LLM picks the actions."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The core loop"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "User states a goal",
+                  "text": "'Find bugs in this code.' 'Book me a flight to Mumbai under ₹15,000.' 'Analyse this CSV and find the trend.' Goal can be open-ended."
+                },
+                {
+                  "title": "Model thinks",
+                  "text": "LLM decides which tool to use first. Should I read the file? Search the web? Run the code?"
+                },
+                {
+                  "title": "Tool executes",
+                  "text": "Real-world side effect happens — file read, web search runs, API called, code executes."
+                },
+                {
+                  "title": "Result comes back",
+                  "text": "Output of the tool becomes part of the model's context. Now the model knows what happened."
+                },
+                {
+                  "title": "Model decides what's next",
+                  "text": "Goal complete? If yes, finish. If no, pick next tool."
+                },
+                {
+                  "title": "Loop until done",
+                  "text": "Repeat until goal met, time runs out, or model gives up."
+                }
+              ]
+            },
+            {
+              "type": "analogy",
+              "text": "Calculator vs accountant. A calculator does what you press. An accountant figures out what calculations are needed, what to look up, what to verify, and produces a final report. Tools are calculator buttons. The agent is the accountant who knows when to press which button.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Where agents fail (still, in 2026)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Agent capability has improved dramatically — but reliability hasn't kept pace. A 95% reliable agent feels great in demos. In production, 5% failure rate means 1-in-20 tasks fail catastrophically. This is the bottleneck for most agent companies."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Getting stuck — model can't decide between two equally-good tools, oscillates",
+                "Wrong tool choice — picks a less-suitable tool and accepts a poor result",
+                "Infinite loops — keeps trying variations of the same failed approach",
+                "Cost runaway — spending unbounded API calls on tasks that should have terminated",
+                "Unsafe actions — taking destructive actions (deleting files, sending messages, making purchases) when uncertain"
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "95% → 99.5%",
+              "label": "The reliability gap that defines agent commercial viability",
+              "detail": "95% is great for demos. 99.5% is what production needs. Closing this gap is what most agent startups in 2025-26 are actually working on."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "How real agent products handle the reliability problem"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Hard limits — set max number of tool calls, max cost, max time per task",
+                "Logging — record every decision so you can debug failures",
+                "Narrow scope — many small specialised agents beat one big general agent",
+                "Human-in-the-loop — ask for confirmation before high-stakes actions (delete, send, purchase)",
+                "Verification — after agent claims success, run a separate check before declaring done"
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Claude Code (Sudhakar uses it for JUBMS), Cursor, GitHub Copilot Workspace — all agents. Coding is currently the most successful agent domain because: actions are reversible (git), verification is automatic (run tests), goal is concrete (does the test pass?). Most other domains lack these properties — which is why coding agents work in 2026 while general 'do anything' agents still don't."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "If you build with agents: design for failure. Every assumption you make about your agent will be wrong sometimes. Set bounds, log everything, verify before declaring success, never let an agent take unbounded destructive actions. Companies that get agents to work in production are obsessed with these constraints — not the ones with the smartest models. For Sudhakar's businesses: agents make sense for coding (you already use Claude Code) and for narrow well-defined workflows (e.g., 'process this CSV of vendor invoices'). Agents do NOT yet make sense for open-ended customer service or any task where mistakes are expensive and verification is hard."
+            }
+          ],
+          "takeaway": "Agents = LLM + tools + loop. Architecture is simple. Reliability problem is hard. In 2026, most production agents are narrow, supervised, bounded — not autonomous. Coding agents work best (reversible, verifiable). Open-ended 'do anything' agents are still mostly demos."
+        },
+        {
+          "id": "l5-4",
+          "title": "MCP — The Integration Layer",
+          "subtitle": "USB-C for AI tools — and why JUBMS should care",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "Late 2024. Every AI client (Claude desktop, Cursor, Continue, etc.) had a custom way to connect to external tools. Slack integration with Claude was different code from Slack integration with Cursor. Building agents meant rewriting the same plumbing for every client. The ecosystem was a mess of bilateral integrations. November 2024: Anthropic released MCP."
+            },
+            {
+              "type": "paragraph",
+              "text": "MCP — Model Context Protocol — is a standard for how AI clients talk to external tools and data sources. The bet: a single protocol for all AI-tool connections, used by all AI clients."
+            },
+            {
+              "type": "analogy",
+              "text": "Before USB-C, every device had its own cable. iPhones: Lightning. Android: Micro-USB then USB-C. Cameras: different ones. After USB-C: one cable, everything. MCP is doing the same for AI integrations. Build your tool once as an MCP server, every MCP-compatible AI client can use it.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Technically — what MCP is"
+            },
+            {
+              "type": "paragraph",
+              "text": "Just JSON-RPC over stdio or HTTP. (JSON-RPC = a way for one program to call functions in another, using JSON-formatted messages.) Boring, well-understood, easy to implement. The smart part isn't the technology — it's the agreement that everyone uses it."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What's been built since launch"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Hundreds of MCP servers exist for Slack, GitHub, Notion, Figma, Postgres, browsers, file systems, spreadsheets, etc.",
+                "Both individuals and companies publish them — many open-source.",
+                "OpenAI adopted MCP in early 2025, broadening the standard beyond Anthropic.",
+                "Google, Cursor, Continue, Goose, Zed — all support MCP natively in 2026.",
+                "Anthropic itself ships dozens of official MCP servers."
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "100s",
+              "label": "MCP servers published 2024-25",
+              "detail": "From ~5 at launch to hundreds within 12 months. Includes most popular SaaS apps, databases, dev tools. The ecosystem is real."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why it might not survive"
+            },
+            {
+              "type": "callout",
+              "kind": "warning",
+              "text": "Standards efforts often fail because incumbents prefer lock-in. MCP works in 2025-26 because no single AI lab is dominant enough to dictate terms. If one wins decisively (OpenAI captures 80% market share), the incentive to support MCP weakens. The standard's survival depends on continued multi-polar competition."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The Sudhakar / JUBMS angle"
+            },
+            {
+              "type": "callout",
+              "kind": "info",
+              "text": "JUBMS is exactly the kind of system that benefits from MCP. Imagine: instead of building custom integrations to WhatsApp Business API, custom integration to Claude desktop, custom integration to Cursor — you publish JUBMS as ONE MCP server. Then any AI client (Claude, ChatGPT, Cursor) can connect to JUBMS and read/write inventory, customers, sales. One codebase. Every AI client supports it. This is a real practical path. The 'JUBMS-as-MCP-server' idea is worth exploring once core JUBMS features are stable.",
+              "title": "Why this matters for your work"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Without MCP",
+                "points": [
+                  "Build custom Slack integration for Claude",
+                  "Build custom Slack integration for Cursor",
+                  "Build custom Slack integration for ChatGPT",
+                  "Maintain 3 codebases for the same logic",
+                  "New AI client = new codebase"
+                ]
+              },
+              "right": {
+                "label": "With MCP",
+                "points": [
+                  "Build one Slack MCP server",
+                  "All MCP-compatible clients use it",
+                  "Claude, Cursor, ChatGPT — same code",
+                  "One codebase",
+                  "New AI client = automatic support"
+                ]
+              }
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "If you're building any AI integration in 2026, build it as an MCP server. You get distribution to every MCP-compatible client (Claude, ChatGPT, Cursor) for free, instead of writing per-client code. Even if MCP doesn't survive long-term, this is the cheapest hedge for the next 2-3 years. The downside is small (you wrote a clean server). The upside is large (multi-platform distribution automatically). For Sudhakar: when JUBMS reaches the 'this should be available to my AI assistants' point, build the MCP server first. Don't build a Claude-only integration."
+            }
+          ],
+          "takeaway": "MCP is the standardisation layer for AI tools. Build once, every AI client uses it. If it survives, foundational as HTTP. If not, fragmentation continues. Either way, builders should support it — upside is large, cost is small."
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "The Frontier",
+      "description": "Reasoning models, the DeepSeek shock, AI for science, and an honest look at what 2027-2030 might hold.",
+      "emoji": "🚀",
+      "accent": 6,
+      "heroSvg": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <defs><linearGradient id=\"sky\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#818CF8\" stop-opacity=\"0.25\"/><stop offset=\"1\" stop-color=\"#818CF8\" stop-opacity=\"0\"/></linearGradient></defs>\n  <rect x=\"0\" y=\"0\" width=\"400\" height=\"120\" fill=\"url(#sky)\"/>\n  <path d=\"M 0 130 L 80 100 L 140 115 L 200 80 L 260 95 L 320 60 L 400 75 L 400 180 L 0 180 Z\" fill=\"#252839\"/>\n  <path d=\"M 0 145 L 100 120 L 180 130 L 260 110 L 340 90 L 400 100 L 400 180 L 0 180 Z\" fill=\"#1D2030\"/>\n  <circle cx=\"320\" cy=\"55\" r=\"4\" fill=\"#A5B4FC\"/>\n  <circle cx=\"320\" cy=\"55\" r=\"9\" fill=\"none\" stroke=\"#818CF8\" stroke-width=\"1\" opacity=\"0.5\"><animate attributeName=\"r\" values=\"4;14;4\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n  <text x=\"200\" y=\"40\" fill=\"#A5B4FC\" font-family=\"ui-sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">where it's all heading</text>\n  <text x=\"320\" y=\"40\" fill=\"#818CF8\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\" font-weight=\"600\">2030?</text>\n</svg>",
+      "lessons": [
+        {
+          "id": "l6-1",
+          "title": "Reasoning Models",
+          "subtitle": "The shift from fast intuition to slow deliberation",
+          "estimatedMinutes": 6,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "September 12, 2024. OpenAI releases o1. Users notice something different: when you ask it a hard math problem, it doesn't respond instantly. It thinks for 10 seconds. 30 seconds. Sometimes a full minute. Then produces an answer with a hidden reasoning trace. On hard math benchmarks: 13% accuracy with GPT-4o jumps to 83% with o1. Same underlying tech. The model just gets to think first."
+            },
+            {
+              "type": "paragraph",
+              "text": "This is a 'reasoning model.' A fundamentally different mode of using an LLM — and arguably the most important new capability since ChatGPT itself."
+            },
+            {
+              "type": "illustration",
+              "svg": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:100%\">\n  <text x=\"200\" y=\"20\" fill=\"#A5B4FC\" font-family=\"ui-sans-serif\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\">Two ways of thinking</text>\n  <g font-family=\"ui-sans-serif\">\n    <rect x=\"30\" y=\"40\" width=\"160\" height=\"130\" rx=\"10\" fill=\"#818CF8\" fill-opacity=\"0.1\" stroke=\"#818CF8\"/>\n    <text x=\"110\" y=\"62\" fill=\"#A5B4FC\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Standard LLM</text>\n    <text x=\"110\" y=\"78\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">(GPT-4, Claude 3, Gemini)</text>\n    <text x=\"110\" y=\"105\" fill=\"#A5B4FC\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">Fast</text>\n    <text x=\"110\" y=\"120\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">&lt;1 second response</text>\n    <text x=\"110\" y=\"135\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">Cheap per query</text>\n    <text x=\"110\" y=\"150\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">Like instinct</text>\n    <text x=\"110\" y=\"163\" fill=\"#6E6E82\" font-size=\"8\" text-anchor=\"middle\">good for chat</text>\n    <rect x=\"210\" y=\"40\" width=\"160\" height=\"130\" rx=\"10\" fill=\"#818CF8\" fill-opacity=\"0.18\" stroke=\"#818CF8\" stroke-width=\"2\"/>\n    <text x=\"290\" y=\"62\" fill=\"#A5B4FC\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Reasoning Model</text>\n    <text x=\"290\" y=\"78\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">(o1, R1, Claude thinking)</text>\n    <text x=\"290\" y=\"105\" fill=\"#A5B4FC\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">Slow</text>\n    <text x=\"290\" y=\"120\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">10-60+ second response</text>\n    <text x=\"290\" y=\"135\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">5-20× more expensive</text>\n    <text x=\"290\" y=\"150\" fill=\"#B8B8C8\" font-size=\"9\" text-anchor=\"middle\">Like deliberation</text>\n    <text x=\"290\" y=\"163\" fill=\"#6E6E82\" font-size=\"8\" text-anchor=\"middle\">good for hard problems</text>\n  </g>\n  <text x=\"200\" y=\"190\" fill=\"#6E6E82\" font-family=\"ui-sans-serif\" font-size=\"9\" text-anchor=\"middle\">System 1 vs System 2 — borrowed from Daniel Kahneman</text>\n</svg>",
+              "aspect": "wide",
+              "caption": "Standard LLMs respond fast and cheap — like human intuition. Reasoning models think for 10-60+ seconds before responding — like deliberate problem-solving."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "How reasoning models differ"
+            },
+            {
+              "type": "paragraph",
+              "text": "Standard LLMs (GPT-4, Claude 3, Gemini) generate answers token-by-token in real time. You type a question, they start typing the response. Latency: under a second. Reasoning models (o1, o3, Claude with extended thinking, DeepSeek R1) first generate a long internal monologue — a 'reasoning trace' — and only then produce the final answer."
+            },
+            {
+              "type": "paragraph",
+              "text": "The internal trace is hidden from you (with OpenAI) or shown collapsed (with Claude). It might be 50 paragraphs long, working through the problem multiple ways, catching its own errors, trying alternative approaches, before finally settling."
+            },
+            {
+              "type": "analogy",
+              "text": "Difference between answering a quiz question and solving a math olympiad problem. For 'what's 7 × 8?' you don't stop and think — your brain has it cached. For 'prove this theorem,' you write things down, try approaches, backtrack. Daniel Kahneman called these System 1 (fast intuition) and System 2 (slow deliberation). Standard LLMs are System 1. Reasoning models are System 2.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Standard LLM",
+                "points": [
+                  "Responds in <1 second",
+                  "Cheap per query (a few cents)",
+                  "Good for chat, summarisation, generation",
+                  "Mediocre at hard math/logic puzzles",
+                  "Best for high-volume use cases"
+                ]
+              },
+              "right": {
+                "label": "Reasoning model",
+                "points": [
+                  "Responds in 10-60+ seconds",
+                  "5-20× more expensive per query",
+                  "Specialised for hard problems",
+                  "Strong at math, code debugging, multi-step proofs",
+                  "Best for low-volume, high-stakes tasks"
+                ]
+              }
+            },
+            {
+              "type": "stat",
+              "value": "13% → 83%",
+              "label": "GPT-4o → o1 accuracy on AIME math olympiad",
+              "detail": "Same underlying technology. Difference: o1 thinks before answering. Test-time compute is the new scaling axis."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Test-time compute — the new scaling axis"
+            },
+            {
+              "type": "paragraph",
+              "text": "Until 2024, AI improvement came almost entirely from training-time compute — bigger models, more data, longer training. Reasoning models exploit a new axis: test-time compute. You let the model think longer at inference time. More thinking = better answers."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "Most labs now offer both modes. OpenAI sells GPT-4o (fast) alongside o3 (reasoning). Anthropic sells Claude with optional 'extended thinking.' Google sells Gemini with optional 'deep thinking.' Choosing the right mode is a per-task decision: chat → fast, complex problem → reasoning."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "For builders: ask of every task, does this need fast or thoughtful? Customer support summary → fast. Legal contract analysis → thoughtful. Routing user questions → fast. Debugging complex code → thoughtful. Mixing modes intelligently can save 10× on cost while keeping quality. For Sudhakar's JUBMS: a 'summarise customer note' feature should use fast Claude (cheap, low-latency). A 'review this Stylewood contract for risks' feature should use reasoning Claude (thoughtful, worth the wait). Same product, different modes."
+            }
+          ],
+          "takeaway": "Reasoning models trade latency and cost for accuracy on hard problems. Not a replacement for standard LLMs — a complement, like System 2 thinking complements System 1 intuition. Use the right one for the right job."
+        },
+        {
+          "id": "l6-2",
+          "title": "DeepSeek and the Compute Question",
+          "subtitle": "When a $5M model rattled a $5 trillion industry",
+          "estimatedMinutes": 8,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "January 20, 2025. A Chinese AI lab called DeepSeek releases R1. Open-weights — anyone can download. Free to use commercially. Performance: comparable to OpenAI's o1, the most expensive reasoning model on the market. Training cost reported: $5-6 million. OpenAI's comparable spend on o1: many billions. By January 27, Nvidia's stock loses $600 billion in market cap in a single day. The narrative that compute moats were unbreakable just broke."
+            },
+            {
+              "type": "paragraph",
+              "text": "DeepSeek's R1 is the most important AI release of 2025 — and probably the decade — for one reason. It showed that algorithmic ingenuity could substitute for raw compute, by orders of magnitude."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The week that broke a narrative"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "Jan 20",
+                  "event": "DeepSeek R1 released. MIT-licensed. Anyone can download.",
+                  "tag": "release"
+                },
+                {
+                  "year": "Jan 25",
+                  "event": "Tech Twitter notices. Performance benchmarks confirmed independently.",
+                  "tag": "discovery"
+                },
+                {
+                  "year": "Jan 27",
+                  "event": "Nvidia stock falls 17% in ONE day. $600B in market cap evaporates. Largest single-day loss in stock market history.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "Jan 28-30",
+                  "event": "Meta, OpenAI, Anthropic comment publicly. 'Compute moats are unbreakable' narrative collapses.",
+                  "tag": "debate"
+                },
+                {
+                  "year": "Feb 2025",
+                  "event": "Almost every major lab incorporates DeepSeek's published techniques into next training runs.",
+                  "tag": "adoption"
+                },
+                {
+                  "year": "Mid 2025",
+                  "event": "GPT-4 equivalent capability available at <10% of GPT-4's 2023 price. Costs across industry collapse.",
+                  "tag": "deflation"
+                }
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "$600B",
+              "label": "Nvidia market cap loss in one day (Jan 27, 2025)",
+              "detail": "Largest single-day market cap loss in history. Investors had bet on the assumption that frontier AI requires Nvidia GPUs at massive scale. DeepSeek questioned the assumption."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What DeepSeek actually did"
+            },
+            {
+              "type": "paragraph",
+              "text": "They didn't have more compute. They had ~10,000 H100 GPUs (acquired before US export controls tightened) — peanuts compared to OpenAI's estimated 500,000+. What they had was algorithmic ingenuity:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Mixture-of-Experts (MoE) routing",
+                  "text": "Instead of all 671 billion parameters being active for every query, only ~37 billion activate at a time — chosen dynamically based on the input. 18× compute savings, similar quality."
+                },
+                {
+                  "title": "FP8 training",
+                  "text": "Use 8-bit floating-point math instead of 16-bit during training. Half the memory, double the throughput, with careful tricks to preserve numerical stability."
+                },
+                {
+                  "title": "Multi-token prediction",
+                  "text": "Predict 2-3 tokens at once during training instead of 1. Better learning signal per training step."
+                },
+                {
+                  "title": "Reinforcement learning innovations",
+                  "text": "Novel approaches to training the reasoning trace itself, including a phase where the model self-improves through pure RL with no human ratings."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "DeepSeek published all their methods in detailed papers. They didn't hide the techniques. Within months, every major lab had absorbed DeepSeek's tricks. Result: across the industry, costs of state-of-the-art capability dropped 90%+ in 2025. AI got dramatically cheaper to run."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What it means for the future"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "The bullish read",
+                "points": [
+                  "Algorithmic progress + compute compound much faster than either alone",
+                  "Capability per dollar will keep dropping rapidly",
+                  "More players can compete at the frontier",
+                  "AI becomes more democratised",
+                  "Smaller countries/labs can build sovereign AI"
+                ]
+              },
+              "right": {
+                "label": "The bearish read for OpenAI",
+                "points": [
+                  "If $5M can match $5B today, the moat is thinner than valued",
+                  "OpenAI's $300B+ valuation may not be defensible",
+                  "Compute leaders (Microsoft, Meta, Google) over-invested",
+                  "Industry is in price-collapse spiral",
+                  "Profit may stay elusive even as AI gets adopted"
+                ]
+              }
+            },
+            {
+              "type": "stat",
+              "value": "90%+",
+              "label": "Cost drop for frontier-equivalent AI capability in 2025",
+              "detail": "GPT-4 equivalent capability dropped from ~$0.06/1K tokens (2023) to under $0.003/1K tokens (mid-2025). The collapse continues."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Direct implications for India"
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "DeepSeek showed that a small focused team can match global frontiers without global frontier compute. Direct implications for: Indian AI startups (Sarvam, Krutrim, BharatGen), the IndiaAI Mission (₹10,000 crore), any sovereign-AI initiative. Barrier to entry just dropped — significantly. Indian labs are no longer competing against OpenAI's $80B compute budget; they're competing against OpenAI's algorithms, which can be matched. This changes the math for Indian AI strategy fundamentally. For Sudhakar's businesses: open-weight models running on Indian cloud (Krutrim's AI cloud, Yotta, AWS Hyderabad region) are now genuinely competitive with closed APIs. For Hindi/Telugu use cases especially — Sarvam-1 and Krutrim's models are built specifically for Indian languages and cost a fraction of OpenAI/Anthropic for those languages."
+            }
+          ],
+          "takeaway": "DeepSeek's $5M shock proved compute moats are erodable. Algorithmic progress compounds and gets shared. The race is shorter and more crowded than people thought. For India: most important development since 2012."
+        },
+        {
+          "id": "l6-3",
+          "title": "AlphaFold and Scientific AI",
+          "subtitle": "The quiet revolution while ChatGPT got the headlines",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "While the world watched ChatGPT, a different AI revolution was happening in biology. In 2020, DeepMind's AlphaFold solved a 50-year-old problem — predicting the 3D shape of proteins from their amino acid sequences. The implications for medicine and biotech are still unfolding. October 2024: the founders won the Nobel Prize in Chemistry. The first Nobel given for AI work."
+            },
+            {
+              "type": "paragraph",
+              "text": "Generative AI gets attention because chatbots are visible. But scientific AI — narrow systems that solve hard, specific problems — may be the more economically transformative branch. The drug your child takes in 2035 is more likely to have been designed with AI than written with AI."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Why protein folding mattered"
+            },
+            {
+              "type": "paragraph",
+              "text": "Proteins are sequences of amino acids that fold into 3D shapes. The shape determines what the protein does — antibody, digestive enzyme, hormone receptor, structural support. Predicting shape from sequence had stumped biology for half a century."
+            },
+            {
+              "type": "paragraph",
+              "text": "Before AlphaFold, finding a protein's shape required either expensive X-ray crystallography (months per protein, $$$) or unreliable computational methods (mostly wrong). World's catalogue of known protein structures grew slowly — about 10,000 new ones per year — because each was hard-won."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What AlphaFold did"
+            },
+            {
+              "type": "paragraph",
+              "text": "DeepMind trained a neural network on the Protein Data Bank — existing structures from crystallography. AlphaFold 2 (2020) entered CASP14, biology's flagship structure-prediction competition, and beat every other method by an enormous margin. Median accuracy: 1 Ångström (essentially experimental quality). Other entries averaged 3-4 Ångströms."
+            },
+            {
+              "type": "stat",
+              "value": "200,000,000+",
+              "label": "Protein structures predicted by AlphaFold and released free",
+              "detail": "Essentially every known protein from every known organism. Database downloaded thousands of times daily by biologists worldwide. A gift to humanity."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "DeepMind partnered with EMBL-EBI to release structures for 200M+ proteins — for free. The database (alphafold.ebi.ac.uk) is one of the most consequential gifts to science in modern history. Biologists who would have spent years on one protein structure now download a thousand in minutes."
+            },
+            {
+              "type": "analogy",
+              "text": "Imagine a 50-year-old map-making problem. People had carefully surveyed 10,000 cities by hand, taking decades. AlphaFold is the equivalent of training a satellite that maps every city on Earth in a week. The data wasn't just more — it was complete. Every known protein, mapped, free, forever.",
+              "title": "Think of it like"
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Beyond AlphaFold"
+            },
+            {
+              "type": "list",
+              "items": [
+                "AlphaFold 3 (2024) — predicts not just structures, but how proteins interact with DNA, drugs, and other molecules. Drug discovery's holy grail.",
+                "AlphaProteo (2024) — designs new proteins for specific functions, on demand. 'Design me a protein that binds to this cancer marker.'",
+                "AlphaProof (2024) — solves International Mathematical Olympiad problems at silver-medal level.",
+                "GNoME (2023) — discovered 2.2 million new crystalline materials, expanding humanity's catalogue tenfold. Many will become better batteries, solar cells, semiconductors.",
+                "ESM (Meta) — protein language models that learn evolutionary patterns. Open-source. Used by hundreds of biotech startups.",
+                "Drug discovery startups (Insilico Medicine, Recursion) using these tools to compress 5-year drug timelines into months."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "The Nobel"
+            },
+            {
+              "type": "quote",
+              "text": "...for cracking the code of biology's structures.",
+              "attribution": "Nobel Committee citation, October 2024"
+            },
+            {
+              "type": "paragraph",
+              "text": "October 2024: Demis Hassabis (DeepMind CEO) and John Jumper (AlphaFold lead) won the Nobel Prize in Chemistry. Shared with David Baker for protein design. First Nobel for AI work. Hassabis is a former chess prodigy, video game designer, and neuroscientist."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "Generative AI gets attention because chatbots are visible. But scientific AI — narrow, structured AI solving real problems — may be the more economically transformative branch. AI for drug discovery, materials science, climate modelling, fundamental physics — quietly consuming tens of billions in investment and producing world-changing results. The drug your child takes in 2035 is more likely to have been designed with AI than written with AI. The next solar cell, the next battery, the next antibiotic — all AI-touched. Don't underestimate the quiet revolution while everyone watches the chatbots. For India specifically — this is where Indian biotech, pharma (Dr. Reddy's, Cipla), and IIT/IISc labs can genuinely compete. Doesn't require frontier-scale compute. Requires good scientific problems and competent ML teams. India has both."
+            }
+          ],
+          "takeaway": "While ChatGPT made AI famous, AlphaFold made AI useful — for science. Narrow, structured AI solving real problems may be the more lasting economic story. Don't underestimate the quiet revolution."
+        },
+        {
+          "id": "l6-4",
+          "title": "What's Next?",
+          "subtitle": "Honest speculation about 2026-2030 — including what we don't know",
+          "estimatedMinutes": 7,
+          "body": [
+            {
+              "type": "scenario",
+              "text": "It's 2026. AI is the most-discussed technology in human history. Every CEO has an AI strategy. Every government has an AI policy. And yet: the field has surprised even insiders three times in the last decade — AlexNet (2012), GPT-3 (2020), ChatGPT (2022). Anyone telling you they know what 2030 looks like is selling something."
+            },
+            {
+              "type": "paragraph",
+              "text": "Predicting AI is humbling. The track record is bad. Marvin Minsky (1970): 'human-level AI in 3-8 years.' Wrong by 60+ years and counting. Here's an honest take, with uncertainty marked."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Three insider-shocks in the last decade"
+            },
+            {
+              "type": "timeline",
+              "events": [
+                {
+                  "year": "2012",
+                  "event": "AlexNet. Deep learning works. Most senior researchers thought it was a dead end.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "2020",
+                  "event": "GPT-3. Scale alone produces emergent capabilities. Most researchers thought 'just bigger' wouldn't help.",
+                  "tag": "shock"
+                },
+                {
+                  "year": "2022",
+                  "event": "ChatGPT. Consumer adoption explodes. OpenAI itself didn't expect 100M users.",
+                  "tag": "shock"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Each was 'predicted' by almost nobody. The field's most confident claims for 2030 should be read against this track record."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Open questions worth tracking"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Does scaling continue, or plateau? Some labs report diminishing returns from making models bigger. Others insist scaling is intact. We don't know.",
+                "Do we hit a wall on training data? Some researchers think we already have, for English text. Synthetic data fills some gaps but causes others.",
+                "Does compute keep mattering as much, or does DeepSeek-style efficiency win? The Bitter Lesson and the DeepSeek shock are in tension.",
+                "Do reasoning models continue to improve, or saturate? Test-time compute scaling is new — limits aren't known.",
+                "Does multi-modality (vision, audio, video, action) unlock new capabilities or just polish existing ones?",
+                "Does AI for science (drugs, materials, code) generate more economic value than AI for chat?",
+                "Does AGI arrive in 2027 (some labs' aggressive forecast), 2035 (median), or never (some skeptics)? No one actually knows."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "What's likelier than people think"
+            },
+            {
+              "type": "comparison",
+              "left": {
+                "label": "Likely (by 2027-28)",
+                "points": [
+                  "Cost collapse continues. Today's frontier capability at 5-10% of price.",
+                  "Open-weight models from China and India become competitive in many domains.",
+                  "Most AI deployment is unspectacular — customer service, coding, document summary.",
+                  "Regulatory action accelerates as failures (mostly mundane) accumulate.",
+                  "AI for science compounds. Drug discovery timelines halve again."
+                ]
+              },
+              "right": {
+                "label": "Less likely than hyped",
+                "points": [
+                  "Imminent AGI. The strongest claims come from those with the most to gain.",
+                  "AI as complete economic replacement. Even in coding, AI assists more than it replaces.",
+                  "Single-lab dominance. Multi-polar competition seems robust.",
+                  "Easy alignment. The hard problems are still hard.",
+                  "Robotics breakthroughs. Hardware-software gap remains huge."
+                ]
+              }
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "How to stay current — without going insane"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Follow primary sources",
+                  "text": "Lab blogs (anthropic.com, openai.com/blog, deepmind.google/research). Skip the AI-influencer summaries — they hype everything."
+                },
+                {
+                  "title": "Read the actual papers",
+                  "text": "Most are on arXiv (cs.CL, cs.LG). Modern papers are surprisingly readable. Skim the abstract, intro, conclusion."
+                },
+                {
+                  "title": "Look at benchmarks directly",
+                  "text": "Numbers tell a clearer story than press releases. SWE-bench, HumanEval, MMLU, GPQA. The progression is the news."
+                },
+                {
+                  "title": "Pick 3-5 skeptical analysts",
+                  "text": "AI Twitter is dominated by hype. Counter-balance with analysts who admit when they're wrong."
+                },
+                {
+                  "title": "Build something",
+                  "text": "The fastest way to develop calibrated intuitions about what AI can and can't do is to actually build with it. Even small projects."
+                }
+              ]
+            },
+            {
+              "type": "quote",
+              "text": "AI in 2026 is the most powerful technology built in human history. It is also nowhere close to finished. You are reading this in the early innings — closer to GPT-1 than to whatever comes after the dust settles. Build mental models that update."
+            },
+            {
+              "type": "callout",
+              "kind": "whyToday",
+              "text": "The right posture for AI in 2026 isn't certainty either way. It's curious watchfulness. Don't bet your career on AGI by 2030. Don't bet against AI being transformative either. Build optionality. Stay capable of switching strategies as the technology develops. Investors and founders who win the next 5 years will be the ones whose mental models update fastest when reality contradicts predictions — yours, theirs, or anyone else's. For Srikar specifically: don't try to time the AI market. Build skills that compound regardless of which AI scenario plays out — clear thinking, communication, taste, judgement. AI raises the floor for what every individual can do. The ceiling is what you bring to it."
+            },
+            {
+              "type": "callout",
+              "kind": "fact",
+              "text": "If you've read all 6 chapters of this curriculum, you now know more about AI than 95% of the people writing AI policy and shaping AI strategy at companies. You know where AI sits, how it learned to learn, why transformers work, how LLMs hallucinate, how production AI is built, and where the frontier is. Use it well."
+            }
+          ],
+          "takeaway": "The honest answer to 'what's next' is: we don't know. Build models that update. The field has surprised insiders three times in 10 years. The right posture for AI in 2026 isn't hype or skepticism — it's curious watchfulness."
+        }
+      ]
+    }
+  ]
+}

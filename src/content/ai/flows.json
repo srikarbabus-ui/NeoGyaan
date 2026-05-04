@@ -1,0 +1,150 @@
+[
+  {
+    "id": "flow-whatsapp-telegram",
+    "title": "WhatsApp + Telegram automation",
+    "description": "When a customer sends a message in WhatsApp, push the same content to a Telegram team channel. A common 'no-code' automation pattern.",
+    "nodes": [
+      { "id": "trigger", "label": "Customer WhatsApp message", "sub": "WhatsApp Cloud API webhook", "kind": "trigger", "x": 0,   "y": 100 },
+      { "id": "router", "label": "Automation platform",        "sub": "Make / n8n / Zapier",         "kind": "action",  "x": 280, "y": 100 },
+      { "id": "filter", "label": "Filter & format",             "sub": "Skip ack messages, extract text", "kind": "data",   "x": 560, "y": 100 },
+      { "id": "tg",     "label": "Telegram bot send",           "sub": "POST sendMessage",             "kind": "action",  "x": 840, "y": 100 },
+      { "id": "team",   "label": "Team Telegram channel",       "sub": "Engineers see it instantly",   "kind": "output",  "x": 1120, "y": 100 }
+    ],
+    "edges": [
+      { "id": "e1", "source": "trigger", "target": "router", "label": "JSON payload" },
+      { "id": "e2", "source": "router",  "target": "filter" },
+      { "id": "e3", "source": "filter",  "target": "tg" },
+      { "id": "e4", "source": "tg",      "target": "team" }
+    ],
+    "steps": [
+      { "highlight": ["trigger"],  "text": "Customer sends 'Hi, I need help with my order' on your business WhatsApp number. Meta's Cloud API fires a webhook to your automation platform." },
+      { "highlight": ["router"],   "text": "Make/n8n/Zapier receives the webhook. It parses the JSON — extracts sender, message text, timestamp." },
+      { "highlight": ["filter"],   "text": "A filter step removes auto-replies, deduplicates, formats the message. (Optional: only forward if message contains 'urgent' or 'order'.)" },
+      { "highlight": ["tg"],       "text": "Calls Telegram Bot API: POST /bot<token>/sendMessage with chat_id and the formatted text." },
+      { "highlight": ["team"],     "text": "Your team's Telegram channel receives a notification. Engineers can respond, route, or escalate without ever opening WhatsApp." }
+    ]
+  },
+  {
+    "id": "flow-rag",
+    "title": "RAG: Retrieval-Augmented Generation",
+    "description": "How 'AI that knows your documents' actually works under the hood. Powers ChatGPT custom GPTs, NotebookLM, Claude Projects, Perplexity.",
+    "nodes": [
+      { "id": "docs",   "label": "Your documents",          "sub": "PDFs, web pages, notes",       "kind": "data",   "x": 0,    "y": 0 },
+      { "id": "chunk",  "label": "Chunk into pieces",       "sub": "~500 tokens each",             "kind": "action", "x": 280,  "y": 0 },
+      { "id": "embed",  "label": "Embedding model",         "sub": "Text → vector (e.g. 1536-dim)", "kind": "ai",     "x": 560,  "y": 0 },
+      { "id": "vdb",    "label": "Vector database",         "sub": "Pinecone, Weaviate, pgvector",  "kind": "data",   "x": 840,  "y": 0 },
+
+      { "id": "user",   "label": "User question",           "sub": "What does the user want?",     "kind": "user",   "x": 0,    "y": 220 },
+      { "id": "qembed", "label": "Embed the question",      "sub": "Same embedding model",         "kind": "ai",     "x": 280,  "y": 220 },
+      { "id": "search", "label": "Vector similarity search", "sub": "Top-K most relevant chunks",   "kind": "action", "x": 560,  "y": 220 },
+      { "id": "stuff",  "label": "Stuff chunks into prompt", "sub": "Context + question",          "kind": "action", "x": 840,  "y": 220 },
+      { "id": "llm",    "label": "LLM generates answer",     "sub": "Claude / GPT / Gemini",        "kind": "ai",     "x": 1120, "y": 220 },
+      { "id": "answer", "label": "Answer with citations",   "sub": "User sees response",          "kind": "output", "x": 1400, "y": 220 }
+    ],
+    "edges": [
+      { "id": "e1", "source": "docs",   "target": "chunk" },
+      { "id": "e2", "source": "chunk",  "target": "embed" },
+      { "id": "e3", "source": "embed",  "target": "vdb" },
+      { "id": "e4", "source": "user",   "target": "qembed" },
+      { "id": "e5", "source": "qembed", "target": "search" },
+      { "id": "e6", "source": "vdb",    "target": "search", "label": "lookup", "dashed": true },
+      { "id": "e7", "source": "search", "target": "stuff" },
+      { "id": "e8", "source": "stuff",  "target": "llm" },
+      { "id": "e9", "source": "llm",    "target": "answer" }
+    ],
+    "steps": [
+      { "highlight": ["docs", "chunk", "embed", "vdb"], "text": "INDEXING (one-time, offline): Your documents get split into chunks. Each chunk is converted into a vector — a list of numbers representing meaning. Stored in a vector database." },
+      { "highlight": ["user", "qembed"],                "text": "USER ASKS: The question is also embedded into a vector — using the SAME embedding model (this matters)." },
+      { "highlight": ["search", "vdb"],                 "text": "SEARCH: The vector DB finds the K most similar chunks (cosine similarity). 'Most similar' = 'probably most relevant.'" },
+      { "highlight": ["stuff", "llm"],                  "text": "PROMPT: Those chunks get pasted into the LLM's prompt along with the question. The LLM 'reads' them in context." },
+      { "highlight": ["answer"],                        "text": "OUTPUT: The LLM answers from the chunks, often with citations. No fine-tuning was needed — just retrieval + good prompting." }
+    ]
+  },
+  {
+    "id": "flow-agent-loop",
+    "title": "How AI agents work",
+    "description": "The core architecture behind Claude Code, Cursor, Devin, and most production agent systems. It's surprisingly simple.",
+    "nodes": [
+      { "id": "user",   "label": "User goal",         "sub": "Build a website / fix a bug",   "kind": "user",   "x": 0,    "y": 100 },
+      { "id": "llm",    "label": "LLM 'thinks'",      "sub": "Plans the next step",            "kind": "ai",     "x": 280,  "y": 100 },
+      { "id": "decide", "label": "Choose tool",        "sub": "read_file / run_code / search", "kind": "action", "x": 560,  "y": 100 },
+      { "id": "tool",   "label": "Execute tool",       "sub": "Real-world side effect",        "kind": "action", "x": 840,  "y": 100 },
+      { "id": "obs",    "label": "Observe result",     "sub": "Feed back into context",         "kind": "data",   "x": 1120, "y": 100 },
+      { "id": "done",   "label": "Goal reached?",      "sub": "Stop or loop",                   "kind": "ai",     "x": 1400, "y": 100 },
+      { "id": "out",    "label": "Final answer",       "sub": "Deliver to user",                "kind": "output", "x": 1400, "y": 280 }
+    ],
+    "edges": [
+      { "id": "e1", "source": "user",   "target": "llm" },
+      { "id": "e2", "source": "llm",    "target": "decide" },
+      { "id": "e3", "source": "decide", "target": "tool" },
+      { "id": "e4", "source": "tool",   "target": "obs" },
+      { "id": "e5", "source": "obs",    "target": "done" },
+      { "id": "e6", "source": "done",   "target": "llm",  "label": "loop", "dashed": true },
+      { "id": "e7", "source": "done",   "target": "out",  "label": "yes" }
+    ],
+    "steps": [
+      { "highlight": ["user", "llm"],         "text": "User states a goal in natural language. The LLM reads it, plans the first step." },
+      { "highlight": ["decide"],              "text": "LLM picks a tool from its toolbox: read_file, write_file, run_command, search_web, etc. The choice is in the model's output." },
+      { "highlight": ["tool", "obs"],         "text": "Tool runs in the real world (file system, API, browser). Result is captured and added to the LLM's context as 'what just happened.'" },
+      { "highlight": ["done"],                "text": "LLM looks at the observation. Goal complete? Stop. Otherwise: pick the next tool. This is the LOOP." },
+      { "highlight": ["out"],                 "text": "When the goal is reached, the agent emits a final response. Most failure modes — getting stuck, infinite loops, wrong tool — happen in the LOOP, not the start or end." }
+    ]
+  },
+  {
+    "id": "flow-voice-agent",
+    "title": "Voice AI agent",
+    "description": "How real-time voice agents like ChatGPT Advanced Voice work. 4 models in a pipeline, optimised for sub-second latency.",
+    "nodes": [
+      { "id": "mic",   "label": "Microphone",        "sub": "Audio stream",              "kind": "user",   "x": 0,    "y": 100 },
+      { "id": "vad",   "label": "Voice activity",     "sub": "Detect speaking / silence", "kind": "ai",     "x": 240,  "y": 100 },
+      { "id": "stt",   "label": "STT (Whisper)",      "sub": "Audio → text",              "kind": "ai",     "x": 480,  "y": 100 },
+      { "id": "llm",   "label": "LLM",                "sub": "Generate reply text",       "kind": "ai",     "x": 720,  "y": 100 },
+      { "id": "tts",   "label": "TTS",                "sub": "Text → audio",              "kind": "ai",     "x": 960,  "y": 100 },
+      { "id": "spk",   "label": "Speaker",            "sub": "User hears reply",          "kind": "output", "x": 1200, "y": 100 }
+    ],
+    "edges": [
+      { "id": "e1", "source": "mic",  "target": "vad" },
+      { "id": "e2", "source": "vad",  "target": "stt" },
+      { "id": "e3", "source": "stt",  "target": "llm" },
+      { "id": "e4", "source": "llm",  "target": "tts" },
+      { "id": "e5", "source": "tts",  "target": "spk" }
+    ],
+    "steps": [
+      { "highlight": ["mic", "vad"],   "text": "Microphone captures audio continuously. Voice Activity Detection (VAD) figures out when the user is actually speaking vs background noise. Bad VAD = robot talks over you." },
+      { "highlight": ["stt"],          "text": "Speech-to-Text (e.g. Whisper) transcribes the audio chunks to text. The faster this runs, the more natural the conversation feels." },
+      { "highlight": ["llm"],          "text": "LLM generates the reply text. To keep latency low, the next stage starts BEFORE the full reply is generated (streaming)." },
+      { "highlight": ["tts"],          "text": "Text-to-Speech turns the reply into audio. Modern TTS (ElevenLabs, OpenAI TTS) sound near-human." },
+      { "highlight": ["spk"],          "text": "Audio plays through the speaker. End-to-end latency target: <500ms. Anything more, and humans feel the lag." }
+    ]
+  },
+  {
+    "id": "flow-mcp",
+    "title": "MCP (Model Context Protocol)",
+    "description": "How Anthropic's MCP standardises connections between AI models and external tools. The 'USB-C' of AI integrations.",
+    "nodes": [
+      { "id": "claude",  "label": "Claude (or any client)", "sub": "Cursor, Continue, Goose", "kind": "ai",     "x": 0,    "y": 100 },
+      { "id": "client",  "label": "MCP Client",             "sub": "Built into the AI app",   "kind": "action", "x": 280,  "y": 100 },
+      { "id": "server1", "label": "MCP Server: Slack",      "sub": "Speaks MCP protocol",     "kind": "action", "x": 560,  "y": 0 },
+      { "id": "server2", "label": "MCP Server: GitHub",     "sub": "Speaks MCP protocol",     "kind": "action", "x": 560,  "y": 100 },
+      { "id": "server3", "label": "MCP Server: Postgres",   "sub": "Speaks MCP protocol",     "kind": "action", "x": 560,  "y": 200 },
+      { "id": "slack",   "label": "Slack API",              "sub": "Read messages, post",     "kind": "data",   "x": 840,  "y": 0 },
+      { "id": "gh",      "label": "GitHub API",             "sub": "PRs, issues, code",       "kind": "data",   "x": 840,  "y": 100 },
+      { "id": "pg",      "label": "Postgres database",      "sub": "Run SQL queries",         "kind": "data",   "x": 840,  "y": 200 }
+    ],
+    "edges": [
+      { "id": "e1", "source": "claude",  "target": "client" },
+      { "id": "e2", "source": "client",  "target": "server1", "label": "MCP" },
+      { "id": "e3", "source": "client",  "target": "server2", "label": "MCP" },
+      { "id": "e4", "source": "client",  "target": "server3", "label": "MCP" },
+      { "id": "e5", "source": "server1", "target": "slack" },
+      { "id": "e6", "source": "server2", "target": "gh" },
+      { "id": "e7", "source": "server3", "target": "pg" }
+    ],
+    "steps": [
+      { "highlight": ["claude", "client"],                          "text": "Any AI client (Claude desktop, Cursor, Continue, etc.) embeds an MCP client library. This client speaks the MCP protocol — JSON-RPC over stdio or HTTP." },
+      { "highlight": ["server1", "server2", "server3"],             "text": "MCP servers are little programs that expose tools and resources. Each speaks the same MCP protocol but wraps a specific service." },
+      { "highlight": ["slack", "gh", "pg"],                         "text": "Behind each MCP server is the actual API or system. The server translates MCP calls ('list_channels') into the service's native API ('GET /conversations.list')." },
+      { "highlight": ["client", "server1", "server2", "server3"],   "text": "Result: any MCP-compatible client works with any MCP server. Replace Claude with Cursor — same servers work. Replace Slack with Discord — install a Discord MCP server, no client changes." }
+    ]
+  }
+]

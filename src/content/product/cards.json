@@ -1,0 +1,162 @@
+[
+  {
+    "id": "prod-burbn-instagram",
+    "hook": "PIVOT",
+    "title": "Instagram was Burbn for 2 years",
+    "body": "Kevin Systrom's Burbn (2010) was a check-in app — Foursquare-meets-photos-meets-games. Bloated, no traction. They removed everything except photo+filter+share. 8 weeks later, Instagram launched.",
+    "tag": "pivot",
+    "whyToday": "If 1 feature is being used 80% of the time, kill the rest. Specialisation beats Swiss-army-knife product strategy."
+  },
+  {
+    "id": "prod-glitch-slack",
+    "hook": "PIVOT",
+    "title": "Slack is the byproduct of a failed game",
+    "body": "Stewart Butterfield was building 'Glitch,' a quirky online game. Game flopped. But the internal chat tool the team had hacked together to ship it? That became Slack — sold to Salesforce for $27.7B.",
+    "tag": "pivot",
+    "whyToday": "Internal tools you build to survive are often more valuable than the product you're trying to sell. Watch what your team can't live without."
+  },
+  {
+    "id": "prod-notion-2015",
+    "hook": "NEAR DEATH",
+    "title": "Notion almost died in 2015",
+    "body": "Founders Ivan Zhao and Simon Last ran out of money. They moved to Kyoto where rent was cheap, fired everyone, rewrote the entire codebase from scratch. Shipped Notion 1.0 in 2016. Now $10B+ valuation.",
+    "tag": "history",
+    "whyToday": "Sometimes the right move is to shrink, not raise. Codebase debt kills products as often as competition does."
+  },
+  {
+    "id": "prod-figma-browser",
+    "hook": "WEDGE",
+    "title": "Figma's wedge: 'design in the browser'",
+    "body": "Sketch dominated Mac in 2016. Adobe owned Windows. Figma's bet: collaborative, browser-based, Mac+Windows+Linux. Sketch users laughed (browser apps were slow). Figma shipped WebGL-fast. Adobe bought them for $20B in 2022.",
+    "tag": "wedge",
+    "whyToday": "When incumbents own a platform, ignore it — find a substrate they can't easily reach (browser, mobile, voice)."
+  },
+  {
+    "id": "prod-dropbox-mvp",
+    "hook": "MVP",
+    "title": "Dropbox's MVP was a 4-minute video",
+    "body": "Drew Houston couldn't actually build the product before fundraising. So he made a screencast showing what Dropbox WOULD do — synced files between Mac, PC, iPhone. Beta waitlist went from 5,000 to 75,000 overnight.",
+    "tag": "mvp",
+    "whyToday": "An MVP doesn't have to be a product. It can be a video, a landing page, a fake button. Validate demand before building supply."
+  },
+  {
+    "id": "prod-amazon-6-page",
+    "hook": "PROCESS",
+    "title": "Why Amazon banned PowerPoint",
+    "body": "Bezos forced 6-page narrative memos in meetings — read silently for the first 20 minutes. Reason: bullets hide weak thinking. Sentences expose it. Most failed Amazon initiatives, he said, are bad ideas dressed up in good slides.",
+    "tag": "process",
+    "whyToday": "Anthropic, Stripe, and Shopify all use written memos over decks. Writing is thinking made visible."
+  },
+  {
+    "id": "prod-stripe-7-lines",
+    "hook": "POSITIONING",
+    "title": "Stripe's 7 lines of code pitch",
+    "body": "Patrick Collison sent a single image to potential users in 2010: 7 lines of code that took payments. PayPal's onboarding was 7 days of forms. Developers shared the screenshot on Hacker News. That image became Stripe's growth engine.",
+    "tag": "positioning",
+    "whyToday": "Show, don't tell — especially to engineers. A code snippet beats a product page."
+  },
+  {
+    "id": "prod-tiktok-algo",
+    "hook": "INSIGHT",
+    "title": "TikTok killed the social graph",
+    "body": "Instagram and Facebook built feeds from your friends. TikTok built a feed from a stranger algorithm. Result: you don't need followers. Cold-start works. Anyone can go viral. The algorithm is the product, not the network.",
+    "tag": "insight",
+    "whyToday": "Reels, Shorts, even Twitter's 'For You' tab are direct copies. The social graph is dead — interest graphs won."
+  },
+  {
+    "id": "prod-iphone-keyboard",
+    "hook": "BOLD CUT",
+    "title": "Why iPhone removed the keyboard",
+    "body": "2007: BlackBerry was king. Every smartphone had a physical keyboard. Jobs killed it — full glass screen. Engineers hated it. Critics laughed. He was right: software keyboards = endless app possibilities a fixed keyboard can't enable.",
+    "tag": "vision",
+    "whyToday": "Tesla removed buttons. Vision Pro removed controllers. Removing the obvious feature is often the bet that defines the category."
+  },
+  {
+    "id": "prod-spotify-discover-weekly",
+    "hook": "FEATURE STORY",
+    "title": "Discover Weekly was an internal Friday hack",
+    "body": "Two Spotify engineers built it as a Friday side project — using collaborative-filter ML on user listening history. Beta to 1 million users. Became the most loved feature in Spotify history. Now its biggest retention driver.",
+    "tag": "feature",
+    "whyToday": "Hackathons exist for this exact reason. The best features rarely come from 6-month roadmaps."
+  },
+  {
+    "id": "prod-tinder-swipe",
+    "hook": "GESTURE",
+    "title": "Tinder's swipe was a UX accident",
+    "body": "Original prototype had buttons (yes/no). User testing showed people instinctively swiping the cards left/right on iPad. Sean Rad: 'The product followed user behaviour, not vice versa.' Swipe became a verb across the industry.",
+    "tag": "ux",
+    "whyToday": "Snapchat (pull to refresh = stories), Instagram (double-tap = like), TikTok (vertical scroll = video). One gesture done right outlasts a thousand features."
+  },
+  {
+    "id": "prod-snapchat-disappear",
+    "hook": "INSIGHT",
+    "title": "Snapchat's killer feature was deletion",
+    "body": "Every social network in 2011 was about permanence. Evan Spiegel's insight: most communication is meant to be ephemeral. Photos disappearing in 10 seconds matched how teens actually talked — not how Facebook structured them.",
+    "tag": "insight",
+    "whyToday": "Stories everywhere now. WhatsApp Status, Instagram Stories, even LinkedIn tried it. Counter-platform behaviour was the moat."
+  },
+  {
+    "id": "prod-razorpay-api",
+    "hook": "INDIAN STARTUP",
+    "title": "Razorpay's wedge: developers, not merchants",
+    "body": "PayU and Paytm sold to merchants (sales-led). Razorpay sold to developers — clean API docs, 1-day integration, no salesperson. Developers convinced their bosses internally. Bottom-up beat top-down. ₹3.5L cr+ TPV today.",
+    "tag": "wedge",
+    "whyToday": "Same playbook: Vercel, Supabase, Postman in India. The decision-maker isn't always the buyer."
+  },
+  {
+    "id": "prod-cred-invite",
+    "hook": "INDIAN STARTUP",
+    "title": "CRED's invite-only was the product",
+    "body": "Kunal Shah launched CRED requiring 750+ credit score AND an invite. 99% of India was rejected. Counter-intuitive — but those who got in felt elite. The exclusion was the brand. Reached 11M+ users by being mostly closed.",
+    "tag": "psychology",
+    "whyToday": "Clubhouse (audio), Hey Email, even early Gmail used invite-only. Friction can be the product, not the bug."
+  },
+  {
+    "id": "prod-dukaan-build",
+    "hook": "SPEED",
+    "title": "Dukaan was built in 24 hours",
+    "body": "May 2020, COVID lockdown: Suumit Shah saw kirana stores struggling. He and team shipped Dukaan v1 in a single weekend — Shopify-for-WhatsApp. 1 lakh stores in 2 weeks. Speed of execution beat polish.",
+    "tag": "speed",
+    "whyToday": "Same pattern: Linktree, Fathom Analytics, Bento.me — built in days, scaled to millions. Distribution wins over engineering depth."
+  },
+  {
+    "id": "prod-airtable-spreadsheet",
+    "hook": "REFRAMING",
+    "title": "Airtable: 'spreadsheet but database'",
+    "body": "Howie Liu didn't sell 'database for non-engineers.' He sold 'spreadsheet but better.' Familiar mental model + new power. Users didn't have to learn anything. Result: $11B valuation by reframing existing software.",
+    "tag": "positioning",
+    "whyToday": "Notion = 'docs + Trello.' Linear = 'Jira but fast.' Loom = 'screen recording but easy.' Frame as evolution of known thing, not invention of new."
+  },
+  {
+    "id": "prod-buffer-transparent",
+    "hook": "CULTURE",
+    "title": "Buffer publishes every employee's salary",
+    "body": "Joel Gascoigne open-sourced the salary formula in 2013. Public spreadsheet, every dollar. Recruitment skyrocketed — best engineers wanted to work somewhere honest. Salary transparency became a hiring weapon.",
+    "tag": "culture",
+    "whyToday": "GitLab, Doist, Basecamp publish similar transparency docs. Counter-norm operations attract counter-norm talent."
+  },
+  {
+    "id": "prod-pmf-graph",
+    "hook": "FRAMEWORK",
+    "title": "Sean Ellis's 40% test for product-market fit",
+    "body": "Ask users: 'How would you feel if you could no longer use this product?' If 40%+ say 'very disappointed,' you have PMF. Below 40%, you're still searching. Single most-used PMF metric in tech.",
+    "tag": "framework",
+    "whyToday": "Now extended by Rahul Vohra at Superhuman with a structured survey. Quantitative PMF beats founder hunch."
+  },
+  {
+    "id": "prod-jtbd-milkshake",
+    "hook": "FRAMEWORK",
+    "title": "The McDonald's milkshake mystery",
+    "body": "Clayton Christensen studied why people bought milkshakes at 8 AM. Answer: long boring commute. The 'job' was 'keep me occupied + not messy.' Once McDonald's understood the job, they made it thicker, harder to suck — and sales doubled.",
+    "tag": "framework",
+    "whyToday": "Jobs-to-be-Done thinking now standard at Apple, Amazon, Intuit. Customers don't buy products — they hire them for jobs."
+  },
+  {
+    "id": "prod-zomato-gold-pivot",
+    "hook": "PIVOT",
+    "title": "Zomato Gold killed itself to be reborn",
+    "body": "2017: Zomato Gold launched (1+1 dining) — restaurants revolted, accusing Zomato of cannibalising them. Zomato apologised, shut Gold, relaunched as 'Zomato Pro' with restaurant-friendly economics. Same product, repaired relationships.",
+    "tag": "pivot",
+    "whyToday": "Stakeholder management is product management. A feature that hurts your supply side will collapse, however much demand loves it."
+  }
+]

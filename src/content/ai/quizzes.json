@@ -1,0 +1,160 @@
+[
+  {
+    "id": "qai-001",
+    "q": "What architectural breakthrough underlies modern LLMs (GPT, Claude, Gemini)?",
+    "options": ["Recurrent Neural Networks", "Transformers (Attention is All You Need, 2017)", "Convolutional Neural Networks", "Decision Trees"],
+    "correct": 1,
+    "explain": "The 2017 Google paper 'Attention is All You Need' introduced Transformers — removed recurrence, kept self-attention. Trains in parallel, scales with compute. Every modern LLM descends from this.",
+    "tag": "history",
+    "difficulty": 1
+  },
+  {
+    "id": "qai-002",
+    "q": "What does RAG stand for?",
+    "options": [
+      "Recurrent Adversarial Gradient",
+      "Retrieval-Augmented Generation",
+      "Reinforcement-Aligned GPT",
+      "Rapid Attention Gating"
+    ],
+    "correct": 1,
+    "explain": "RAG = Retrieval-Augmented Generation. Chunk docs, embed as vectors, find similar chunks at query time, stuff them into the prompt. Powers ChatGPT custom GPTs, NotebookLM, Perplexity, etc.",
+    "tag": "technique",
+    "difficulty": 1
+  },
+  {
+    "id": "qai-003",
+    "q": "Why do LLMs hallucinate?",
+    "options": [
+      "Bugs in the training code",
+      "Insufficient memory at runtime",
+      "They predict probable next tokens, not retrieve facts — plausibility wins over truth when training data is sparse",
+      "Adversarial inputs from users"
+    ],
+    "correct": 2,
+    "explain": "LLMs are statistical next-token predictors. They don't 'know' things — they generate plausible continuations. Where training data is thin, plausibility beats accuracy. RAG, citations, tool-use are mitigation strategies.",
+    "tag": "limit",
+    "difficulty": 2
+  },
+  {
+    "id": "qai-004",
+    "q": "What is RLHF?",
+    "options": [
+      "Recursive Loop Hash Function",
+      "Reinforcement Learning from Human Feedback — humans rate model outputs, model learns preferences",
+      "Real-time Layered Hidden Forecasting",
+      "Reduced Latency Heuristic Filter"
+    ],
+    "correct": 1,
+    "explain": "RLHF made ChatGPT useful. Humans ranked thousands of model output pairs. The model learned which kinds of responses humans prefer (helpful, polite, on-topic). Constitutional AI is the next-gen version.",
+    "tag": "technique",
+    "difficulty": 2
+  },
+  {
+    "id": "qai-005",
+    "q": "How long did ChatGPT take to reach 100 million users?",
+    "options": ["2 years", "9 months", "60 days (2 months)", "5 years"],
+    "correct": 2,
+    "explain": "ChatGPT (Nov 30, 2022) reached 100M users in 2 months — fastest consumer product in history. TikTok: 9 months. Instagram: 2.5 years. The 'iPhone moment' for AI.",
+    "tag": "history",
+    "difficulty": 1
+  },
+  {
+    "id": "qai-006",
+    "q": "What is an 'agent' in modern AI terms?",
+    "options": [
+      "A user-facing chatbot",
+      "An LLM running in a loop with tool access — think → call tool → observe → repeat",
+      "A reinforcement-learning subroutine",
+      "A multi-modal vision system"
+    ],
+    "correct": 1,
+    "explain": "Agent = LLM + tools + a control loop. The model decides which tool to use, observes the result, decides next action. Powers Claude Code, Cursor, Devin. Failure modes: getting stuck, wrong tool, infinite loops.",
+    "tag": "frontier",
+    "difficulty": 2
+  },
+  {
+    "id": "qai-007",
+    "q": "What does MCP (Model Context Protocol) standardise?",
+    "options": [
+      "Tokenisation across languages",
+      "How LLMs connect to external data sources and tools",
+      "GPU memory allocation",
+      "Pricing for AI APIs"
+    ],
+    "correct": 1,
+    "explain": "MCP (Anthropic, Nov 2024) is 'USB-C for AI' — any MCP-compatible client (Claude, Cursor, etc.) works with any MCP server (Slack, GitHub, databases). Replaces custom integrations.",
+    "tag": "frontier",
+    "difficulty": 2
+  },
+  {
+    "id": "qai-008",
+    "q": "What does a 'context window' refer to?",
+    "options": [
+      "The chatbot's UI viewport",
+      "The maximum tokens (input + output) the model can process at once",
+      "The training dataset size",
+      "API rate limits"
+    ],
+    "correct": 1,
+    "explain": "Context window = working memory in tokens. GPT-3.5: 4K. Claude: up to 200K-1M. Gemini: up to 2M. Bigger windows = entire books in one prompt — but cost scales.",
+    "tag": "internal",
+    "difficulty": 1
+  },
+  {
+    "id": "qai-009",
+    "q": "Why is 'chain of thought' prompting effective?",
+    "options": [
+      "It bypasses safety filters",
+      "It tricks the model into using more tokens",
+      "Generating intermediate reasoning steps lets the model use those tokens to compute, improving accuracy on complex tasks",
+      "It accesses a different model"
+    ],
+    "correct": 2,
+    "explain": "When you ask the model to 'think step by step,' it produces intermediate reasoning. Those intermediate tokens become input for the final answer — effectively giving the model more 'compute' per question. o1, DeepSeek-R1 build this in.",
+    "tag": "technique",
+    "difficulty": 3
+  },
+  {
+    "id": "qai-010",
+    "q": "Sutton's 'Bitter Lesson' is:",
+    "options": [
+      "AGI is closer than experts admit",
+      "General methods leveraging compute outperform clever hand-crafted methods, repeatedly",
+      "Open source AI will always lose to closed",
+      "Reinforcement learning is overrated"
+    ],
+    "correct": 1,
+    "explain": "Richard Sutton (2019): 70 years of AI shows scaling generic methods beats hand-crafting features. Expert systems, symbolic AI, careful tokenisers — all eventually lost to brute-force at scale. GPT-4, Claude, Gemini are bitter-lesson products.",
+    "tag": "philosophy",
+    "difficulty": 3
+  },
+  {
+    "id": "qai-011",
+    "q": "What was special about DeepSeek-R1 (Jan 2025)?",
+    "options": [
+      "First Chinese GPT-4 equivalent",
+      "Open-weights reasoning model competitive with OpenAI's o1, reportedly trained for $5-6M",
+      "First commercial AI from Tencent",
+      "Built without GPUs"
+    ],
+    "correct": 1,
+    "explain": "DeepSeek-R1 was open-weights, comparable to o1, trained for a fraction of OpenAI's spend. Nvidia lost $600B market cap in a day. Broke the assumption that compute moats are unbreakable.",
+    "tag": "history",
+    "difficulty": 2
+  },
+  {
+    "id": "qai-012",
+    "q": "What was Anthropic founded in opposition to?",
+    "options": [
+      "OpenAI's pricing model",
+      "Concerns over AI safety strategy at OpenAI — founders split off in 2021",
+      "Google's Gemini development",
+      "Microsoft's investments in AI"
+    ],
+    "correct": 1,
+    "explain": "2021: Dario and Daniela Amodei + colleagues left OpenAI over safety direction disagreements. Founded Anthropic with safety-first mission. Released Claude in 2023. Valued $60B+ in 2025.",
+    "tag": "industry",
+    "difficulty": 2
+  }
+]

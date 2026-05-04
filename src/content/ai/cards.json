@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ai-turing-test-1950",
+    "hook": "ORIGIN",
+    "title": "The Turing Test was a thought experiment, not a benchmark",
+    "body": "Alan Turing's 1950 paper asked: 'Can machines think?' He proposed the Imitation Game — a human judge chatting with a hidden human and machine. If they can't tell which is which, the machine 'thinks.' Turing himself called it a sidestep, not a definition.",
+    "tag": "history",
+    "whyToday": "Modern LLMs casually pass the Turing Test in many tasks. The benchmark wasn't useful for measuring intelligence — only for sparking the field."
+  },
+  {
+    "id": "ai-dartmouth-1956",
+    "hook": "ORIGIN",
+    "title": "AI was named in a 2-month summer workshop",
+    "body": "1956: John McCarthy, Marvin Minsky, Claude Shannon, and Nathaniel Rochester organised an 8-week conference at Dartmouth College. They coined the term 'Artificial Intelligence' and predicted human-level AI within a generation. They were 70+ years off.",
+    "tag": "history",
+    "whyToday": "Hype cycles in AI predate the term itself. McCarthy's optimism repeats every decade. Sceptics often turn out right on timing, wrong on direction."
+  },
+  {
+    "id": "ai-winters",
+    "hook": "HISTORY",
+    "title": "AI has died twice already",
+    "body": "Two 'AI winters' — funding collapses — happened in 1974-80 and 1987-93. Both followed periods where AI promises (machine translation, expert systems) failed to deliver. Researchers had to call themselves 'machine learning' specialists to get grants.",
+    "tag": "history",
+    "whyToday": "Some economists predict a 2025-2027 winter if generative AI revenue doesn't meet capex. Others say the foundation is too embedded now. Bets are open."
+  },
+  {
+    "id": "ai-alexnet-2012",
+    "hook": "BREAKTHROUGH",
+    "title": "The 2012 image that launched modern AI",
+    "body": "AlexNet (Krizhevsky, Sutskever, Hinton) won ImageNet 2012 by a huge margin — 15.3% error vs second place's 26.2%. The trick: convolutional neural nets running on GPUs. The deep learning era started here.",
+    "tag": "breakthrough",
+    "whyToday": "Sutskever became co-founder of OpenAI. Hinton later left Google warning about AI risks. AlexNet's dataset size + GPU + depth recipe still defines the field."
+  },
+  {
+    "id": "ai-attention-is-all",
+    "hook": "BREAKTHROUGH",
+    "title": "8 Google researchers wrote ChatGPT's foundation",
+    "body": "June 2017: 'Attention is All You Need' (Vaswani et al.) introduced the Transformer architecture. Removed recurrence, kept attention. Trained faster, scaled better. Every modern LLM — GPT, Claude, Gemini, Llama — descends from this paper.",
+    "tag": "breakthrough",
+    "whyToday": "All 8 authors have left Google. Most founded their own AI startups (Cohere, Inceptive, Adept, Character). The paper has 100,000+ citations — among the most influential in CS history."
+  },
+  {
+    "id": "ai-chatgpt-launch",
+    "hook": "MOMENT",
+    "title": "ChatGPT hit 100M users in 2 months",
+    "body": "Launched Nov 30, 2022 as a 'research preview.' OpenAI expected modest interest. It became the fastest-growing consumer product in history. TikTok took 9 months. Instagram took 2.5 years. ChatGPT: 60 days.",
+    "tag": "history",
+    "whyToday": "The 'iPhone moment' for AI. Triggered Microsoft-OpenAI deepening, Google's panic launch of Bard, Anthropic's Claude going public — entire industry restructured in 12 months."
+  },
+  {
+    "id": "ai-hallucinations",
+    "hook": "LIMIT",
+    "title": "Why LLMs make stuff up (and probably always will)",
+    "body": "LLMs predict the next token based on probability distributions, not facts. They don't 'know' anything — they generate plausible continuations. When the right answer is rare in training data, plausibility wins over truth. This isn't a bug — it's the architecture.",
+    "tag": "limit",
+    "whyToday": "RAG, citations, tool-use all exist to compensate. 'Trust but verify' isn't a phase — it's the permanent posture for using LLMs in serious work."
+  },
+  {
+    "id": "ai-rlhf",
+    "hook": "TECHNIQUE",
+    "title": "RLHF: How ChatGPT learned to be polite",
+    "body": "Raw GPT-3 was capable but rude, unsafe, off-topic. Reinforcement Learning from Human Feedback (RLHF) trained it to prefer responses humans rated higher. Thousands of human raters scored thousands of pairs. The model learned 'helpful, harmless, honest.'",
+    "tag": "technique",
+    "whyToday": "Anthropic's 'Constitutional AI' is the next step — instead of human raters, use a list of principles. Reduces cost, improves consistency. Most modern alignment work descends from RLHF."
+  },
+  {
+    "id": "ai-rag",
+    "hook": "TECHNIQUE",
+    "title": "RAG: How AI 'reads your documents'",
+    "body": "Retrieval-Augmented Generation: chunk your docs → embed each chunk as a vector → store in a vector DB → at query time, find similar chunks → stuff them into the prompt. The LLM 'reads' the relevant pieces and answers. No fine-tuning needed.",
+    "tag": "technique",
+    "whyToday": "ChatGPT custom GPTs, NotebookLM, Claude Projects, Glean, Perplexity — all RAG under the hood. The 'AI that knows your business' is mostly retrieval + good prompting."
+  },
+  {
+    "id": "ai-agents",
+    "hook": "FRONTIER",
+    "title": "Agents = LLM + tools + a loop",
+    "body": "An 'agent' is just an LLM in a while-loop with access to tools. Pseudocode: (think → choose tool → call it → see result → repeat until done). The magic is in tool design and stopping conditions, not the model.",
+    "tag": "frontier",
+    "whyToday": "Claude Code, Cursor, Devin, Manus — all use this pattern. Failure modes: getting stuck, calling wrong tools, infinite loops. Agent reliability is the 2025 bottleneck."
+  },
+  {
+    "id": "ai-mcp",
+    "hook": "FRONTIER",
+    "title": "MCP: USB-C for AI tools",
+    "body": "Anthropic's Model Context Protocol (Nov 2024) standardises how LLMs connect to data sources and tools. Before MCP: every tool needed custom integration. After: any MCP-compatible client works with any MCP server. Like USB replaced 9 different cables.",
+    "tag": "frontier",
+    "whyToday": "OpenAI adopted MCP in 2025. Hundreds of MCP servers exist for Slack, GitHub, databases, browsers. The protocol may decide the agent ecosystem winner."
+  },
+  {
+    "id": "ai-chain-of-thought",
+    "hook": "TECHNIQUE",
+    "title": "'Think step by step' is a real prompt hack",
+    "body": "Wei et al. (2022) showed that adding 'Let's think step by step' to a prompt dramatically improved math and reasoning performance. The model produces intermediate reasoning, which it then uses. This is 'chain of thought.' Sometimes 30+ percentage points of accuracy.",
+    "tag": "technique",
+    "whyToday": "OpenAI's o1, DeepSeek-R1, and Claude's extended thinking are all 'chain-of-thought built in' — the model thinks privately before responding. The trick became architecture."
+  },
+  {
+    "id": "ai-stable-diffusion-open",
+    "hook": "MOMENT",
+    "title": "Stability AI changed everything by being open",
+    "body": "August 2022: Stable Diffusion released — open weights, run on a laptop. Within weeks: Stable Diffusion → Civitai → millions of LoRAs → entire ecosystem. Closed Midjourney + DALL·E suddenly had to compete with a community.",
+    "tag": "history",
+    "whyToday": "Llama, DeepSeek, Mistral followed in LLMs. Open weights are now a real competitive force. Strategic open-sourcing reshapes markets."
+  },
+  {
+    "id": "ai-alphago",
+    "hook": "BREAKTHROUGH",
+    "title": "AlphaGo's Move 37 was 'inhuman'",
+    "body": "March 2016, game 2 vs Lee Sedol: AlphaGo's Move 37 was so unconventional that commentators called it a mistake. Sedol stared at the board for 15 minutes. AlphaGo won. The move is now studied — it had a 1-in-10,000 probability of being played by a human.",
+    "tag": "breakthrough",
+    "whyToday": "Demonstrated AI could play moves no human would invent. The 'inhuman creativity' concept now extends to AlphaFold (proteins), AlphaProof (math), and emerging scientific discovery agents."
+  },
+  {
+    "id": "ai-alphafold",
+    "hook": "SCIENCE",
+    "title": "AlphaFold solved a 50-year-old biology puzzle",
+    "body": "Protein folding (predicting 3D shape from amino acid sequence) was an unsolved grand challenge in biology. AlphaFold (DeepMind, 2020) achieved near-experimental accuracy. AlphaFold-2 released structures for 200M+ proteins — essentially every known protein.",
+    "tag": "science",
+    "whyToday": "Hassabis, Jumper won Nobel Prize 2024. Drug discovery timelines collapsed from years to months for some classes. Scientific AI is graduating from chatbot to lab partner."
+  },
+  {
+    "id": "ai-bitter-lesson",
+    "hook": "PHILOSOPHY",
+    "title": "Sutton's 'Bitter Lesson'",
+    "body": "Richard Sutton's 2019 essay: '70 years of AI research show that general methods leveraging compute consistently outperform clever human-designed methods.' Hand-crafted features, expert systems, symbolic reasoning — all lost to brute-force learning at scale.",
+    "tag": "philosophy",
+    "whyToday": "GPT-4, Claude, Gemini are bitter-lesson products: massive compute, simple objectives, generic architectures. The lesson keeps repeating with each generation."
+  },
+  {
+    "id": "ai-anthropic-founding",
+    "hook": "INDUSTRY",
+    "title": "Anthropic was founded by ex-OpenAI safety researchers",
+    "body": "2021: Dario and Daniela Amodei left OpenAI with several colleagues over safety strategy disagreements. Founded Anthropic with mission focused on AI safety. Released Claude in 2023. Now valued at $60B+ (2025).",
+    "tag": "industry",
+    "whyToday": "Founder splits over AI safety are a recurring theme. Suchir Balaji, Ilya Sutskever, multiple others have made similar moves. The field is structurally divided."
+  },
+  {
+    "id": "ai-deepseek-moment",
+    "hook": "MOMENT",
+    "title": "DeepSeek shocked Wall Street in 30 days",
+    "body": "Jan 2025: Chinese lab DeepSeek released R1 — a reasoning model competitive with OpenAI's o1, trained for reportedly $5-6M (vs OpenAI's billions). Open-weighted. Nvidia stock dropped $600B in a day. The 'moats are deep' assumption broke publicly.",
+    "tag": "history",
+    "whyToday": "Compute moats may be smaller than assumed. Algorithmic improvements and efficient training compound. The race is more about who's distilling fastest, not who has the most GPUs."
+  },
+  {
+    "id": "ai-tokenisation",
+    "hook": "INTERNAL",
+    "title": "LLMs see tokens, not words",
+    "body": "Before processing, text is split into tokens — pieces of words. 'unbelievable' = ['un', 'believ', 'able']. English is ~1.3 tokens per word. Hindi, Tamil cost 3-5x more tokens — making non-English use proportionally more expensive on per-token APIs.",
+    "tag": "internal",
+    "whyToday": "Tokeniser fairness is now an open research problem. The hidden tax on non-English languages is significant — Anthropic and OpenAI both publish multilingual tokeniser improvements."
+  },
+  {
+    "id": "ai-context-window",
+    "hook": "INTERNAL",
+    "title": "Context windows: the LLM's working memory",
+    "body": "An LLM's 'context window' is the max number of tokens (input + output) it can handle at once. GPT-3.5: 4K. GPT-4 Turbo: 128K. Claude: up to 200K-1M. Gemini: up to 2M. Bigger windows = ingest entire books or codebases in one prompt.",
+    "tag": "internal",
+    "whyToday": "Long-context models reduce the need for RAG in many cases. But cost scales with context length. 'Just paste everything' isn't always cheap or accurate."
+  }
+]
